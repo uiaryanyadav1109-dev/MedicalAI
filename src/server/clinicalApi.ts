@@ -89,6 +89,7 @@ export function createClinicalApiRouter() {
     }
     if (!authorizePatientAccess(req, res, patientId)) return;
 
+    const db = medicalDb.read();
     const user = medicalDb.getUserById(patientId);
     const exportPayload = {
       exportedAt: new Date().toISOString(),
@@ -99,8 +100,8 @@ export function createClinicalApiRouter() {
       consultations: medicalDb.getConsultations(patientId),
       reports: medicalDb.getReports(patientId),
       handoffs: medicalDb.getHandoffs(patientId),
-      qrAccessRequests: medicalDb.getQrAccessRequests(patientId),
-      qrAccessAuditLogs: medicalDb.getQrAccessAuditLogs(patientId)
+      qrAccessRequests: (db.qrAccessRequests || []).filter((r) => r.patientId === patientId),
+      qrAccessAuditLogs: (db.qrAccessAuditLogs || []).filter((l) => l.patientId === patientId)
     };
 
     res.setHeader('Content-Disposition', `attachment; filename="medicalai-export-${patientId}.json"`);
