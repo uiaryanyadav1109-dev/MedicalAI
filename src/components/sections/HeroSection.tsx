@@ -9,17 +9,21 @@ interface HeroSectionProps {
 }
 
 export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigate }) => {
-  const { user, isAuthenticated } = useAuth();
+  const { user, role, isAuthenticated, isAuthLoading } = useAuth();
 
   const handleGetStarted = () => {
+    if (isAuthLoading) return;
+
     if (isAuthenticated) {
-      if (user?.hasCompletedOnboarding === false) {
+      if (role === 'doctor' || user?.role === 'doctor') {
+        onNavigate('/doctor');
+      } else if (user?.hasCompletedOnboarding === false) {
         onNavigate('/onboarding');
       } else {
         onNavigate('/dashboard');
       }
     } else {
-      onNavigate('/signup');
+      onNavigate('/login');
     }
   };
 
@@ -46,7 +50,8 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigate }) => {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
             <button
               onClick={handleGetStarted}
-              className="w-full sm:w-auto px-6 py-3 text-sm font-bold text-[#071326] bg-[#24D6B0] hover:bg-[#1EC19E] active:bg-[#16A688] rounded-xl shadow-sm transition-colors flex items-center justify-center gap-2 cursor-pointer"
+              disabled={isAuthLoading}
+              className="w-full sm:w-auto px-6 py-3 text-sm font-bold text-[#071326] bg-[#24D6B0] hover:bg-[#1EC19E] active:bg-[#16A688] disabled:opacity-60 rounded-xl shadow-sm transition-colors flex items-center justify-center gap-2 cursor-pointer"
             >
               <span>{isAuthenticated ? 'Open Health Dashboard' : 'Get Started'}</span>
               <ArrowRight className="w-4 h-4" />

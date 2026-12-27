@@ -51,11 +51,11 @@ import { EmergencySosCountdownModal } from './components/interactive/EmergencySo
 import { sosManager } from './services/sosManager';
 
 function AppContent() {
-  const { isAuthenticated, role, user, logout } = useAuth();
+  const { isAuthenticated, isAuthLoading, role, user, logout } = useAuth();
   const [currentRoute, setCurrentRoute] = useState<RoutePath>(() => {
     try {
       const p = window.location.pathname;
-      return p && (p.startsWith('/share') || p.startsWith('/dashboard') || p.startsWith('/doctor')) ? p : '/';
+      return p && p.length > 0 ? p : '/';
     } catch {
       return '/';
     }
@@ -136,11 +136,13 @@ function AppContent() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  // Enforce authentication guards: protect /dashboard, /doctor, and redirect /chat
+  // Enforce authentication guards: wait for auth initialization before redirecting
   useEffect(() => {
+    if (isAuthLoading) return;
+
     if (currentRoute === '/chat') {
       if (isAuthenticated) {
-        navigateTo('/dashboard/chat', true);
+        navigateTo(role === 'doctor' ? '/doctor' : '/dashboard/chat', true);
       } else {
         navigateTo('/login', true);
       }
@@ -154,8 +156,12 @@ function AppContent() {
         // storage quota safety
       }
       navigateTo('/login', true);
+    } else if (isAuthenticated && (currentRoute === '/login' || currentRoute === '/signin')) {
+      navigateTo(role === 'doctor' ? '/doctor' : '/dashboard', true);
+    } else if (isAuthenticated && role === 'doctor' && currentRoute.startsWith('/dashboard')) {
+      navigateTo('/doctor', true);
     }
-  }, [currentRoute, isAuthenticated]);
+  }, [currentRoute, isAuthenticated, isAuthLoading, role]);
 
   // Sync with browser back/forward buttons
   useEffect(() => {
@@ -199,6 +205,13 @@ function AppContent() {
 
     // 1. Private Patient Dashboard Experience (Protected)
     if (isPatientDashboard) {
+      if (isAuthLoading) {
+        return (
+          <div className="min-h-screen flex items-center justify-center bg-[#F4F7FC] dark:bg-[#071326] text-[#071326] dark:text-[#F4F7FC]">
+            <div className="text-sm font-semibold animate-pulse">Restoring CareNova session...</div>
+          </div>
+        );
+      }
       if (!isAuthenticated) {
         return (
           <div className="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 font-sans">
@@ -218,6 +231,13 @@ function AppContent() {
 
     // 2. Private Doctor Dashboard Experience (Strictly Protected with Clinician Role Validation)
     if (isDoctorDashboard) {
+      if (isAuthLoading) {
+        return (
+          <div className="min-h-screen flex items-center justify-center bg-[#F4F7FC] dark:bg-[#071326] text-[#071326] dark:text-[#F4F7FC]">
+            <div className="text-sm font-semibold animate-pulse">Restoring CareNova clinician session...</div>
+          </div>
+        );
+      }
       if (!isAuthenticated) {
         return (
           <div className="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 font-sans">

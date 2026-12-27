@@ -8,10 +8,11 @@ interface AuthContextType {
   user: User | null;
   role: UserRole | null;
   isAuthenticated: boolean;
-  login: (email: string, password: string, role?: UserRole) => Promise<{ success: boolean; error?: string }>;
+  isAuthLoading: boolean;
+  login: (email: string, password: string, role?: UserRole) => Promise<{ success: boolean; user?: User; error?: string }>;
   loginAsDemo: (role: UserRole, doctorId?: string) => void;
-  loginWithGoogle: (role?: UserRole) => Promise<{ success: boolean; error?: string }>;
-  loginWithGoogleAccount: (account: { email: string; name: string; photoUrl?: string; uid: string }, role?: UserRole) => Promise<{ success: boolean; error?: string }>;
+  loginWithGoogle: (role?: UserRole) => Promise<{ success: boolean; user?: User; error?: string }>;
+  loginWithGoogleAccount: (account: { email: string; name: string; photoUrl?: string; uid: string }, role?: UserRole) => Promise<{ success: boolean; user?: User; error?: string }>;
   signup: (data: { fullName: string; email: string; password: string; phone?: string; role?: UserRole }) => Promise<{ success: boolean; error?: string }>;
   registerPatient: (data: PatientOnboardingData) => Promise<{ success: boolean; error?: string; patientId?: string }>;
   logout: () => void;
@@ -205,6 +206,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     }
   });
 
+  const [isAuthLoading, setIsAuthLoading] = useState<boolean>(() => isFirebaseConfigured());
+
   useEffect(() => {
     if (user) {
       try {
@@ -223,7 +226,6 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   useEffect(() => {
     let isMounted = true;
 
-    // Check for redirect result on return from mobile / redirect Google OAuth
     if (isFirebaseConfigured()) {
       firebaseAuthService
         .checkRedirectResult()
@@ -236,15 +238,40 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
           console.warn('[Firebase] Redirect check error:', err);
         });
 
-      // Synchronize Firebase auth state safely (only clear if an active Firebase session was explicitly signed out)
       let hadActiveSession = false;
-      const unsubscribe = firebaseAuthService.subscribeToAuthState((firebaseUser) => {
+      const unsubscribe = firebaseAuthService.subscribeToAuthState(async (firebaseUser) => {
         if (!isMounted) return;
         if (firebaseUser) {
           hadActiveSession = true;
+          try {
+            // Restore or verify trusted user profile from backend when Firebase session is active
+            const res = await fetch('/api/auth/google', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                uid: firebaseUser.uid,
+                email: firebaseUser.email,
+                name: firebaseUser.displayName || firebaseUser.email?.split('@')[0] || 'CareNova User',
+                photoUrl: firebaseUser.photoURL || undefined
+              })
+            });
+            if (res.ok) {
+              const data = await res.json();
+              if (isMounted && data?.success && data.user) {
+                if (data.token) {
+                  try { localStorage.setItem('medical_ai_token', data.token); } catch {}
+                }
+                setUser(data.user);
+              }
+            }
+          } catch {
+            // Keep existing local session if backend is temporarily unreachable
+          }
         } else if (hadActiveSession) {
-          // Firebase session ended explicitly after being active
           setUser(null);
+        }
+        if (isMounted) {
+          setIsAuthLoading(false);
         }
       });
 
@@ -252,6 +279,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         isMounted = false;
         unsubscribe();
       };
+    } else {
+      setIsAuthLoading(false);
     }
   }, []);
 
@@ -259,7 +288,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     email: string,
     password: string,
     role: UserRole = 'patient'
-  ): Promise<{ success: boolean; error?: string }> => {
+  ): Promise<{ success: boolean; user?: User; error?: string }> => {
     // Basic client validation
     if (!email.trim() || !password) {
       return { success: false, error: 'Email and password are required.' };
@@ -333,7 +362,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     }
 
     setUser(newUser);
-    return { success: true };
+    return { success: true, user: newUser };
   };
 
   const loginAsDemo = (demoRole: UserRole, doctorId?: string) => {
@@ -353,7 +382,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
   const loginWithGoogle = async (
     role: UserRole = 'patient'
-  ): Promise<{ success: boolean; error?: string }> => {
+  ): Promise<{ success: boolean; user?: User; error?: string }> => {
     if (!isFirebaseConfigured()) {
       return {
         success: false,
@@ -368,7 +397,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         if (result.user) {
           setUser(result.user);
         }
-        return { success: true };
+        return { success: true, user: result.user };
       }
 
       if (result.needsChooser) {
@@ -471,7 +500,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
           };
 
     setUser(newUser);
-    return { success: true };
+    return { success: true, user: newUser };
   };
 
   const registerPatient = async (
@@ -578,7 +607,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
     setUser(null);
     localStorage.removeItem('medical_ai_user');
+    localStorage.removeItem('medical_ai_token');
     sessionStorage.removeItem('medical_ai_user');
+    sessionStorage.removeItem('medical_ai_intended_route');
   };
 
   const updateProfile = (data: Partial<User>) => {
@@ -655,6 +686,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         user,
         role: user?.role || null,
         isAuthenticated: !!user,
+        isAuthLoading,
         login,
         loginAsDemo,
         loginWithGoogle,

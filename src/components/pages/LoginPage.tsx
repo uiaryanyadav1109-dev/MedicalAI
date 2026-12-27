@@ -63,20 +63,18 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate, onOpenAssessme
     return Object.keys(newErrors).length === 0;
   };
 
-  const resolveTargetRoute = (fallbackRoute: RoutePath): RoutePath => {
+  const resolveTargetRoute = (actualRole: 'patient' | 'doctor'): RoutePath => {
+    const fallbackRoute: RoutePath = actualRole === 'doctor' ? '/doctor' : '/dashboard';
     try {
       const intended = sessionStorage.getItem('medical_ai_intended_route') as RoutePath | null;
       if (intended) {
-        if (portalType === 'clinician' && intended.startsWith('/doctor')) {
-          sessionStorage.removeItem('medical_ai_intended_route');
-          return intended;
-        }
-        if (portalType === 'patient' && intended.startsWith('/dashboard')) {
-          sessionStorage.removeItem('medical_ai_intended_route');
-          return intended;
-        }
-        // Clear mismatched intended route from previous session
         sessionStorage.removeItem('medical_ai_intended_route');
+        if (actualRole === 'doctor' && intended.startsWith('/doctor')) {
+          return intended;
+        }
+        if (actualRole === 'patient' && intended.startsWith('/dashboard')) {
+          return intended;
+        }
       }
     } catch {
       // safe fallback
@@ -100,7 +98,8 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate, onOpenAssessme
       );
 
       if (response.success) {
-        onNavigate(resolveTargetRoute(portalType === 'patient' ? '/dashboard' : '/doctor'));
+        const resolvedRole = response.user?.role || (portalType === 'patient' ? 'patient' : 'doctor');
+        onNavigate(resolveTargetRoute(resolvedRole));
       } else {
         setServerError(response.error || 'Email or password is incorrect. Please try again.');
       }
@@ -119,7 +118,8 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate, onOpenAssessme
       const targetRole = portalType === 'patient' ? 'patient' : 'doctor';
       const response = await loginWithGoogle(targetRole);
       if (response.success) {
-        onNavigate(resolveTargetRoute(targetRole === 'patient' ? '/dashboard' : '/doctor'));
+        const resolvedRole = response.user?.role || targetRole;
+        onNavigate(resolveTargetRoute(resolvedRole));
       } else if (response.error === 'NEEDS_CHOOSER') {
         setIsChooserOpen(true);
       } else {
@@ -136,7 +136,8 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate, onOpenAssessme
     const targetRole = portalType === 'patient' ? 'patient' : 'doctor';
     const response = await loginWithGoogleAccount(account, targetRole);
     if (response.success) {
-      onNavigate(resolveTargetRoute(targetRole === 'patient' ? '/dashboard' : '/doctor'));
+      const resolvedRole = response.user?.role || targetRole;
+      onNavigate(resolveTargetRoute(resolvedRole));
     } else {
       setServerError(response.error || 'Google account sign-in failed.');
     }

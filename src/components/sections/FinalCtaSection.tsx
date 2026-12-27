@@ -12,11 +12,13 @@ export const FinalCtaSection: React.FC<FinalCtaSectionProps> = ({
   onOpenAssessment,
   onNavigate
 }) => {
-  const { user, isAuthenticated } = useAuth();
+  const { user, role, isAuthenticated } = useAuth();
 
   const handleGetStarted = () => {
     if (isAuthenticated) {
-      if (user?.hasCompletedOnboarding === false) {
+      if (role === 'doctor' || user?.role === 'doctor') {
+        onNavigate('/doctor');
+      } else if (user?.hasCompletedOnboarding === false) {
         onNavigate('/onboarding');
       } else {
         onNavigate('/dashboard');
