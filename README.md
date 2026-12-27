@@ -1,9 +1,9 @@
 <div align="center">
 
-# MedicalAI
-### AI-Assisted Clinical Intelligence & Preliminary Triage
+# CareNova
+### Smarter Care. Clearer Health.
 
-**A healthcare technology project for making health information easier to understand and care workflows easier to organize.**
+**An AI-assisted health platform that helps people understand medical information, organize health records, and collaborate with healthcare professionals.**
 
 [![React](https://img.shields.io/badge/Frontend-React-61DAFB?logo=react&logoColor=20232A)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Build-Vite-646CFF?logo=vite&logoColor=white)](https://vite.dev/)
@@ -20,11 +20,19 @@
 
 ## Overview
 
-**MedicalAI** is an AI-assisted healthcare platform concept that brings preliminary health information, patient details, and care-support workflows into one digital experience. The project combines a modern web interface with backend APIs, AI integration, and Firebase-based services where configured.
+**CareNova** (proposed brand name; formerly MedicalAI) is an AI-assisted healthcare platform that brings health information, medical report explanations, patient health records, and clinician collaboration into one digital experience. The project combines a modern React + Vite web interface with Express backend APIs, Google Gemini / multi-provider AI integration, and Firebase Authentication where configured.
 
 The aim is to make health information easier to navigate and help users organize relevant care information—not to replace clinicians or emergency services.
 
-> **Medical disclaimer:** MedicalAI is not a medical device or a substitute for professional medical advice, diagnosis, or treatment. AI-generated content may be inaccurate. Do not use it to make urgent or high-stakes medical decisions.
+> **Medical disclaimer:** CareNova is not a medical device or a substitute for professional medical advice, diagnosis, or treatment. AI-generated content may be inaccurate. Do not use it to make urgent or high-stakes medical decisions.
+
+## Brand Identity & Visual System
+
+- **Brand Name:** CareNova *(proposed name — verify trademark and domain availability before commercial launch)*
+- **Tagline:** Smarter Care. Clearer Health.
+- **Colors:** Deep Navy `#071326`, Soft White `#F4F7FC`, Mint Teal `#24D6B0`, Violet `#8065F5`
+- **Typography:** `Manrope` (headings) and `Inter` (interface)
+- **Logo & Icon Assets:** `public/logo.svg`, `public/favicon.svg`, `public/apple-touch-icon.png`, and variants in `public/brand/`
 
 ## Features
 

@@ -39,14 +39,14 @@ export const TermsPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssessment
           <div>
             <h2 className="text-base font-heading font-bold text-slate-900 dark:text-white mb-2">1. Acceptance of Terms</h2>
             <p>
-              By accessing or using the Medical AI platform, interactive clinical demonstrations, or related services, you agree to comply with and be bound by these Terms of Service. If you do not agree to these terms, you should refrain from using the platform.
+              By accessing or using the CareNova platform, interactive clinical demonstrations, or related services, you agree to comply with and be bound by these Terms of Service. If you do not agree to these terms, you should refrain from using the platform.
             </p>
           </div>
 
           <div>
             <h2 className="text-base font-heading font-bold text-slate-900 dark:text-white mb-2">2. Non-Clinical Informational Purpose</h2>
             <p>
-              Medical AI is designed strictly as an assistive educational and preliminary triage organization utility. It is not licensed to practice medicine independently and cannot provide formal medical advice, definitive diagnoses, or pharmaceutical treatment plans.
+              CareNova is designed strictly as an assistive educational and preliminary triage organization utility. It is not licensed to practice medicine independently and cannot provide formal medical advice, definitive diagnoses, or pharmaceutical treatment plans.
             </p>
           </div>
 
@@ -60,7 +60,7 @@ export const TermsPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssessment
           <div>
             <h2 className="text-base font-heading font-bold text-slate-900 dark:text-white mb-2">4. Intellectual Property &amp; Brand</h2>
             <p>
-              All trademarks, algorithms, UI patterns, and structured intake schemas associated with Medical AI are the proprietary intellectual property of Medical AI Technologies Inc.
+              All trademarks, algorithms, UI patterns, and structured intake schemas associated with CareNova are the proprietary intellectual property of CareNova Technologies Inc.
             </p>
           </div>
         </div>

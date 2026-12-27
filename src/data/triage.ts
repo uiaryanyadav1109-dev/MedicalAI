@@ -46,7 +46,7 @@ export const TRIAGE_LEVELS: TriageLevelInfo[] = [
     timeframe: 'Within 1–2 weeks',
     badgeColor: 'border-slate-200 bg-slate-50 text-slate-800',
     description: 'Stable chronic symptom check-ins, routine medication reviews, or scheduled screening follow-ups.',
-    actionGuidance: 'Book standard clinic appointment during routine office hours. Prepare a structured Medical AI handoff note.',
+    actionGuidance: 'Book standard clinic appointment during routine office hours. Prepare a structured CareNova handoff note.',
     exampleScenarios: [
       'Quarterly review of established, controlled hypertension',
       'Annual preventive health check-up preparation',

@@ -38,8 +38,8 @@ export const CoreCapabilitiesSection: React.FC<CoreCapabilitiesSectionProps> = (
         'Ask health questions in plain language or voice and get structured, non-diagnostic guidance grounded in your allergies, medications, and history.',
       highlights: ['English, Hindi & Bengali', 'Profile-aware context', 'Clear safety boundaries'],
       icon: MessageSquareText,
-      accentClass: 'text-[#1769AA] dark:text-[#38BDF8]',
-      iconBgClass: 'bg-blue-50 dark:bg-blue-950/50',
+      accentClass: 'text-[#0EA58A] dark:text-[#24D6B0]',
+      iconBgClass: 'bg-[#24D6B0]/12 dark:bg-[#24D6B0]/15',
       route: '/chat',
       buttonLabel: 'Open Assistant'
     },
@@ -51,8 +51,8 @@ export const CoreCapabilitiesSection: React.FC<CoreCapabilitiesSectionProps> = (
         'Upload blood tests, prescriptions, or imaging summaries (PDF, PNG, JPG) to extract key biomarkers and review plain-language explanations.',
       highlights: ['Reference range comparison', 'Abnormal marker highlights', 'Doctor discussion prompts'],
       icon: FileText,
-      accentClass: 'text-[#0D9488] dark:text-[#2DD4BF]',
-      iconBgClass: 'bg-teal-50 dark:bg-teal-950/50',
+      accentClass: 'text-[#6D4AFF] dark:text-[#A794FF]',
+      iconBgClass: 'bg-[#8065F5]/12 dark:bg-[#8065F5]/15',
       route: '/dashboard/reports',
       buttonLabel: 'Analyze Reports'
     },
@@ -64,7 +64,7 @@ export const CoreCapabilitiesSection: React.FC<CoreCapabilitiesSectionProps> = (
         'Keep your conditions, allergies, medication schedules, and vitals trends in one longitudinal record that you control and can export anytime.',
       highlights: ['Medication reminders', 'Vitals trend charts', 'JSON data export'],
       icon: FolderHeart,
-      accentClass: 'text-[#102A43] dark:text-slate-200',
+      accentClass: 'text-[#071326] dark:text-[#F4F7FC]',
       iconBgClass: 'bg-slate-100 dark:bg-slate-800/70',
       route: '/dashboard/health-records',
       buttonLabel: 'View Records'
@@ -77,8 +77,8 @@ export const CoreCapabilitiesSection: React.FC<CoreCapabilitiesSectionProps> = (
         'Share a time-limited QR pass or 1-page clinical handoff summary with your physician, with explicit patient consent and full access audit logs.',
       highlights: ['Time-bound QR tokens', 'Instant access revocation', 'Verified clinician portal'],
       icon: Stethoscope,
-      accentClass: 'text-[#16865C] dark:text-emerald-400',
-      iconBgClass: 'bg-emerald-50 dark:bg-emerald-950/50',
+      accentClass: 'text-[#0EA58A] dark:text-[#24D6B0]',
+      iconBgClass: 'bg-[#24D6B0]/12 dark:bg-[#24D6B0]/15',
       route: '/for-doctors',
       buttonLabel: 'Explore Collaboration'
     }
@@ -86,15 +86,15 @@ export const CoreCapabilitiesSection: React.FC<CoreCapabilitiesSectionProps> = (
 
   return (
     <section
-      className="py-16 lg:py-22 bg-white dark:bg-[#0E1726] border-b border-[#DCE6EF] dark:border-[#1E2E47] transition-colors"
+      className="py-16 lg:py-22 bg-white dark:bg-[#0B172B] border-b border-[#DCE6EF] dark:border-[#1B2E4F] transition-colors"
       id="features"
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto mb-12 space-y-2.5">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-900/60 text-[#1769AA] dark:text-[#38BDF8] text-xs font-bold uppercase tracking-wider">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#8065F5]/10 dark:bg-[#8065F5]/15 border border-[#8065F5]/30 text-[#6D4AFF] dark:text-[#A794FF] text-xs font-bold uppercase tracking-wider">
             <span>Core Capabilities</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#102A43] dark:text-white tracking-tight">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#071326] dark:text-[#F4F7FC] tracking-tight font-heading">
             Four focused tools for everyday care
           </h2>
           <p className="text-sm sm:text-base text-[#64748B] dark:text-slate-300">

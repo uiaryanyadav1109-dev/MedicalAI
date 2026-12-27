@@ -17,19 +17,19 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
   };
 
   return (
-    <footer className="bg-[#102A43] text-slate-300 border-t border-[#1E2E47] text-sm">
+    <footer className="bg-[#071326] text-slate-300 border-t border-[#1B2E4F] text-sm">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-10">
         {/* Rebalanced Navigation Grid */}
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-12 items-start">
           {/* Brand & Purpose Column */}
           <div className="md:col-span-5 space-y-3.5">
             <div className="cursor-pointer" onClick={() => handleNav('/')}>
-              <MedicalLogo size="md" layout="compact" />
+              <MedicalLogo size="md" layout="full" surface="dark" />
             </div>
             <p className="text-slate-300 text-xs sm:text-sm max-w-sm leading-relaxed">
-              AI-assisted health guidance and connected healthcare tools in one place.
+              Smarter Care. Clearer Health. Understand medical reports, organize your health records, and collaborate with clinicians in one place.
             </p>
-            <div className="flex items-center gap-2 text-xs text-emerald-400">
+            <div className="flex items-center gap-2 text-xs text-[#24D6B0]">
               <ShieldCheck className="w-4 h-4 shrink-0" />
               <span>Patient Consent First • Role-Based Clinician Access</span>
             </div>
@@ -89,7 +89,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                 </li>
                 <li>
                   <button onClick={() => handleNav('/how-it-works')} className="text-slate-300 hover:text-white transition-colors cursor-pointer">
-                    How MedicalAI Works
+                    How CareNova Works
                   </button>
                 </li>
                 <li>
@@ -144,11 +144,11 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
         {/* Bottom Clinical Reassurance Bar */}
         <div className="mt-10 pt-5 border-t border-slate-700/60 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-400">
           <div>
-            © {new Date().getFullYear()} MedicalAI Platform. All rights reserved.
+            © {new Date().getFullYear()} CareNova. Smarter Care. Clearer Health.
           </div>
           <div className="flex items-center gap-2 text-slate-300 text-center md:text-right">
-            <HeartHandshake className="w-4 h-4 text-[#38BDF8] shrink-0" />
-            <span>Preliminary educational triage only. Always consult a licensed physician for diagnosis and medical decisions.</span>
+            <HeartHandshake className="w-4 h-4 text-[#24D6B0] shrink-0" />
+            <span>Informational health guidance only. Always consult a licensed physician for diagnosis and medical decisions.</span>
           </div>
         </div>
       </div>

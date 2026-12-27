@@ -71,7 +71,7 @@ export const ContactPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssessme
             <span>Institutional Inquiries &amp; Clinical Support</span>
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-slate-900 dark:text-white tracking-tight leading-tight">
-            Connect with the Medical AI Clinical Team
+            Connect with the CareNova Clinical Team
           </h1>
           <p className="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
             Whether you are a practicing clinician interested in pre-consultation briefs, a health system exploring a pilot trial, or a patient with feedback, our team is at your service.
@@ -204,7 +204,7 @@ export const ContactPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssessme
                     rows={4}
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                    placeholder="Describe your inquiry, practice needs, or questions regarding Medical AI..."
+                    placeholder="Describe your inquiry, practice needs, or questions regarding CareNova..."
                     className="w-full text-xs p-3 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white focus:ring-2 focus:ring-medical-blue focus:outline-none"
                   />
                 </div>

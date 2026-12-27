@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 156" fill="none">
+  <rect x="74" y="10" width="72" height="72" rx="18" fill="#071326"/>
+  <rect x="104" y="22" width="12" height="48" rx="5" fill="#F4F7FC" fill-opacity="0.16"/>
+  <rect x="86" y="40" width="48" height="12" rx="5" fill="#F4F7FC" fill-opacity="0.16"/>
+  <path d="M84 46H95L101 33L108.5 59L116 28L122.5 53.5L127 46H136" stroke="#24D6B0" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="116" cy="28" r="3.5" fill="#8065F5"/>
+  <circle cx="116" cy="28" r="1.4" fill="#F4F7FC"/>
+  <circle cx="136" cy="46" r="2.6" fill="#24D6B0"/>
+  <text x="110" y="118" text-anchor="middle" font-family="Manrope, Inter, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.6" fill="#071326">Care<tspan fill="#0EA58A">Nova</tspan></text>
+  <text x="110" y="138" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.9" fill="#475569">SMARTER CARE. CLEARER HEALTH.</text>
+</svg>

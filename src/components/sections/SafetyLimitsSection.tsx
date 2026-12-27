@@ -41,7 +41,7 @@ export const SafetyLimitsSection: React.FC = () => {
             AI should know its limits.
           </h2>
           <p className="mt-4 text-base sm:text-lg text-slate-300 leading-relaxed">
-            Medical AI operates within bounded guardrails. Every inference passes through programmatic filters before reaching the user.
+            CareNova operates within bounded guardrails. Every inference passes through programmatic filters before reaching the user.
           </p>
         </div>
 

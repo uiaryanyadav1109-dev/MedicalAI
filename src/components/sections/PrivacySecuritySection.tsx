@@ -120,7 +120,7 @@ export const PrivacySecuritySection: React.FC<PrivacySecuritySectionProps> = ({ 
               <span>Medical Safety Boundary &amp; Transparent Governance</span>
             </h4>
             <p className="text-xs text-[#64748B] dark:text-slate-400 leading-relaxed">
-              AI-generated outputs in MedicalAI are strictly informational—they are not a medical diagnosis, treatment prescription, or emergency dispatch service. For urgent symptoms, contact local emergency services or a licensed clinician immediately.
+              AI-generated outputs in CareNova are strictly informational—they are not a medical diagnosis, treatment prescription, or emergency dispatch service. For urgent symptoms, contact local emergency services or a licensed clinician immediately.
             </p>
           </div>
 

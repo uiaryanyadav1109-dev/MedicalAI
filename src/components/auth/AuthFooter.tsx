@@ -39,7 +39,7 @@ export const AuthFooter: React.FC<AuthFooterProps> = ({ onNavigate }) => {
             Medical Disclaimer
           </button>
           <span className="text-slate-300" aria-hidden="true">·</span>
-          <span>© {new Date().getFullYear()} Medical AI</span>
+          <span>© {new Date().getFullYear()} CareNova</span>
         </div>
       </div>
     </footer>

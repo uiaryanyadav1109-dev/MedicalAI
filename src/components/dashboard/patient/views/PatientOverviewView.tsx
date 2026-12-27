@@ -198,7 +198,7 @@ export const PatientOverviewView: React.FC<{
             <QrCode className="w-6 h-6" />
           </div>
           <div className="text-left md:text-center">
-            <span className="text-xs font-bold block">Medical AI ID</span>
+            <span className="text-xs font-bold block">CareNova ID</span>
             <span className="text-[10px] text-slate-400 block font-mono">Real Machine QR</span>
           </div>
           <button

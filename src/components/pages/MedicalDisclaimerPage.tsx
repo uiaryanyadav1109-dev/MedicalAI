@@ -46,7 +46,7 @@ export const MedicalDisclaimerPage: React.FC<SubPageProps> = ({ onNavigate, onOp
             </h2>
           </div>
           <p className="text-xs sm:text-sm leading-relaxed">
-            Medical AI provides AI-assisted health information, educational translations, and preliminary triage support. <strong>It is not a substitute for diagnosis, clinical evaluation, treatment, or advice from a qualified, licensed healthcare professional.</strong>
+            CareNova provides AI-assisted health information, educational translations, and preliminary triage support. <strong>It is not a substitute for diagnosis, clinical evaluation, treatment, or advice from a qualified, licensed healthcare professional.</strong>
           </p>
           <p className="text-xs sm:text-sm leading-relaxed">
             If you believe you or someone in your care is experiencing a medical emergency, do not delay care to consult digital software. <strong>Seek immediate professional medical assistance or call regional emergency services (108 / 112 in India, 911 in US) immediately.</strong>
@@ -58,7 +58,7 @@ export const MedicalDisclaimerPage: React.FC<SubPageProps> = ({ onNavigate, onOp
           <div>
             <h3 className="text-base font-heading font-bold text-slate-900 dark:text-white mb-2">1. No Doctor-Patient Relationship</h3>
             <p>
-              Use of the Medical AI public website, interactive demonstrations, conversational intake simulations, or document analyzers does not establish a doctor-patient relationship, clinical fiduciary duty, or privileged provider-patient confidentiality between you and Medical AI.
+              Use of the CareNova public website, interactive demonstrations, conversational intake simulations, or document analyzers does not establish a doctor-patient relationship, clinical fiduciary duty, or privileged provider-patient confidentiality between you and CareNova.
             </p>
           </div>
 
@@ -72,7 +72,7 @@ export const MedicalDisclaimerPage: React.FC<SubPageProps> = ({ onNavigate, onOp
           <div>
             <h3 className="text-base font-heading font-bold text-slate-900 dark:text-white mb-2">3. Non-Prescriptive Pharmacology Boundary</h3>
             <p>
-              Medical AI strictly does not prescribe, adjust, alter, dispense, or endorse specific dosages of prescription or over-the-counter pharmaceuticals. All medication organizational tools are intended solely to help patients maintain personal schedules as prescribed by their licensed physician.
+              CareNova strictly does not prescribe, adjust, alter, dispense, or endorse specific dosages of prescription or over-the-counter pharmaceuticals. All medication organizational tools are intended solely to help patients maintain personal schedules as prescribed by their licensed physician.
             </p>
           </div>
 
@@ -86,7 +86,7 @@ export const MedicalDisclaimerPage: React.FC<SubPageProps> = ({ onNavigate, onOp
           <div>
             <h3 className="text-base font-heading font-bold text-slate-900 dark:text-white mb-2">5. Emergency Disclaimers &amp; Routing</h3>
             <p>
-              Medical AI is not directly linked to regional emergency dispatch hardware and cannot autonomously dispatch ambulances. If you observe warning signs such as sudden severe chest pressure, facial droop, acute shortness of breath, uncontrolled bleeding, or loss of consciousness, seek immediate in-person emergency medical care.
+              CareNova is not directly linked to regional emergency dispatch hardware and cannot autonomously dispatch ambulances. If you observe warning signs such as sudden severe chest pressure, facial droop, acute shortness of breath, uncontrolled bleeding, or loss of consciousness, seek immediate in-person emergency medical care.
             </p>
           </div>
         </div>

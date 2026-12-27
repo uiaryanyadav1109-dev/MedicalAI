@@ -283,7 +283,7 @@ export const QrScanSharePage: React.FC<QrScanSharePageProps> = ({
               className="w-full py-2.5 bg-slate-800 hover:bg-slate-700 text-white text-xs font-semibold rounded-xl transition-colors flex items-center justify-center gap-1.5 cursor-pointer"
             >
               <ArrowLeft className="w-4 h-4" />
-              <span>Return to Medical AI Home</span>
+              <span>Return to CareNova Home</span>
             </button>
           </div>
         </div>
@@ -661,7 +661,7 @@ export const QrScanSharePage: React.FC<QrScanSharePageProps> = ({
                         {role || 'clinician'}
                       </span>
                     </div>
-                    <div className="text-[11px] text-slate-400">{user.email || 'verified.clinician@medicalai.org'}</div>
+                    <div className="text-[11px] text-slate-400">{user.email || 'verified.clinician@CareNova.org'}</div>
                   </div>
                 </div>
 

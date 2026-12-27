@@ -85,7 +85,7 @@ export const ForPatientsPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAsse
               More clarity before your next healthcare conversation.
             </h1>
             <p className="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
-              Healthcare can feel overwhelming. Medical AI provides a calm, private space to understand what you are experiencing, decode diagnostic lab tests, and arrive at your doctor's appointment prepared.
+              Healthcare can feel overwhelming. CareNova provides a calm, private space to understand what you are experiencing, decode diagnostic lab tests, and arrive at your doctor's appointment prepared.
             </p>
 
             <div className="flex flex-wrap gap-4 pt-2">

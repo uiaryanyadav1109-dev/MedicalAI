@@ -7,44 +7,52 @@
   --font-heading: "Manrope", "Plus Jakarta Sans", sans-serif;
   --font-mono: "JetBrains Mono", monospace;
 
-  /* Master Healthcare Brand Palette */
-  --color-medical-primary: #1769AA;
-  --color-medical-navy: #102A43;
-  --color-medical-teal: #16A6A1;
-  --color-medical-soft: #F5F9FC;
+  /* CareNova Brand Palette */
+  --color-carenova-navy: #071326;
+  --color-carenova-soft: #F4F7FC;
+  --color-carenova-mint: #24D6B0;
+  --color-carenova-violet: #8065F5;
+
+  --color-medical-primary: #0EA58A;
+  --color-medical-navy: #071326;
+  --color-medical-teal: #24D6B0;
+  --color-medical-violet: #8065F5;
+  --color-medical-soft: #F4F7FC;
   --color-medical-surface: #FFFFFF;
-  --color-medical-text: #243447;
-  --color-medical-muted: #64748B;
+  --color-medical-text: #071326;
+  --color-medical-muted: #475569;
   --color-medical-success: #16865C;
   --color-medical-warning: #D97706;
   --color-medical-error: #DC2626;
   --color-medical-border: #DCE6EF;
 
   /* Backward Compatibility Tokens */
-  --color-clinical-navy: #102A43;
-  --color-clinical-blue: #1769AA;
-  --color-medical-blue: #1769AA;
+  --color-clinical-navy: #071326;
+  --color-clinical-blue: #8065F5;
+  --color-medical-blue: #0EA58A;
 }
 
 @layer base {
   :root {
-    --bg-main: #F5F9FC;
-    --text-main: #243447;
+    --bg-main: #F4F7FC;
+    --text-main: #071326;
     --card-bg: #FFFFFF;
     --card-border: #DCE6EF;
-    --primary-blue: #1769AA;
-    --deep-navy: #102A43;
-    --health-teal: #16A6A1;
+    --primary-blue: #0EA58A;
+    --deep-navy: #071326;
+    --health-teal: #24D6B0;
+    --accent-violet: #8065F5;
   }
 
   .dark {
-    --bg-main: #0B1320;
-    --text-main: #F1F5F9;
-    --card-bg: #111D30;
-    --card-border: #1E2E47;
-    --primary-blue: #38BDF8;
-    --deep-navy: #0F172A;
-    --health-teal: #2DD4BF;
+    --bg-main: #071326;
+    --text-main: #F4F7FC;
+    --card-bg: #0D1B35;
+    --card-border: #1B2E4F;
+    --primary-blue: #24D6B0;
+    --deep-navy: #071326;
+    --health-teal: #24D6B0;
+    --accent-violet: #8065F5;
     color-scheme: dark;
   }
 

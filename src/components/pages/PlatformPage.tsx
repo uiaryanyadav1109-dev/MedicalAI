@@ -24,7 +24,7 @@ export const PlatformPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssessm
             System Architecture
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-            The Medical AI Platform
+            The CareNova Platform
           </h1>
           <p className="mt-4 text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
             An assistive clinical intelligence layer engineered to ingest unstructured health narratives, validate findings against biological standards, and prepare structured clinical briefings.
@@ -87,7 +87,7 @@ export const PlatformPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssessm
         <div className="space-y-12">
           <SectionHeader
             title="Interactive Platform Sandbox"
-            description="Explore key modules of the Medical AI stack using illustrative demonstration data."
+            description="Explore key modules of the CareNova stack using illustrative demonstration data."
           />
 
           <div className="space-y-10">

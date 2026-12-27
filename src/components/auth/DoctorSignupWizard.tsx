@@ -136,7 +136,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
     // Step 4: Workflow
     modalities: ['in_person', 'video_emr', 'sbar_review', 'ai_triage'] as string[],
     languages: ['English', 'Hindi'] as string[],
-    emrSystem: 'MedicalAI Native & FHIR Standard',
+    emrSystem: 'CareNova Native & FHIR Standard',
     patientVolumeDaily: '15-25 Patients',
 
     // Step 5: Compliance
@@ -929,7 +929,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
                   onChange={(e) => setFormData({ ...formData, emrSystem: e.target.value })}
                   className="w-full text-xs p-3 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
                 >
-                  <option value="MedicalAI Native & FHIR Standard">MedicalAI Native (FHIR JSON R4)</option>
+                  <option value="CareNova Native & FHIR Standard">CareNova Native (FHIR JSON R4)</option>
                   <option value="Epic Systems Interconnect">Epic Systems Interconnect</option>
                   <option value="Cerner / Oracle Health Millennium">Cerner / Oracle Health</option>
                   <option value="AthenaHealth Open API">AthenaHealth Platform</option>
@@ -983,12 +983,12 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
                 {
                   key: 'agreedAiCopilotOversight',
                   title: 'Clinical Autonomy & AI Copilot Responsibility Attestation',
-                  desc: 'I acknowledge that MedicalAI provides supportive clinical intelligence and preliminary triage assessments. As the licensed clinician, I retain ultimate diagnostic and therapeutic judgment for all patient decisions.'
+                  desc: 'I acknowledge that CareNova provides supportive clinical intelligence and preliminary triage assessments. As the licensed clinician, I retain ultimate diagnostic and therapeutic judgment for all patient decisions.'
                 },
                 {
                   key: 'agreedTermsAndDisclaimer',
-                  title: 'MedicalAI Institutional Terms of Service Acceptance',
-                  desc: 'I have read and accepted the MedicalAI Professional Platform Terms of Service and Medical Disclaimer.'
+                  title: 'CareNova Institutional Terms of Service Acceptance',
+                  desc: 'I have read and accepted the CareNova Professional Platform Terms of Service and Medical Disclaimer.'
                 }
               ].map((item) => {
                 const checked = formData[item.key as keyof typeof formData] as boolean;

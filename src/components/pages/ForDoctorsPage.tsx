@@ -31,7 +31,7 @@ export const ForDoctorsPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAsses
     {
       icon: Shield,
       title: 'Physician Autonomy Preserved',
-      desc: 'Zero automated diagnostic claims. Medical AI produces preliminary triage context while keeping the attending clinician as the sole authority.'
+      desc: 'Zero automated diagnostic claims. CareNova produces preliminary triage context while keeping the attending clinician as the sole authority.'
     },
     {
       icon: FileText,
@@ -59,7 +59,7 @@ export const ForDoctorsPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAsses
               Better clinical context. More focused face-to-face time.
             </h1>
             <p className="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
-              Medical AI prepares structured, standardized intake briefs prior to the clinical encounter. Reclaim examination time without sacrificing thorough clinical history or patient trust.
+              CareNova prepares structured, standardized intake briefs prior to the clinical encounter. Reclaim examination time without sacrificing thorough clinical history or patient trust.
             </p>
 
             <div className="flex flex-wrap gap-4 pt-2">

@@ -246,7 +246,7 @@ export const ChatSidebar: React.FC<ChatSidebarProps> = ({
             </div>
             <div>
               <h2 className="text-xs font-bold text-slate-900 dark:text-white leading-tight">
-                Medical AI Assistant
+                CareNova Assistant
               </h2>
               <span className="text-[10px] text-slate-400 dark:text-slate-500">
                 Clinical Intelligence

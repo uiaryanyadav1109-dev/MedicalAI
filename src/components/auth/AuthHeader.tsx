@@ -15,7 +15,7 @@ export const AuthHeader: React.FC<AuthHeaderProps> = ({ currentMode, onNavigate 
       <button
         onClick={() => onNavigate('/')}
         className="group text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 rounded cursor-pointer"
-        aria-label="Medical AI home"
+        aria-label="CareNova home"
       >
         <MedicalLogo size="sm" layout="compact" />
       </button>

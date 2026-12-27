@@ -98,8 +98,8 @@ export const Navbar: React.FC<NavbarProps> = ({
           {/* Logo & Brand Identity */}
           <button
             onClick={() => handleNavClick('/')}
-            className="group text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1769AA] rounded-lg cursor-pointer shrink-0"
-            aria-label="MedicalAI Home"
+            className="group text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#24D6B0] rounded-lg cursor-pointer shrink-0"
+            aria-label="CareNova Home"
           >
             <MedicalLogo size="md" layout="full" />
           </button>
@@ -173,7 +173,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                         {user?.name || (role === 'doctor' ? 'Dr. Sarah Chen, MD' : 'Patient Account')}
                       </p>
                       <p className="text-[11px] text-[#64748B] dark:text-slate-400 truncate">
-                        {user?.email || 'authenticated@medicalai.local'}
+                        {user?.email || 'authenticated@CareNova.local'}
                       </p>
                     </div>
 
@@ -217,7 +217,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 </button>
                 <button
                   onClick={() => handleNavClick('/signup')}
-                  className="px-3.5 xl:px-4 py-2 text-xs xl:text-[13px] font-bold text-white bg-[#1769AA] hover:bg-[#102A43] active:bg-[#0B1320] rounded-xl shadow-xs hover:shadow transition-all flex items-center gap-1.5 cursor-pointer whitespace-nowrap"
+                  className="px-3.5 xl:px-4 py-2 text-xs xl:text-[13px] font-bold text-[#071326] bg-[#24D6B0] hover:bg-[#1EC19E] active:bg-[#16A688] rounded-xl shadow-xs hover:shadow transition-all flex items-center gap-1.5 cursor-pointer whitespace-nowrap"
                 >
                   <span>Get Started</span>
                   <ArrowRight className="w-3.5 h-3.5" />

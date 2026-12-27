@@ -385,7 +385,7 @@ export const ChatMessageItem: React.FC<ChatMessageItemProps> = ({
           <div className={`flex items-center gap-2 mb-1.5 ${isUser ? 'justify-end' : 'justify-between'}`}>
             <div className={`flex items-center gap-2 ${isUser ? 'flex-row-reverse' : ''}`}>
               <span className="text-xs font-semibold text-slate-900 dark:text-slate-100">
-                {isUser ? 'You' : 'Medical AI Assistant'}
+                {isUser ? 'You' : 'CareNova Assistant'}
               </span>
               <span className="text-[11px] text-slate-400 dark:text-slate-500">
                 {new Date(message.timestamp).toLocaleTimeString([], {

@@ -35,7 +35,7 @@ export const ForgotPasswordPage: React.FC<ForgotPasswordPageProps> = ({ onNaviga
       await authService.requestPasswordReset(email);
       setIsSubmitted(true);
     } catch {
-      setError("We couldn't connect to Medical AI. Check your connection and try again.");
+      setError("We couldn't connect to CareNova. Check your connection and try again.");
     } finally {
       setIsLoading(false);
     }
@@ -96,7 +96,7 @@ export const ForgotPasswordPage: React.FC<ForgotPasswordPageProps> = ({ onNaviga
                   Reset your password
                 </h1>
                 <p className="text-xs sm:text-sm text-[#64748B] dark:text-slate-400 leading-relaxed">
-                  Enter the email associated with your Medical AI account and we'll help you reset your password.
+                  Enter the email associated with your CareNova account and we'll help you reset your password.
                 </p>
               </div>
 

@@ -77,7 +77,7 @@ export const ResetPasswordPage: React.FC<ResetPasswordPageProps> = ({ onNavigate
                   Password Updated
                 </h1>
                 <p className="text-xs sm:text-sm text-[#64748B] dark:text-slate-300 leading-relaxed">
-                  Your password has been updated successfully. You can now use your new password to access Medical AI.
+                  Your password has been updated successfully. You can now use your new password to access CareNova.
                 </p>
               </div>
 
@@ -99,7 +99,7 @@ export const ResetPasswordPage: React.FC<ResetPasswordPageProps> = ({ onNavigate
                   Update your password
                 </h1>
                 <p className="text-xs sm:text-sm text-[#64748B] dark:text-slate-400">
-                  Please choose a strong password for your Medical AI account.
+                  Please choose a strong password for your CareNova account.
                 </p>
               </div>
 

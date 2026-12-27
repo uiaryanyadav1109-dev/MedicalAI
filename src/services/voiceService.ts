@@ -1,5 +1,5 @@
 /**
- * Medical AI Voice Service
+ * CareNova Voice Service
  * Comprehensive Speech-to-Text (STT) and Multilingual Text-to-Speech (TTS) Engine
  * Supports:
  * - Real Web Speech Recognition (SpeechRecognition / webkitSpeechRecognition)

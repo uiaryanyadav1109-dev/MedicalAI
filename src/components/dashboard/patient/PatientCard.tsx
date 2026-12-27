@@ -178,7 +178,7 @@ export const PatientCard: React.FC<PatientCardProps> = ({
     if (navigator.share) {
       navigator
         .share({
-          title: `Medical AI Digital Patient Card: ${patientName}`,
+          title: `CareNova Digital Patient Card: ${patientName}`,
           text: `Authorized Emergency Medical ID for ${patientName} (${patientIdCode})`,
           url: shareUrl
         })
@@ -240,7 +240,7 @@ export const PatientCard: React.FC<PatientCardProps> = ({
           // Header text
           ctx.fillStyle = '#60a5fa';
           ctx.font = 'bold 28px "JetBrains Mono", monospace';
-          ctx.fillText('MEDICAL AI', 180, 115);
+          ctx.fillText('CareNova', 180, 115);
 
           ctx.fillStyle = '#ffffff';
           ctx.font = '900 36px "Plus Jakarta Sans", sans-serif';
@@ -422,7 +422,7 @@ export const PatientCard: React.FC<PatientCardProps> = ({
           ctx.fillText('SECURITY LEVEL 4 · ISO/IEC 7810 ID-1 STANDARD · 24H ENCRYPTED TOKEN', 80, 885);
 
           ctx.fillStyle = '#3b82f6';
-          ctx.fillText('MEDICAL AI SECURE CLINICAL IDENTITY REGISTRY', 1250, 885);
+          ctx.fillText('CareNova SECURE CLINICAL IDENTITY REGISTRY', 1250, 885);
         } else {
           // ================= RENDER BACK =================
           // Magnetic stripe
@@ -620,7 +620,7 @@ export const PatientCard: React.FC<PatientCardProps> = ({
                 </div>
                 <div>
                   <div className="text-[10px] sm:text-xs font-mono tracking-widest uppercase text-blue-400 font-bold leading-none">
-                    MEDICAL AI
+                    CareNova
                   </div>
                   <div className="text-xs sm:text-sm font-extrabold tracking-tight text-white mt-0.5">
                     CLINICAL PATIENT ID

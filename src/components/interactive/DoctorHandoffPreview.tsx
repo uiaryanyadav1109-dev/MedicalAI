@@ -73,7 +73,7 @@ export const DoctorHandoffPreview: React.FC = () => {
           <div className="border-b border-slate-200 pb-3 flex items-start justify-between">
             <div>
               <div className="font-mono text-[10px] text-slate-400 uppercase tracking-wider">
-                Clinical Intake Brief · Medical AI
+                Clinical Intake Brief · CareNova
               </div>
               <div className="text-base font-bold text-slate-900 mt-0.5">
                 Pre-Consultation Clinical Synopsis

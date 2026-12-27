@@ -22,7 +22,7 @@ export const AboutPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssessment
               Restoring clarity to health information.
             </h1>
             <p className="text-base sm:text-lg text-[#64748B] dark:text-slate-300 leading-relaxed font-normal">
-              MedicalAI was conceived around a single foundational conviction: technology should make health context calmer, more structured, and more collaborative between humans—never more disconnected or alarming.
+              CareNova was conceived around a single foundational conviction: technology should make health context calmer, more structured, and more collaborative between humans—never more disconnected or alarming.
             </p>
           </div>
 
@@ -83,7 +83,7 @@ export const AboutPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssessment
         <div className="bg-[#102A43] text-white rounded-3xl p-8 sm:p-12 border border-[#1E2E47] shadow-2xl space-y-6">
           <div className="border-b border-[#1E2E47] pb-4">
             <span className="text-xs font-bold uppercase tracking-wider text-[#38BDF8]">Our Ethical Pledge</span>
-            <h2 className="text-2xl font-extrabold text-white mt-1">What MedicalAI Will Never Do</h2>
+            <h2 className="text-2xl font-extrabold text-white mt-1">What CareNova Will Never Do</h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs text-slate-300">

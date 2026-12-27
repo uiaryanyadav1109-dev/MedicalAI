@@ -25,7 +25,7 @@ export class ErrorBoundary extends Component<Props, State> {
   }
 
   public componentDidCatch(error: Error, errorInfo: ErrorInfo) {
-    console.error('[MedicalAI ErrorBoundary] Caught render exception:', error, errorInfo);
+    console.error('[CareNova ErrorBoundary] Caught render exception:', error, errorInfo);
     (window as any).__lastReactError = {
       message: error?.message,
       stack: error?.stack,
@@ -57,7 +57,7 @@ export class ErrorBoundary extends Component<Props, State> {
                 {this.props.fallbackTitle || 'Component Rendering Error'}
               </h2>
               <p className="text-xs text-slate-500 dark:text-slate-400">
-                A non-critical rendering error was intercepted safely by the Medical AI Clinical Safety Guardian.
+                A non-critical rendering error was intercepted safely by the CareNova Clinical Safety Guardian.
               </p>
             </div>
 

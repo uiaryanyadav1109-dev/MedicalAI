@@ -1,5 +1,5 @@
 /**
- * Medical AI — Clinician & Doctor Login Credentials
+ * CareNova — Clinician & Doctor Login Credentials
  * Authoritative demo and test accounts for clinical triage, EMR handoffs, and physician workflows.
  */
 

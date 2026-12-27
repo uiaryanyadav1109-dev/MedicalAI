@@ -178,7 +178,7 @@ export const DoctorQrAccessModal: React.FC<DoctorQrAccessModalProps> = ({
       requesterId: user?.id || 'doc-1',
       requesterName: user?.name || 'Dr. Sarah Chen, MD',
       requesterRole: 'doctor',
-      requesterEmail: user?.email || 'sarah.chen@medicalai.org',
+      requesterEmail: user?.email || 'sarah.chen@CareNova.org',
       requesterOrganization: 'Metro Clinical Reference Center',
       reason,
       explanation: trimmedExp,

@@ -146,7 +146,7 @@ export const ChatHeader: React.FC<ChatHeaderProps> = ({
           <div className="min-w-0 flex-1 group">
             <div className="flex items-center gap-2">
               <h1 className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white truncate">
-                {conversation?.title || 'Medical AI Consultation'}
+                {conversation?.title || 'CareNova Consultation'}
               </h1>
               <button
                 onClick={() => {

@@ -394,7 +394,7 @@ export const PatientIdentityVerificationView: React.FC<PatientIdentityVerificati
                     Identity verification is completely optional
                   </div>
                   <p className="text-xs text-slate-500 dark:text-slate-400">
-                    You can continue utilizing medical AI symptom checks, vitals logging, emergency SOS, and appointments without verifying a government ID.
+                    You can continue utilizing CareNova symptom checks, vitals logging, emergency SOS, and appointments without verifying a government ID.
                   </p>
                 </div>
                 <button

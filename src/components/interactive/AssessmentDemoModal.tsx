@@ -372,7 +372,7 @@ export const AssessmentDemoModal: React.FC<AssessmentDemoModalProps> = ({ isOpen
               </div>
 
               <div className="p-3 bg-slate-100 dark:bg-slate-800/60 rounded-lg text-[11px] text-slate-500 dark:text-slate-400">
-                Medical AI provides preliminary triage context, not clinical medical diagnosis.
+                CareNova provides preliminary triage context, not clinical medical diagnosis.
               </div>
             </div>
           )}

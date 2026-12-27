@@ -460,7 +460,7 @@ function AppContent() {
   return (
     <>
       <EmergencySosCountdownModal />
-      <ErrorBoundary fallbackTitle="Medical AI Application Guard">
+      <ErrorBoundary fallbackTitle="CareNova Application Guard">
         {renderContent()}
       </ErrorBoundary>
     </>

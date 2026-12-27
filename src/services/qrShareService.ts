@@ -428,7 +428,7 @@ class QrShareService {
         status: 'active',
         patientIdCode: rec.patientIdCode || 'MAI-80429',
         maskedPatientName: this.maskPatientName(rec.patientName),
-        institutionName: 'MedicalAI Institutional Health Network',
+        institutionName: 'CareNova Institutional Health Network',
         requiresReasonAndConsent: true,
         expiresAt: rec.expiresAt
       }
