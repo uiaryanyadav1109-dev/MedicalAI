@@ -198,12 +198,12 @@ export const ResetPasswordPage: React.FC<ResetPasswordPageProps> = ({ onNavigate
                       <Check className={`w-3.5 h-3.5 ${criteria.minLength ? 'text-emerald-600' : 'text-slate-300'}`} />
                       <span>8+ characters</span>
                     </div>
-                    <div className={`flex items-center gap-1.5 ${criteria.hasUpper ? 'text-emerald-600 font-medium' : ''}`}>
-                      <Check className={`w-3.5 h-3.5 ${criteria.hasUpper ? 'text-emerald-600' : 'text-slate-300'}`} />
+                    <div className={`flex items-center gap-1.5 ${criteria.hasUppercase ? 'text-emerald-600 font-medium' : ''}`}>
+                      <Check className={`w-3.5 h-3.5 ${criteria.hasUppercase ? 'text-emerald-600' : 'text-slate-300'}`} />
                       <span>Uppercase letter</span>
                     </div>
-                    <div className={`flex items-center gap-1.5 ${criteria.hasLower ? 'text-emerald-600 font-medium' : ''}`}>
-                      <Check className={`w-3.5 h-3.5 ${criteria.hasLower ? 'text-emerald-600' : 'text-slate-300'}`} />
+                    <div className={`flex items-center gap-1.5 ${criteria.hasLowercase ? 'text-emerald-600 font-medium' : ''}`}>
+                      <Check className={`w-3.5 h-3.5 ${criteria.hasLowercase ? 'text-emerald-600' : 'text-slate-300'}`} />
                       <span>Lowercase letter</span>
                     </div>
                     <div className={`flex items-center gap-1.5 ${criteria.hasNumber ? 'text-emerald-600 font-medium' : ''}`}>

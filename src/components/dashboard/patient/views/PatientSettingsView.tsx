@@ -269,8 +269,9 @@ export const PatientSettingsView: React.FC<PatientSettingsViewProps> = ({ onNavi
   const [deletePassword, setDeletePassword] = useState('');
   const [deleteError, setDeleteError] = useState<string | null>(null);
 
-  const handleExportData = () => {
-    const archive = {
+  const handleExportData = async () => {
+    const patientId = user?.id || 'pat-1';
+    let archive: any = {
       patient: user,
       consultations: clinicalStore.getConsultations(),
       vitals: clinicalStore.getVitals(),
@@ -280,6 +281,21 @@ export const PatientSettingsView: React.FC<PatientSettingsViewProps> = ({ onNavi
       handoffs: clinicalStore.getHandoffs(),
       exportedAt: new Date().toISOString()
     };
+
+    try {
+      const token = localStorage.getItem('medical_ai_token');
+      const res = await fetch(`/api/clinical/patient/${encodeURIComponent(patientId)}/export`, {
+        headers: token ? { Authorization: `Bearer ${token}` } : {}
+      });
+      if (res.ok) {
+        const data = await res.json();
+        if (data?.success && data.export) {
+          archive = data.export;
+        }
+      }
+    } catch {
+      // Fallback to local clinicalStore archive if server is unreachable
+    }
 
     const blob = new Blob([JSON.stringify(archive, null, 2)], { type: 'application/json' });
     const url = URL.createObjectURL(blob);
@@ -314,7 +330,7 @@ Exported from verified patient health portal.`;
     showNotificationToast('Emergency clinical passport text summary downloaded.');
   };
 
-  const handleConfirmAccountDeletion = (e: React.FormEvent) => {
+  const handleConfirmAccountDeletion = async (e: React.FormEvent) => {
     e.preventDefault();
     setDeleteError(null);
 
@@ -322,6 +338,23 @@ Exported from verified patient health portal.`;
     if (!validation.isValid) {
       setDeleteError(validation.error || 'Invalid deletion confirmation.');
       return;
+    }
+
+    try {
+      const token = localStorage.getItem('medical_ai_token');
+      await fetch('/api/auth/account', {
+        method: 'DELETE',
+        headers: {
+          'Content-Type': 'application/json',
+          ...(token ? { Authorization: `Bearer ${token}` } : {})
+        },
+        body: JSON.stringify({
+          patientId: user?.id || 'pat-1',
+          confirmation: 'DELETE'
+        })
+      });
+    } catch {
+      // Proceed with local session purge even if server is offline
     }
 
     // Purge local storage and session data

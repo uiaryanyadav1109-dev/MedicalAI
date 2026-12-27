@@ -10,6 +10,7 @@ import express from 'express';
 import crypto from 'crypto';
 import { medicalDb } from './medicalDb';
 import { createClinicalCopilotApiRouter } from './clinicalCopilotApi';
+import { attachAuthContext, authorizePatientAccess, AuthenticatedRequest } from './authMiddleware';
 import {
   VitalDataPoint,
   MedicationItem,
@@ -39,6 +40,7 @@ import { runClinicianAccountManagementTests } from '../services/__tests__/clinic
 
 export function createClinicalApiRouter() {
   const router = express.Router();
+  router.use(attachAuthContext);
 
   // Mount AI Clinical Copilot Subrouter
   const copilotRouter = createClinicalCopilotApiRouter();
@@ -46,12 +48,13 @@ export function createClinicalApiRouter() {
   router.use('/doctor/copilot', copilotRouter);
 
   // 1. GET /api/clinical/patient/:patientId - Full clinical record packet
-  router.get('/patient/:patientId', (req, res) => {
+  router.get('/patient/:patientId', (req: AuthenticatedRequest, res) => {
     const { patientId } = req.params;
     if (!patientId) {
       res.status(400).json({ success: false, error: 'patientId is required' });
       return;
     }
+    if (!authorizePatientAccess(req, res, patientId)) return;
 
     const user = medicalDb.getUserById(patientId);
     const vitals = medicalDb.getVitals(patientId);
@@ -77,19 +80,49 @@ export function createClinicalApiRouter() {
     });
   });
 
+  // 1.5. GET /api/clinical/patient/:patientId/export - Patient Data Export (JSON)
+  router.get('/patient/:patientId/export', (req: AuthenticatedRequest, res) => {
+    const { patientId } = req.params;
+    if (!patientId) {
+      res.status(400).json({ success: false, error: 'patientId is required' });
+      return;
+    }
+    if (!authorizePatientAccess(req, res, patientId)) return;
+
+    const user = medicalDb.getUserById(patientId);
+    const exportPayload = {
+      exportedAt: new Date().toISOString(),
+      patientId,
+      profile: user || null,
+      vitals: medicalDb.getVitals(patientId),
+      medications: medicalDb.getMedications(patientId),
+      consultations: medicalDb.getConsultations(patientId),
+      reports: medicalDb.getReports(patientId),
+      handoffs: medicalDb.getHandoffs(patientId),
+      qrAccessRequests: medicalDb.getQrAccessRequests(patientId),
+      qrAccessAuditLogs: medicalDb.getQrAccessAuditLogs(patientId)
+    };
+
+    res.setHeader('Content-Disposition', `attachment; filename="medicalai-export-${patientId}.json"`);
+    res.json({ success: true, export: exportPayload });
+  });
+
   // 2. Vitals Endpoints
-  router.get('/vitals', (req, res) => {
+  router.get('/vitals', (req: AuthenticatedRequest, res) => {
     const patientId = (req.query.patientId as string) || 'pat-1';
+    if (!authorizePatientAccess(req, res, patientId)) return;
     const vitals = medicalDb.getVitals(patientId);
     res.json({ success: true, vitals });
   });
 
-  router.post('/vitals', (req, res) => {
+  router.post('/vitals', (req: AuthenticatedRequest, res) => {
     const body = req.body as VitalDataPoint;
     if (!body) {
       res.status(400).json({ success: false, error: 'Measurement payload is required' });
       return;
     }
+    const targetPatientId = body.patientId || 'pat-1';
+    if (!authorizePatientAccess(req, res, targetPatientId)) return;
 
     const hasBp = Boolean(body.systolic && body.diastolic);
     const hasHeartRate = Boolean(body.heartRate || (body.type === 'heart_rate' && body.value));

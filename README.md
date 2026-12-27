@@ -30,15 +30,11 @@ The aim is to make health information easier to navigate and help users organize
 
 | Capability | Purpose |
 |---|---|
-| AI health assistant | Ask health-related questions and receive general informational responses |
-| Preliminary symptom guidance | Organize reported symptoms into non-diagnostic information |
-| Patient profile | Keep relevant profile and health details organized |
-| Patient ID and QR workflows | Support quick access to selected patient information |
-| Emergency support concept | Support an SOS flow and location sharing where implemented and configured |
-| Medication reminders | Help users track scheduled reminders where implemented |
-| Doctor portal | Support a more structured patient-care workflow where implemented |
-| Accessibility direction | Multilingual and voice-oriented interaction goals |
-| Responsive experience | Build toward usability across screen sizes and devices |
+| AI Health Assistant | Context-aware informational health guidance in English, Hindi, and Bengali |
+| Medical Report Explainer | Upload PDF/image lab reports for biomarker extraction and plain-language explanations |
+| Health Records | Track conditions, allergies, medication schedules, vitals trends, and JSON data export |
+| Doctor Collaboration | Time-limited, patient-authorized QR record sharing and structured 1-page clinician handoffs |
+| Security & Data Rights | HMAC-SHA256 session tokens, server-side RBAC/ownership checks, and account deletion (`DELETE /api/auth/account`) |
 
 **Feature status:** Availability depends on the current code and deployment configuration. Treat features as implemented only after verifying them in the repository and testing them end to end.
 

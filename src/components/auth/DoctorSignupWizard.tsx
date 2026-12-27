@@ -1148,6 +1148,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
         isOpen={isChooserOpen}
         onClose={() => setIsChooserOpen(false)}
         onSelectAccount={handleSelectGoogleAccount}
+        requestedRole="doctor"
       />
     </div>
   );

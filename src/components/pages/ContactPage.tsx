@@ -26,9 +26,10 @@ export const ContactPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssessme
   });
 
   const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
   const [errorMessage, setErrorMessage] = useState('');
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!formData.fullName.trim() || !formData.email.trim() || !formData.message.trim()) {
       setErrorMessage('Please fill in all required fields (Name, Email, Message).');
@@ -41,7 +42,24 @@ export const ContactPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssessme
     }
 
     setErrorMessage('');
-    setSubmitted(true);
+    setSubmitting(true);
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(formData)
+      });
+      const data = await res.json();
+      if (!res.ok || !data?.success) {
+        setErrorMessage(data?.error || 'Unable to submit inquiry right now. Please try again.');
+        return;
+      }
+      setSubmitted(true);
+    } catch {
+      setErrorMessage('Network error while submitting inquiry. Please try again.');
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (

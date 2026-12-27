@@ -112,21 +112,30 @@ export const PrivacySecuritySection: React.FC<PrivacySecuritySectionProps> = ({ 
           })}
         </div>
 
-        {/* Verified Practices Banner with Legal Links */}
+        {/* Medical Safety Boundary & Compliance Banner */}
         <div className="rounded-2xl bg-white dark:bg-[#111D30] border border-[#DCE6EF] dark:border-[#1E2E47] p-6 sm:p-8 shadow-sm flex flex-col md:flex-row items-center justify-between gap-6 text-left">
-          <div className="space-y-1 max-w-2xl">
+          <div className="space-y-1.5 max-w-2xl">
             <h4 className="text-sm font-bold text-[#102A43] dark:text-white flex items-center gap-2">
               <ShieldAlert className="w-4 h-4 text-[#D97706]" />
-              <span>Transparent Compliance Commitment</span>
+              <span>Medical Safety Boundary &amp; Transparent Governance</span>
             </h4>
             <p className="text-xs text-[#64748B] dark:text-slate-400 leading-relaxed">
-              We present our security capabilities truthfully without claiming unverified third-party certifications. Data is retained under patient-directed consent models.
+              AI-generated outputs in MedicalAI are strictly informational—they are not a medical diagnosis, treatment prescription, or emergency dispatch service. For urgent symptoms, contact local emergency services or a licensed clinician immediately.
             </p>
           </div>
 
           <div className="flex flex-wrap items-center gap-3 shrink-0">
             {onNavigate && (
               <>
+                <button
+                  onClick={() => {
+                    onNavigate('/medical-disclaimer');
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                  }}
+                  className="px-4 py-2 text-xs font-semibold text-amber-800 dark:text-amber-300 bg-amber-50 dark:bg-amber-950/60 hover:bg-amber-100 rounded-xl transition-colors cursor-pointer"
+                >
+                  Medical Disclaimer
+                </button>
                 <button
                   onClick={() => {
                     onNavigate('/privacy');

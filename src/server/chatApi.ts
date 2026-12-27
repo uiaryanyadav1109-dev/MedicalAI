@@ -604,6 +604,38 @@ export function createChatApiRouter() {
   router.use('/auth', createAuthApiRouter());
   router.use('/identity', createIdentityApiRouter());
 
+  // Contact / Support Inquiry Endpoint
+  router.post('/contact', (req, res) => {
+    const { fullName, email, role, organization, subject, message } = req.body || {};
+    if (!fullName || !email || !message) {
+      res.status(400).json({
+        success: false,
+        error: 'Full name, email, and message are required.'
+      });
+      return;
+    }
+    const emailStr = String(email).trim();
+    if (!emailStr.includes('@') || !emailStr.includes('.')) {
+      res.status(400).json({
+        success: false,
+        error: 'Please provide a valid email address.'
+      });
+      return;
+    }
+
+    const referenceId = `INQ-${Date.now().toString(36).toUpperCase()}`;
+    res.status(201).json({
+      success: true,
+      referenceId,
+      receivedAt: new Date().toISOString(),
+      summary: {
+        role: role || 'patient',
+        hasOrganization: Boolean(organization),
+        hasSubject: Boolean(subject)
+      }
+    });
+  });
+
   // Network host discovery endpoint for real scannable QR codes
   router.get('/network/host', (req, res) => {
     try {

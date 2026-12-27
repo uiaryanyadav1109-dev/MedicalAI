@@ -72,51 +72,49 @@ export const DoctorQueueView: React.FC<DoctorQueueViewProps> = ({
   // History expanded state per patient
   const [expandedHistoryPatientId, setExpandedHistoryPatientId] = useState<string | null>(null);
 
+  const loadData = async (isBackground = false) => {
+    if (!isBackground) {
+      setLoading(true);
+    }
+    setError(null);
+    try {
+      const dashboard = await clinicalStore.fetchDoctorDashboard();
+      if (dashboard) setMetrics(dashboard);
+
+      const res = await clinicalStore.fetchDoctorPatients({
+        tier: filterTier,
+        department: departmentFilter,
+        status: statusFilter,
+        search: search,
+        sort: sortBy
+      });
+
+      if (res && res.patients) {
+        setPatients(res.patients);
+      } else {
+        setPatients(clinicalStore.getPatients());
+      }
+      setLastSynced(new Date());
+    } catch (err: any) {
+      if (!isBackground) {
+        setError('Unable to load clinical queue from server. Offline fallback enabled.');
+      }
+      setPatients(clinicalStore.getPatients());
+    } finally {
+      if (!isBackground) {
+        setLoading(false);
+      }
+    }
+  };
+
   useEffect(() => {
     let isMounted = true;
 
-    const safeLoadData = async (isBackground = false) => {
-      if (!isBackground) {
-        setLoading(true);
-      }
-      setError(null);
-      try {
-        const dashboard = await clinicalStore.fetchDoctorDashboard();
-        if (isMounted && dashboard) setMetrics(dashboard);
-
-        const res = await clinicalStore.fetchDoctorPatients({
-          tier: filterTier,
-          department: departmentFilter,
-          status: statusFilter,
-          search: search,
-          sort: sortBy
-        });
-
-        if (!isMounted) return;
-        if (res && res.patients) {
-          setPatients(res.patients);
-        } else {
-          setPatients(clinicalStore.getPatients());
-        }
-        setLastSynced(new Date());
-      } catch (err: any) {
-        if (!isMounted) return;
-        if (!isBackground) {
-          setError('Unable to load clinical queue from server. Offline fallback enabled.');
-        }
-        setPatients(clinicalStore.getPatients());
-      } finally {
-        if (isMounted && !isBackground) {
-          setLoading(false);
-        }
-      }
-    };
-
-    safeLoadData();
+    loadData();
 
     // Live refresh polling every 15 seconds for real-time updates from patient portal and Android app
     const pollInterval = setInterval(() => {
-      safeLoadData(true);
+      if (isMounted) loadData(true);
     }, 15000);
 
     const unsub = clinicalStore.subscribe(() => {

@@ -421,6 +421,7 @@ export interface User {
   // Doctor & Clinician specific fields
   npi?: string;
   specialty?: string;
+  hospital?: string;
   hospitalAffiliation?: string;
   licenseNumber?: string;
   department?: string;

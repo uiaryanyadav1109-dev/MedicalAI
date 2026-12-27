@@ -3,10 +3,9 @@ import { RoutePath } from '../../types';
 import { HeroSection } from '../sections/HeroSection';
 import { CoreCapabilitiesSection } from '../sections/CoreCapabilitiesSection';
 import { HowItWorksSection } from '../sections/HowItWorksSection';
-import { AudienceTabsSection } from '../sections/AudienceTabsSection';
-import { EmergencySafetySection } from '../sections/EmergencySafetySection';
 import { PrivacySecuritySection } from '../sections/PrivacySecuritySection';
 import { FaqSection } from '../sections/FaqSection';
+import { FinalCtaSection } from '../sections/FinalCtaSection';
 
 interface HomePageProps {
   onOpenAssessment: () => void;
@@ -20,26 +19,23 @@ export const HomePage: React.FC<HomePageProps> = ({
 }) => {
   return (
     <div className="space-y-0">
-      {/* 1. Hero Section: Heading, 1-Sentence Desc, CTAs, Authentic Healthcare Image */}
+      {/* 1. Concise Hero & Patient Value Proposition */}
       <HeroSection onOpenAssessment={onOpenAssessment} onNavigate={onNavigate} />
 
-      {/* 2. Essential Product Features: 10 Core Capabilities with 1-Sentence Descriptions */}
+      {/* 2. Four Main Capabilities: AI Assistant, Report Explainer, Health Records, Doctor Collaboration */}
       <CoreCapabilitiesSection onNavigate={onNavigate} onOpenAssessment={onOpenAssessment} />
 
-      {/* 3. Short How It Works Section: 4-Step Visual Journey */}
+      {/* 3. Simple Visual Explanation of How It Works */}
       <HowItWorksSection onOpenAssessment={onOpenAssessment} onNavigate={onNavigate} />
 
-      {/* 4. Patient and Doctor Benefits */}
-      <AudienceTabsSection onNavigate={onNavigate} onOpenAssessment={onOpenAssessment} />
-
-      {/* 5. Emergency Safety & Clinical Red-Flag Interceptors */}
-      <EmergencySafetySection />
-
-      {/* 6. Concise Privacy and Trust Section */}
+      {/* 4. Privacy, Security & Medical Safety */}
       <PrivacySecuritySection onNavigate={onNavigate} />
 
-      {/* 7. Essential FAQs */}
-      <FaqSection />
+      {/* 5. Short FAQ */}
+      <FaqSection compact onNavigate={onNavigate} />
+
+      {/* 6. Final CTA */}
+      <FinalCtaSection onOpenAssessment={onOpenAssessment} onNavigate={onNavigate} />
     </div>
   );
 };

@@ -10,9 +10,16 @@ import express from 'express';
 import { medicalDb } from './medicalDb';
 import { User, EmergencyContact, PatientOnboardingData } from '../types';
 import { findDoctorCredential, doctorCredentialToUser } from '../data/doctorCredentials';
+import {
+  issueSessionToken,
+  attachAuthContext,
+  authorizePatientAccess,
+  AuthenticatedRequest
+} from './authMiddleware';
 
 export function createAuthApiRouter() {
   const router = express.Router();
+  router.use(attachAuthContext);
 
   // 1. POST /api/auth/signin
   router.post('/signin', (req, res) => {
@@ -33,7 +40,7 @@ export function createAuthApiRouter() {
         const docUser = medicalDb.getUserById(matchedDoctor.id) || doctorCredentialToUser(matchedDoctor);
         res.json({
           success: true,
-          token: `token-${Date.now()}-${matchedDoctor.id}`,
+          token: issueSessionToken(docUser),
           user: docUser
         });
         return;
@@ -45,7 +52,7 @@ export function createAuthApiRouter() {
         if (docUser) {
           res.json({
             success: true,
-            token: `token-${Date.now()}-doc-1`,
+            token: issueSessionToken(docUser),
             user: docUser
           });
           return;
@@ -55,12 +62,14 @@ export function createAuthApiRouter() {
       // Check if it's the patient demo account
       if (email.toLowerCase().includes('aryan') || email.toLowerCase().includes('demo') || email.toLowerCase().includes('patient')) {
         const demoUser = medicalDb.getUserById('pat-1');
-        res.json({
-          success: true,
-          token: `token-${Date.now()}-pat-1`,
-          user: demoUser
-        });
-        return;
+        if (demoUser) {
+          res.json({
+            success: true,
+            token: issueSessionToken(demoUser),
+            user: demoUser
+          });
+          return;
+        }
       }
 
       res.status(401).json({
@@ -72,7 +81,7 @@ export function createAuthApiRouter() {
 
     res.json({
       success: true,
-      token: `token-${Date.now()}-${user.id}`,
+      token: issueSessionToken(user),
       user
     });
   });
@@ -114,7 +123,7 @@ export function createAuthApiRouter() {
 
     res.status(201).json({
       success: true,
-      token: `token-${Date.now()}-${newId}`,
+      token: issueSessionToken(created),
       user: created
     });
   });
@@ -152,7 +161,7 @@ export function createAuthApiRouter() {
 
       res.json({
         success: true,
-        token: `token-google-${Date.now()}-${existing.id}`,
+        token: issueSessionToken(updated),
         user: updated,
         isNewUser: false
       });
@@ -194,7 +203,7 @@ export function createAuthApiRouter() {
 
     res.status(201).json({
       success: true,
-      token: `token-google-${Date.now()}-${newId}`,
+      token: issueSessionToken(created),
       user: created,
       isNewUser: true
     });
@@ -244,14 +253,15 @@ export function createAuthApiRouter() {
 
     res.json({
       success: true,
-      token: `token-${Date.now()}-${userId}`,
+      token: issueSessionToken(updated),
       user: updated
     });
   });
 
   // 4. GET /api/auth/me
-  router.get('/me', (req, res) => {
-    const patientId = (req.query.patientId as string) || 'pat-1';
+  router.get('/me', (req: AuthenticatedRequest, res) => {
+    const patientId = req.authUser?.userId || (req.query.patientId as string) || 'pat-1';
+    if (!authorizePatientAccess(req, res, patientId)) return;
     const user = medicalDb.getUserById(patientId);
     if (!user) {
       res.status(404).json({ success: false, error: 'User not found' });
@@ -261,10 +271,49 @@ export function createAuthApiRouter() {
   });
 
   // 5. PUT /api/auth/profile
-  router.put('/profile', (req, res) => {
-    const { id = 'pat-1', ...updates } = req.body || {};
-    const updated = medicalDb.updateUser(id, updates);
+  router.put('/profile', (req: AuthenticatedRequest, res) => {
+    const { id = 'pat-1', role: _ignoredRole, ...updates } = req.body || {};
+    const targetId = req.authUser?.userId || id;
+    if (!authorizePatientAccess(req, res, targetId)) return;
+    const updated = medicalDb.updateUser(targetId, updates);
     res.json({ success: true, user: updated });
+  });
+
+  // 5.5 DELETE /api/auth/account - Explicit patient/user account & record deletion
+  router.delete('/account', (req: AuthenticatedRequest, res) => {
+    const { patientId, confirmation } = req.body || {};
+    const targetId = req.authUser?.userId || patientId || (req.query.patientId as string);
+    if (!targetId) {
+      res.status(400).json({ success: false, error: 'Account ID is required.' });
+      return;
+    }
+    if (!authorizePatientAccess(req, res, targetId)) return;
+    if (confirmation !== 'DELETE') {
+      res.status(400).json({
+        success: false,
+        error: 'Explicit confirmation ("DELETE") is required to delete an account.'
+      });
+      return;
+    }
+
+    const db = medicalDb.read();
+    db.users = (db.users || []).filter((u) => u.id !== targetId);
+    db.vitals = (db.vitals || []).filter((v) => v.patientId !== targetId);
+    db.medications = (db.medications || []).filter((m) => m.patientId !== targetId);
+    db.consultations = (db.consultations || []).filter((c) => c.patientId !== targetId);
+    db.reports = (db.reports || []).filter((r) => r.patientId !== targetId);
+    db.handoffs = (db.handoffs || []).filter((h) => h.patientId !== targetId);
+    db.emergencyEvents = (db.emergencyEvents || []).filter((e) => e.patientId !== targetId);
+    if (db.identityVerifications && db.identityVerifications[targetId]) {
+      delete db.identityVerifications[targetId];
+    }
+    medicalDb.write(db);
+
+    res.json({
+      success: true,
+      deletedAccountId: targetId,
+      message: 'Account and associated personal health records have been permanently deleted.'
+    });
   });
 
   // 6. Emergency Contacts Management
