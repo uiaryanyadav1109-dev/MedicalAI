@@ -104,7 +104,7 @@
       "phone": "+1 (555) 720-4491",
       "officePhone": "+1 (555) 720-4491 ext. 204",
       "pagerNumber": "PAGER-8042",
-      "workingStatus": "on_duty",
+      "workingStatus": "in_surgery",
       "teamId": "team-acute-med-a",
       "teamName": "Acute Medicine & Rapid Triage Team A"
     },
@@ -423,6 +423,33 @@
       "emergencyContacts": [
         {
           "id": "ec-1798384825325",
+          "name": "Priya Sharma",
+          "relationship": "Spouse",
+          "phone": "+1 (555) 702-8820",
+          "isPrimary": true,
+          "isActive": true
+        }
+      ],
+      "hasCompletedOnboarding": true
+    },
+    {
+      "id": "pat-e2e-1798385477369",
+      "name": "Rohan Sharma",
+      "email": "rohan.1798385477369@health.me",
+      "role": "patient",
+      "patientId": "MAI-46545",
+      "phone": "+1 (555) 702-8819",
+      "mrn": "MAI-46545",
+      "bloodGroup": "B+",
+      "allergies": [
+        "Penicillin"
+      ],
+      "medicalConditions": [
+        "Stage 1 Hypertension"
+      ],
+      "emergencyContacts": [
+        {
+          "id": "ec-1798385477369",
           "name": "Priya Sharma",
           "relationship": "Spouse",
           "phone": "+1 (555) 702-8820",
@@ -907,6 +934,86 @@
     }
   ],
   "reports": [
+    {
+      "id": "rep-corrupt-1798385477369",
+      "patientId": "pat-e2e-1798385477369",
+      "title": "Damaged Laboratory Scan",
+      "date": "2026-12-27",
+      "doctor": "Dr. Sarah Chen, MD",
+      "hospital": "Metro Clinical Reference Center",
+      "status": "normal",
+      "reviewStatus": "unreviewed",
+      "processingStatus": "processed",
+      "retryCount": 1,
+      "uploadDate": "2026-12-27T15:31:17.620Z",
+      "ocrConfidence": 94,
+      "clinicianComments": [],
+      "followUpTasks": [],
+      "auditHistory": [
+        {
+          "timestamp": "2026-12-27T15:31:17.651Z",
+          "action": "RETRY_INITIATED",
+          "actor": "Clinical Document Engine",
+          "details": "Attempt #1: Optical extraction re-processed with image contrast enhancement and table rectification."
+        },
+        {
+          "timestamp": "2026-12-27T15:31:17.620Z",
+          "action": "UPLOADED",
+          "actor": "Patient Portal Ingestion",
+          "details": "Document uploaded: Damaged Laboratory Scan (1.0 MB). Generated secure checksum recorded."
+        }
+      ]
+    },
+    {
+      "id": "rep-e2e-1798385477369",
+      "patientId": "pat-e2e-1798385477369",
+      "title": "Comprehensive Metabolic Panel & Lipid Screen",
+      "category": "Laboratory Diagnostics",
+      "date": "2026-12-27",
+      "doctor": "Dr. Sarah Chen, MD",
+      "hospital": "Metro Clinical Reference Center",
+      "status": "critical",
+      "summary": "Serum Creatinine 1.4 mg/dL (Elevated). Total Cholesterol 220 mg/dL.",
+      "reviewStatus": "reviewed",
+      "results": [
+        {
+          "testName": "Serum Creatinine",
+          "parameter": "Serum Creatinine",
+          "value": "1.4",
+          "unit": "mg/dL",
+          "normalRange": "0.7 - 1.2 mg/dL",
+          "status": "high"
+        },
+        {
+          "testName": "Estimated GFR",
+          "parameter": "Estimated GFR",
+          "value": "58",
+          "unit": "mL/min/1.73m²",
+          "normalRange": "> 60 mL/min",
+          "status": "low"
+        }
+      ],
+      "auditHistory": [
+        {
+          "timestamp": "2026-12-27T15:31:17.437Z",
+          "action": "REVIEWED",
+          "actor": "Dr. Sarah Chen, MD (NPI: 1942850192)",
+          "details": "Review status updated from UNREVIEWED to REVIEWED. Note: Confirmed mild renal insufficiency; scheduled repeat renal function panel in 4 weeks."
+        },
+        {
+          "timestamp": "2026-12-27T15:31:17.406Z",
+          "action": "UPLOADED",
+          "actor": "Patient Portal",
+          "details": "Initial report ingestion."
+        }
+      ],
+      "uploadDate": "2026-12-27T15:31:17.406Z",
+      "processingStatus": "processed",
+      "retryCount": 0,
+      "ocrConfidence": 96,
+      "clinicianComments": [],
+      "followUpTasks": []
+    },
     {
       "id": "rep-corrupt-1798384825325",
       "patientId": "pat-e2e-1798384825325",
@@ -1785,6 +1892,57 @@
     }
   ],
   "handoffs": [
+    {
+      "id": "h-e2e-1798385477369",
+      "patientId": "pat-e2e-1798385477369",
+      "patientName": "Rohan Sharma",
+      "mrn": "MRN-90284",
+      "duration": "3 days",
+      "date": "2026-12-27",
+      "chiefConcern": "Hypertension with mild creatinine elevation",
+      "hpiSynopsis": "Ambulatory blood pressure elevation. Serum creatinine 1.4 mg/dL.",
+      "currentMedications": [
+        "Amlodipine 5mg PO daily"
+      ],
+      "recentVitalsSummary": "BP 142/88 mmHg, HR 72 bpm",
+      "labHighlights": [
+        "Creatinine 1.4 mg/dL",
+        "eGFR 58 mL/min"
+      ],
+      "patientQuestions": [
+        "Should I adjust my salt intake?"
+      ],
+      "actionsCompleted": [
+        "Reviewed metabolic panel and renal profile",
+        "Signed lab certification",
+        "Initiated Amlodipine 5mg PO daily"
+      ],
+      "outstandingTasks": [
+        "Repeat creatinine and GFR in 4 weeks",
+        "Check ambulatory BP log at next visit"
+      ],
+      "followUpNeeds": "Routine attending review within current shift",
+      "authorClinician": "Dr. Sarah Chen, MD",
+      "handoffState": "completed",
+      "consentStatus": "authorized",
+      "status": "reviewed",
+      "version": 2,
+      "submissionToken": "tok-handoff-1798385477369",
+      "auditLog": [
+        {
+          "timestamp": "2026-12-27T15:31:17.567Z",
+          "action": "CREATED",
+          "actor": "Dr. Sarah Chen, MD",
+          "details": "Structured patient handoff brief created and saved to shared EHR"
+        },
+        {
+          "timestamp": "2026-12-27T15:31:17.592Z",
+          "action": "MODIFIED",
+          "actor": "Dr. Sarah Chen, MD",
+          "details": "Handoff updated to version 2 by Dr. Sarah Chen, MD (doctor)"
+        }
+      ]
+    },
     {
       "id": "h-e2e-1798384825325",
       "patientId": "pat-e2e-1798384825325",
@@ -5665,6 +5823,55 @@
       "caseStatus": "pending_review",
       "vitalsSummary": "Pending intake telemetry",
       "lastUpdated": "2026-12-27T15:25:16.073Z"
+    },
+    {
+      "id": "pat-e2e-1798385477369",
+      "name": "Rohan Sharma",
+      "mrn": "MAI-46545",
+      "age": 28,
+      "gender": "Not specified",
+      "bloodType": "B+",
+      "phone": "+1 (555) 702-8819",
+      "email": "rohan.1798385477369@health.me",
+      "lastVisit": "2026-12-27",
+      "triageStatus": "emergency",
+      "activeConditions": [
+        "Stage 1 Hypertension"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "assignedDoctor": "Dr. Sarah Chen, MD",
+      "department": "General Medicine",
+      "triageReason": "New patient registered; pending intake review.",
+      "waitTimeMinutes": 0,
+      "caseStatus": "reviewed",
+      "vitalsSummary": "Pending intake telemetry",
+      "lastUpdated": "2026-12-27T15:31:17.539Z",
+      "priorityOverrides": [
+        {
+          "id": "ovr-1798385477539-883",
+          "previousPriority": "urgent",
+          "newPriority": "emergency",
+          "overrideReason": "Acute Hypertensive Crisis with diaphoresis",
+          "overriddenBy": "Dr. Sarah Chen, MD",
+          "timestamp": "2026-12-27T15:31:17.539Z"
+        },
+        {
+          "id": "ovr-1798385477511-604",
+          "previousPriority": "prompt_evaluation",
+          "newPriority": "urgent",
+          "overrideReason": "Mild creatinine elevation combined with BP spike requires accelerated subacute follow-up.",
+          "overriddenBy": "Dr. Sarah Chen, MD",
+          "overriddenByNpi": "1942850192",
+          "timestamp": "2026-12-27T15:31:17.511Z"
+        }
+      ],
+      "prioritySource": "clinician",
+      "priorityAssignedAt": "2026-12-27T15:31:17.539Z",
+      "priorityAssignedBy": "Dr. Sarah Chen, MD",
+      "priorityExplanation": "Clinician Override (Dr. Sarah Chen, MD): Acute Hypertensive Crisis with diaphoresis",
+      "isClinicianConfirmedEmergency": true
     }
   ],
   "clinicalTasks": [
@@ -5848,6 +6055,41 @@
     }
   ],
   "doctorAssessments": [
+    {
+      "id": "asm-e2e-1798385477369",
+      "patientId": "pat-e2e-1798385477369",
+      "consultationId": "c-test",
+      "clinicianId": "doc-1",
+      "clinicianName": "Dr. Sarah Chen, MD",
+      "clinicianNpi": "1942850192",
+      "hospitalAffiliation": "Metro Clinical Reference Center",
+      "chiefComplaint": "Post-Lab Review & Hypertension Management",
+      "clinicalImpression": "Stage 1 Essential Hypertension with mild baseline renal insufficiency.",
+      "differentialDiagnosis": [
+        "Essential Hypertension",
+        "Renovascular Disease"
+      ],
+      "triageCategory": "prompt_evaluation",
+      "recommendedPlan": "Initiate lifestyle sodium restriction; recheck renal panel and ambulatory BP log.",
+      "orders": [],
+      "isDraft": false,
+      "isSigned": true,
+      "lastSavedAt": "2026-12-27T15:31:17.461Z",
+      "amendments": [],
+      "auditLog": [
+        {
+          "timestamp": "2026-12-27T15:31:17.461Z",
+          "action": "DRAFT_SAVED",
+          "actor": "Dr. Sarah Chen, MD"
+        },
+        {
+          "timestamp": "2026-12-27T15:31:17.473Z",
+          "action": "FINALIZED_AND_SIGNED",
+          "actor": "Dr. Sarah Chen, MD"
+        }
+      ],
+      "signedAt": "2026-12-27T15:31:17.473Z"
+    },
     {
       "id": "asm-e2e-1798384825325",
       "patientId": "pat-e2e-1798384825325",
@@ -6237,9 +6479,165 @@
       "signedBy": "Dr. Sarah Chen, MD (NPI: 1942850192)",
       "signedAt": "2026-12-27T15:20:25.403Z",
       "notes": "Confirmed mild renal insufficiency; scheduled repeat renal function panel in 4 weeks."
+    },
+    "rep-e2e-1798385477369": {
+      "signedBy": "Dr. Sarah Chen, MD (NPI: 1942850192)",
+      "signedAt": "2026-12-27T15:31:17.437Z",
+      "notes": "Confirmed mild renal insufficiency; scheduled repeat renal function panel in 4 weeks."
     }
   },
   "auditLogs": [
+    {
+      "id": "aud-1798385477698-843",
+      "timestamp": "2026-12-27T15:31:17.698Z",
+      "actor": "Dr. Sarah Chen, MD",
+      "actorId": "doc-1",
+      "actorRole": "doctor",
+      "action": "AUDIT_LOG_EXPORTED",
+      "targetEntity": "audit_centre",
+      "outcome": "SUCCESS",
+      "details": "Exported institutional clinical safety and workflow audit log archive.",
+      "ip": "10.240.12.8",
+      "ipAddress": "10.240.12.8",
+      "platform": "Web Portal EMR v4.2"
+    },
+    {
+      "id": "aud-1798385477678-509",
+      "timestamp": "2026-12-27T15:31:17.678Z",
+      "actor": "Dr. Sarah Chen, MD",
+      "actorId": "doc-1",
+      "actorRole": "doctor",
+      "action": "PRESCRIPTION_SIGNED",
+      "targetEntity": "medication_order",
+      "patientId": "pat-1",
+      "recordId": "med-ord-test-44",
+      "outcome": "SUCCESS",
+      "details": "Signed clinical order for Lisinopril 10mg PO daily after reviewing renal panel.",
+      "ip": "10.240.12.8",
+      "ipAddress": "10.240.12.8",
+      "platform": "Web Portal EMR v4.2"
+    },
+    {
+      "id": "aud-1798385477633-664",
+      "timestamp": "2026-12-27T15:31:17.633Z",
+      "actor": "Patient Portal",
+      "actorId": "doc-1",
+      "actorRole": "doctor",
+      "action": "UPLOAD_MEDICAL_DOCUMENT",
+      "targetEntity": "patient",
+      "patientId": "pat-e2e-1798385477369",
+      "recordId": "pat-e2e-1798385477369",
+      "outcome": "SUCCESS",
+      "details": "Uploaded Damaged Laboratory Scan (Type: general). File size: undefined.",
+      "ip": "10.240.12.8",
+      "ipAddress": "10.240.12.8",
+      "platform": "Web Portal EMR v4.2"
+    },
+    {
+      "id": "aud-1798385477605-176",
+      "timestamp": "2026-12-27T15:31:17.605Z",
+      "actor": "Dr. Sarah Chen, MD",
+      "actorId": "doc-1",
+      "actorRole": "doctor",
+      "action": "UPDATE_HANDOFF_BRIEF",
+      "targetEntity": "patient",
+      "patientId": "pat-e2e-1798385477369",
+      "recordId": "pat-e2e-1798385477369",
+      "outcome": "SUCCESS",
+      "details": "Updated handoff h-e2e-1798385477369 to version 2",
+      "ip": "10.240.12.8",
+      "ipAddress": "10.240.12.8",
+      "platform": "Web Portal EMR v4.2"
+    },
+    {
+      "id": "aud-1798385477579-172",
+      "timestamp": "2026-12-27T15:31:17.579Z",
+      "actor": "Dr. Sarah Chen, MD",
+      "actorId": "doc-1",
+      "actorRole": "doctor",
+      "action": "CREATE_HANDOFF_BRIEF",
+      "targetEntity": "patient",
+      "patientId": "pat-e2e-1798385477369",
+      "recordId": "pat-e2e-1798385477369",
+      "outcome": "SUCCESS",
+      "details": "Created structured handoff h-e2e-1798385477369 for Rohan Sharma",
+      "ip": "10.240.12.8",
+      "ipAddress": "10.240.12.8",
+      "platform": "Web Portal EMR v4.2"
+    },
+    {
+      "id": "aud-1798385477552-995",
+      "timestamp": "2026-12-27T15:31:17.552Z",
+      "actor": "Dr. Sarah Chen, MD",
+      "actorId": "doc-1",
+      "actorRole": "doctor",
+      "action": "CLINICIAN_PRIORITY_OVERRIDE",
+      "targetEntity": "patient",
+      "patientId": "pat-e2e-1798385477369",
+      "recordId": "pat-e2e-1798385477369",
+      "outcome": "SUCCESS",
+      "details": "Priority changed from URGENT to EMERGENCY. Justification: Acute Hypertensive Crisis with diaphoresis",
+      "ip": "10.240.12.8",
+      "ipAddress": "10.240.12.8",
+      "platform": "Web Portal EMR v4.2"
+    },
+    {
+      "id": "aud-1798385477524-820",
+      "timestamp": "2026-12-27T15:31:17.524Z",
+      "actor": "Dr. Sarah Chen, MD",
+      "actorId": "doc-1",
+      "actorRole": "doctor",
+      "action": "CLINICIAN_PRIORITY_OVERRIDE",
+      "targetEntity": "patient",
+      "patientId": "pat-e2e-1798385477369",
+      "recordId": "pat-e2e-1798385477369",
+      "outcome": "SUCCESS",
+      "details": "Priority changed from PROMPT_EVALUATION to URGENT. Justification: Mild creatinine elevation combined with BP spike requires accelerated subacute follow-up.",
+      "ip": "10.240.12.8",
+      "ipAddress": "10.240.12.8",
+      "platform": "Web Portal EMR v4.2"
+    },
+    {
+      "id": "aud-ord-create-1798385477498",
+      "timestamp": "2026-12-27T15:31:17.498Z",
+      "actor": "Dr. Sarah Chen, MD (NPI: 1942850192)",
+      "action": "MEDICATION_ORDER_DRAFTED",
+      "patientId": "pat-e2e-1798385477369",
+      "outcome": "SUCCESS",
+      "details": "Created medication order draft for Amlodipine 5mg PO daily. Allergy alerts: 0, Interactions: 0"
+    },
+    {
+      "id": "aud-1798385477449-994",
+      "timestamp": "2026-12-27T15:31:17.449Z",
+      "actor": "Dr. Sarah Chen, MD",
+      "actorId": "doc-1",
+      "actorRole": "doctor",
+      "action": "UPDATE_REPORT_REVIEW_STATUS",
+      "targetEntity": "patient",
+      "patientId": "pat-e2e-1798385477369",
+      "recordId": "pat-e2e-1798385477369",
+      "outcome": "SUCCESS",
+      "details": "Report rep-e2e-1798385477369 review status set to reviewed",
+      "ip": "10.240.12.8",
+      "ipAddress": "10.240.12.8",
+      "platform": "Web Portal EMR v4.2"
+    },
+    {
+      "id": "aud-1798385477419-760",
+      "timestamp": "2026-12-27T15:31:17.419Z",
+      "actor": "Patient Portal",
+      "actorId": "doc-1",
+      "actorRole": "doctor",
+      "action": "UPLOAD_MEDICAL_DOCUMENT",
+      "targetEntity": "patient",
+      "patientId": "pat-e2e-1798385477369",
+      "recordId": "pat-e2e-1798385477369",
+      "outcome": "SUCCESS",
+      "details": "Uploaded Comprehensive Metabolic Panel & Lipid Screen (Type: general). File size: undefined.",
+      "ip": "10.240.12.8",
+      "ipAddress": "10.240.12.8",
+      "platform": "Web Portal EMR v4.2"
+    },
     {
       "id": "aud-1798384825696-776",
       "timestamp": "2026-12-27T15:20:25.696Z",
@@ -13127,146 +13525,6 @@
       "ip": "10.240.12.8",
       "ipAddress": "10.240.12.8",
       "platform": "Web Portal EMR v4.2"
-    },
-    {
-      "id": "aud-1791715406027-718",
-      "timestamp": "2026-10-11T10:43:26.027Z",
-      "actor": "Dr. Sarah Chen, MD",
-      "actorId": "doc-1",
-      "actorRole": "doctor",
-      "action": "VIEW_DOCTOR_DASHBOARD",
-      "targetEntity": "clinical_system",
-      "outcome": "SUCCESS",
-      "details": "Accessed clinical dashboard overview & telemetry metrics",
-      "ip": "10.240.12.8",
-      "ipAddress": "10.240.12.8",
-      "platform": "Web Portal EMR v4.2"
-    },
-    {
-      "id": "aud-1791715406001-174",
-      "timestamp": "2026-10-11T10:43:26.001Z",
-      "actor": "Dr. Sarah Chen, MD",
-      "actorId": "doc-1",
-      "actorRole": "doctor",
-      "action": "VIEW_DOCTOR_DASHBOARD",
-      "targetEntity": "clinical_system",
-      "outcome": "SUCCESS",
-      "details": "Accessed clinical dashboard overview & telemetry metrics",
-      "ip": "10.240.12.8",
-      "ipAddress": "10.240.12.8",
-      "platform": "Web Portal EMR v4.2"
-    },
-    {
-      "id": "aud-1791715405984-123",
-      "timestamp": "2026-10-11T10:43:25.984Z",
-      "actor": "Dr. Sarah Chen, MD",
-      "actorId": "doc-1",
-      "actorRole": "doctor",
-      "action": "VIEW_DOCTOR_DASHBOARD",
-      "targetEntity": "clinical_system",
-      "outcome": "SUCCESS",
-      "details": "Accessed clinical dashboard overview & telemetry metrics",
-      "ip": "10.240.12.8",
-      "ipAddress": "10.240.12.8",
-      "platform": "Web Portal EMR v4.2"
-    },
-    {
-      "id": "aud-1791715405146-833",
-      "timestamp": "2026-10-11T10:43:25.146Z",
-      "actor": "Dr. Sarah Chen, MD",
-      "actorId": "doc-1",
-      "actorRole": "doctor",
-      "action": "VIEW_DOCTOR_DASHBOARD",
-      "targetEntity": "clinical_system",
-      "outcome": "SUCCESS",
-      "details": "Accessed clinical dashboard overview & telemetry metrics",
-      "ip": "10.240.12.8",
-      "ipAddress": "10.240.12.8",
-      "platform": "Web Portal EMR v4.2"
-    },
-    {
-      "id": "aud-1791715405113-327",
-      "timestamp": "2026-10-11T10:43:25.113Z",
-      "actor": "Dr. Sarah Chen, MD",
-      "actorId": "doc-1",
-      "actorRole": "doctor",
-      "action": "VIEW_DOCTOR_DASHBOARD",
-      "targetEntity": "clinical_system",
-      "outcome": "SUCCESS",
-      "details": "Accessed clinical dashboard overview & telemetry metrics",
-      "ip": "10.240.12.8",
-      "ipAddress": "10.240.12.8",
-      "platform": "Web Portal EMR v4.2"
-    },
-    {
-      "id": "aud-1791715405086-47",
-      "timestamp": "2026-10-11T10:43:25.086Z",
-      "actor": "Dr. Sarah Chen, MD",
-      "actorId": "doc-1",
-      "actorRole": "doctor",
-      "action": "VIEW_DOCTOR_DASHBOARD",
-      "targetEntity": "clinical_system",
-      "outcome": "SUCCESS",
-      "details": "Accessed clinical dashboard overview & telemetry metrics",
-      "ip": "10.240.12.8",
-      "ipAddress": "10.240.12.8",
-      "platform": "Web Portal EMR v4.2"
-    },
-    {
-      "id": "aud-1791715370670-189",
-      "timestamp": "2026-10-11T10:42:50.670Z",
-      "actor": "Dr. Sarah Chen, MD",
-      "actorId": "doc-1",
-      "actorRole": "doctor",
-      "action": "VIEW_DOCTOR_DASHBOARD",
-      "targetEntity": "clinical_system",
-      "outcome": "SUCCESS",
-      "details": "Accessed clinical dashboard overview & telemetry metrics",
-      "ip": "10.240.12.8",
-      "ipAddress": "10.240.12.8",
-      "platform": "Web Portal EMR v4.2"
-    },
-    {
-      "id": "aud-1791715370650-231",
-      "timestamp": "2026-10-11T10:42:50.650Z",
-      "actor": "Dr. Sarah Chen, MD",
-      "actorId": "doc-1",
-      "actorRole": "doctor",
-      "action": "VIEW_DOCTOR_DASHBOARD",
-      "targetEntity": "clinical_system",
-      "outcome": "SUCCESS",
-      "details": "Accessed clinical dashboard overview & telemetry metrics",
-      "ip": "10.240.12.8",
-      "ipAddress": "10.240.12.8",
-      "platform": "Web Portal EMR v4.2"
-    },
-    {
-      "id": "aud-1791715370635-859",
-      "timestamp": "2026-10-11T10:42:50.635Z",
-      "actor": "Dr. Sarah Chen, MD",
-      "actorId": "doc-1",
-      "actorRole": "doctor",
-      "action": "VIEW_DOCTOR_DASHBOARD",
-      "targetEntity": "clinical_system",
-      "outcome": "SUCCESS",
-      "details": "Accessed clinical dashboard overview & telemetry metrics",
-      "ip": "10.240.12.8",
-      "ipAddress": "10.240.12.8",
-      "platform": "Web Portal EMR v4.2"
-    },
-    {
-      "id": "aud-1791715369675-476",
-      "timestamp": "2026-10-11T10:42:49.675Z",
-      "actor": "Dr. Sarah Chen, MD",
-      "actorId": "doc-1",
-      "actorRole": "doctor",
-      "action": "VIEW_DOCTOR_DASHBOARD",
-      "targetEntity": "clinical_system",
-      "outcome": "SUCCESS",
-      "details": "Accessed clinical dashboard overview & telemetry metrics",
-      "ip": "10.240.12.8",
-      "ipAddress": "10.240.12.8",
-      "platform": "Web Portal EMR v4.2"
     }
   ],
   "escalationPolicies": [
@@ -13369,6 +13627,41 @@
     }
   ],
   "medicationOrders": [
+    {
+      "id": "rx-order-1798385477498",
+      "patientId": "pat-e2e-1798385477369",
+      "patientName": "Rohan Sharma",
+      "mrn": "MAI-46545",
+      "orderType": "new",
+      "name": "Amlodipine 5mg PO daily",
+      "strength": "5mg",
+      "dosage": "5mg",
+      "route": "Oral",
+      "frequency": "Once daily in morning",
+      "duration": "Ongoing / Chronic",
+      "instructions": "Take 1 tablet daily in the morning",
+      "indication": "Hypertension monotherapy in setting of mild creatinine elevation",
+      "prescriberName": "Dr. Sarah Chen, MD",
+      "prescriberNpi": "1942850192",
+      "prescriberRole": "doctor",
+      "status": "draft",
+      "createdAt": "2026-12-27T15:31:17.498Z",
+      "updatedAt": "2026-12-27T15:31:17.498Z",
+      "auditHistory": [
+        {
+          "id": "aud-ord-1798385477498",
+          "timestamp": "2026-12-27T15:31:17.498Z",
+          "action": "DRAFTED",
+          "actorName": "Dr. Sarah Chen, MD",
+          "actorNpi": "1942850192",
+          "actorRole": "doctor",
+          "details": "Medication order draft initiated for Amlodipine 5mg PO daily (5mg, Once daily in morning). E-Prescribing transmission set to draft-only."
+        }
+      ],
+      "allergyWarnings": [],
+      "interactionWarnings": [],
+      "transmissionStatus": "draft_only"
+    },
     {
       "id": "rx-order-1798384825468",
       "patientId": "pat-e2e-1798384825325",
@@ -13816,7 +14109,7 @@
       "role": "doctor",
       "specialty": "Internal Medicine & Cardiopulmonary Triage",
       "department": "Cardiopulmonary & Internal Medicine",
-      "workingStatus": "on_duty",
+      "workingStatus": "in_surgery",
       "assignedPatientsCount": 4,
       "npi": "1942850192",
       "pagerNumber": "PAGER-8042",
@@ -14215,6 +14508,17 @@
     }
   ],
   "clinicianAuditLogs": [
+    {
+      "id": "aud-1798385477775-0lvk",
+      "timestamp": "2026-12-27T15:31:17.776Z",
+      "actorId": "doc-1",
+      "actorName": "Dr. Sarah Chen, MD",
+      "actorRole": "doctor",
+      "targetClinicianId": "doc-1",
+      "targetClinicianName": "doc-1",
+      "action": "WORKING_STATUS_UPDATED",
+      "details": "Working status changed to \"in_surgery\" by Dr. Sarah Chen, MD."
+    },
     {
       "id": "aud-1798384826424-0ee8",
       "timestamp": "2026-12-27T15:20:26.424Z",
@@ -25191,13 +25495,4 @@
       "timestamp": "2026-10-13T09:42:10.626Z",
       "qrToken": "mai-mv6hrtjm-sdhccysilv6der86",
       "patientId": "pat-1",
-      "requesterId": "unauthenticated",
-      "requesterRole": "guest",
-      "action": "QR_TOKEN_RESOLVED",
-      "outcome": "SUCCESS",
-      "details": "Patient QR scanned and successfully resolved to minimally identifying verification pass.",
-      "ipAddress": "10.149.6.231",
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36"
-    }
-  ]
-}
+      "requesterId": "unauthenti

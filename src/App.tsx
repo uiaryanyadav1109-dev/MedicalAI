@@ -12,7 +12,6 @@ import { Navbar } from './components/layout/Navbar';
 import { Footer } from './components/layout/Footer';
 import { MedicalDisclaimerBanner } from './components/layout/MedicalDisclaimerBanner';
 import { AssessmentDemoModal } from './components/interactive/AssessmentDemoModal';
-import { DownloadAppModal } from './components/interactive/DownloadAppModal';
 import { ErrorBoundary } from './components/common/ErrorBoundary';
 import { Stethoscope } from 'lucide-react';
 
@@ -62,15 +61,11 @@ function AppContent() {
     }
   });
   const [isAssessmentModalOpen, setIsAssessmentModalOpen] = useState(false);
-  const [isDownloadModalOpen, setIsDownloadModalOpen] = useState(false);
   const [registeredEmail, setRegisteredEmail] = useState('');
 
   // Check for immediate emergency SOS triggers bypassing all auth
   useEffect(() => {
     sosManager.checkUrlDeepLinkTrigger();
-    if (window.location.hash === '#download-app') {
-      setIsDownloadModalOpen(true);
-    }
   }, []);
 
   // List of valid routes for popstate sync
@@ -430,7 +425,6 @@ function AppContent() {
             <HomePage
               onOpenAssessment={() => setIsAssessmentModalOpen(true)}
               onNavigate={navigateTo}
-              onOpenDownloadModal={() => setIsDownloadModalOpen(true)}
             />
           );
       }
@@ -446,17 +440,13 @@ function AppContent() {
           currentRoute={currentRoute}
           onNavigate={navigateTo}
           onOpenAssessment={() => setIsAssessmentModalOpen(true)}
-          onOpenDownloadApp={() => setIsDownloadModalOpen(true)}
         />
 
         {/* Main Page Content */}
         <main className="flex-1">{renderPublicPage()}</main>
 
         {/* Global Footer */}
-        <Footer
-          onNavigate={navigateTo}
-          onOpenDownloadApp={() => setIsDownloadModalOpen(true)}
-        />
+        <Footer onNavigate={navigateTo} />
 
         {/* Assessment Sandbox Interactive Modal */}
         <AssessmentDemoModal
@@ -470,10 +460,6 @@ function AppContent() {
   return (
     <>
       <EmergencySosCountdownModal />
-      <DownloadAppModal
-        isOpen={isDownloadModalOpen}
-        onClose={() => setIsDownloadModalOpen(false)}
-      />
       <ErrorBoundary fallbackTitle="Medical AI Application Guard">
         {renderContent()}
       </ErrorBoundary>

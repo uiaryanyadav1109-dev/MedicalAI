@@ -1,19 +1,14 @@
 import React from 'react';
 import { RoutePath } from '../../types';
-import {
-  ShieldCheck,
-  HeartHandshake,
-  Smartphone
-} from 'lucide-react';
+import { ShieldCheck, HeartHandshake } from 'lucide-react';
 import { useLanguage } from '../../i18n';
 import { MedicalLogo } from '../common/MedicalLogo';
 
 interface FooterProps {
   onNavigate: (route: RoutePath) => void;
-  onOpenDownloadApp?: () => void;
 }
 
-export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenDownloadApp }) => {
+export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
   const { t } = useLanguage();
 
   const handleNav = (route: RoutePath) => {
@@ -38,18 +33,6 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenDownloadApp })
               <ShieldCheck className="w-4 h-4 shrink-0" />
               <span>Patient Consent First • Role-Based Clinician Access</span>
             </div>
-
-            {onOpenDownloadApp && (
-              <div className="pt-1">
-                <button
-                  onClick={onOpenDownloadApp}
-                  className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-[#1769AA]/20 hover:bg-[#1769AA]/40 text-[#38BDF8] border border-[#1769AA]/40 text-xs font-semibold transition-all cursor-pointer shadow-xs"
-                >
-                  <Smartphone className="w-4 h-4" />
-                  <span>Get MedicalAI Android APK</span>
-                </button>
-              </div>
-            )}
           </div>
 
           {/* Navigation Links (3 Proportional Columns) */}

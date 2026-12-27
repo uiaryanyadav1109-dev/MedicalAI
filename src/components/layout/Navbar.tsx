@@ -1,19 +1,14 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { RoutePath } from '../../types';
 import {
-  Activity,
   Menu,
   X,
   Stethoscope,
-  Smartphone,
   ChevronDown,
   LogOut,
   User,
   Shield,
-  Layers,
-  ArrowRight,
-  Mail,
-  Phone
+  ArrowRight
 } from 'lucide-react';
 import { useAuth } from '../../context/AuthContext';
 import { ProfileAvatar } from '../common/ProfileAvatar';
@@ -26,14 +21,12 @@ interface NavbarProps {
   currentRoute: RoutePath;
   onNavigate: (route: RoutePath) => void;
   onOpenAssessment: () => void;
-  onOpenDownloadApp?: () => void;
 }
 
 export const Navbar: React.FC<NavbarProps> = ({
   currentRoute,
   onNavigate,
-  onOpenAssessment,
-  onOpenDownloadApp
+  onOpenAssessment
 }) => {
   const { user, isAuthenticated, role, logout } = useAuth();
   const { t } = useLanguage();
@@ -64,11 +57,10 @@ export const Navbar: React.FC<NavbarProps> = ({
   const navLinks: { label: string; route: RoutePath; isAction?: boolean }[] = [
     { label: 'Home', route: '/' },
     { label: 'Features', route: '/features' },
+    { label: 'How It Works', route: '/how-it-works' },
     { label: 'For Patients', route: '/for-patients' },
     { label: 'For Doctors', route: '/for-doctors' },
-    { label: 'How It Works', route: '/how-it-works' },
-    { label: 'About', route: '/about' },
-    { label: 'Contact', route: '/contact' }
+    { label: 'About', route: '/about' }
   ];
 
   const handleNavClick = (route: RoutePath, isAction = false) => {
@@ -138,18 +130,6 @@ export const Navbar: React.FC<NavbarProps> = ({
             <div className="flex items-center gap-0.5 bg-slate-50 dark:bg-[#111D30] p-1 rounded-xl border border-slate-200/80 dark:border-[#1E2E47]">
               <LanguageSelector variant="compact" />
               <ThemeToggle variant="icon" />
-
-              {/* Mobile App Shortcut */}
-              {onOpenDownloadApp && (
-                <button
-                  onClick={onOpenDownloadApp}
-                  className="p-1.5 text-[#64748B] dark:text-slate-300 hover:text-[#1769AA] dark:hover:text-[#38BDF8] hover:bg-white dark:hover:bg-slate-800 rounded-lg transition-colors cursor-pointer"
-                  title="Download Android APK"
-                  aria-label="Download App"
-                >
-                  <Smartphone className="w-4 h-4" />
-                </button>
-              )}
             </div>
 
             {/* Subtle Divider */}
@@ -283,19 +263,6 @@ export const Navbar: React.FC<NavbarProps> = ({
           </nav>
 
           <div className="pt-3 border-t border-[#DCE6EF] dark:border-[#1E2E47] flex flex-col gap-2">
-            {onOpenDownloadApp && (
-              <button
-                onClick={() => {
-                  setMobileMenuOpen(false);
-                  onOpenDownloadApp();
-                }}
-                className="w-full flex items-center justify-center gap-2 px-4 py-2.5 text-xs font-semibold text-[#1769AA] dark:text-[#38BDF8] bg-blue-50 dark:bg-blue-950/60 hover:bg-blue-100 rounded-xl transition-colors border border-blue-200/80 dark:border-blue-800"
-              >
-                <Smartphone className="w-4 h-4" />
-                <span>Download Android APK</span>
-              </button>
-            )}
-
             {isAuthenticated ? (
               <div className="space-y-2">
                 <button

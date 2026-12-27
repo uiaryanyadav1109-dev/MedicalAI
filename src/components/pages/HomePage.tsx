@@ -10,7 +10,6 @@ import { FinalCtaSection } from '../sections/FinalCtaSection';
 interface HomePageProps {
   onOpenAssessment: () => void;
   onNavigate: (route: RoutePath) => void;
-  onOpenDownloadModal?: () => void;
 }
 
 export const HomePage: React.FC<HomePageProps> = ({
