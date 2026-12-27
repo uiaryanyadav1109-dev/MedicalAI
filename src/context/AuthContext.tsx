@@ -420,12 +420,12 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const loginWithGoogleAccount = async (
     account: { email: string; name: string; photoUrl?: string; uid: string },
     role: UserRole = 'patient'
-  ): Promise<{ success: boolean; error?: string }> => {
+  ): Promise<{ success: boolean; user?: User; error?: string }> => {
     try {
       const result = await firebaseAuthService.signInWithGoogleAccount(account, role);
       if (result.success && result.user) {
         setUser(result.user);
-        return { success: true };
+        return { success: true, user: result.user };
       }
       return {
         success: false,
@@ -500,7 +500,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
           };
 
     setUser(newUser);
-    return { success: true, user: newUser };
+    return { success: true };
   };
 
   const registerPatient = async (
