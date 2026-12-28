@@ -121,7 +121,7 @@ export const DoctorDashboardPage: React.FC<DoctorDashboardPageProps> = ({
 
 
   return (
-    <div className="min-h-screen bg-slate-50 dark:bg-slate-950 flex text-slate-900 dark:text-slate-100 font-sans selection:bg-emerald-100 selection:text-emerald-900 transition-colors">
+    <div className="min-h-screen bg-[#F4F7FC] dark:bg-[#071326] flex text-[#071326] dark:text-[#F4F7FC] font-sans selection:bg-[#24D6B0]/20 selection:text-[#071326] dark:selection:text-white transition-colors">
       {/* 1. Dedicated Clinician Sidebar */}
       <DoctorSidebar
         currentRoute={currentRoute}
