@@ -344,7 +344,7 @@ export const DoctorMedicationManagementView: React.FC<DoctorMedicationManagement
       <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-xs">
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
-            <div className="p-3 rounded-xl bg-cyan-500/10 dark:bg-cyan-500/20 text-cyan-600 dark:text-cyan-400 border border-cyan-500/30">
+            <div className="p-3 rounded-xl bg-teal-500/10 dark:bg-teal-500/20 text-teal-600 dark:text-teal-400 border border-teal-500/30">
               <Pill className="w-6 h-6" />
             </div>
             <div>
@@ -386,7 +386,7 @@ export const DoctorMedicationManagementView: React.FC<DoctorMedicationManagement
                 setDraftOrderType('new');
                 setIsDraftModalOpen(true);
               }}
-              className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-white text-xs font-medium font-mono shadow-xs transition-colors"
+              className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-teal-600 hover:bg-teal-500 text-white text-xs font-medium font-mono shadow-xs transition-colors"
             >
               <Plus className="w-4 h-4" />
               <span>DRAFT NEW ORDER</span>
@@ -461,12 +461,12 @@ export const DoctorMedicationManagementView: React.FC<DoctorMedicationManagement
         <div
           onClick={() => setActiveTab('regimens')}
           className={`bg-white dark:bg-slate-900 rounded-2xl border p-4 shadow-xs cursor-pointer transition-colors ${
-            activeTab === 'regimens' ? 'border-cyan-500 dark:border-cyan-500' : 'border-slate-200 dark:border-slate-800 hover:border-slate-300'
+            activeTab === 'regimens' ? 'border-teal-500 dark:border-teal-500' : 'border-slate-200 dark:border-slate-800 hover:border-slate-300'
           }`}
         >
           <div className="flex items-center justify-between text-slate-400 mb-2">
             <span className="text-xs font-mono font-medium">ACTIVE REGIMENS</span>
-            <Activity className="w-4 h-4 text-cyan-500" />
+            <Activity className="w-4 h-4 text-teal-500" />
           </div>
           <div className="text-2xl font-bold text-slate-900 dark:text-slate-100 font-mono">
             {medications.filter((m) => m.status === 'active').length}
@@ -534,7 +534,7 @@ export const DoctorMedicationManagementView: React.FC<DoctorMedicationManagement
             onClick={() => setActiveTab('regimens')}
             className={`px-4 py-2 rounded-xl text-xs font-mono font-semibold transition-colors flex items-center gap-2 ${
               activeTab === 'regimens'
-                ? 'bg-cyan-500/20 text-cyan-400 border border-cyan-500/40 shadow-xs'
+                ? 'bg-teal-500/20 text-teal-400 border border-teal-500/40 shadow-xs'
                 : 'text-slate-400 hover:text-slate-200 hover:bg-slate-800'
             }`}
           >
@@ -578,7 +578,7 @@ export const DoctorMedicationManagementView: React.FC<DoctorMedicationManagement
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="Search medications or SIG..."
-            className="w-full pl-9 pr-3 py-1.5 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-xs text-slate-200 focus:outline-none focus:border-cyan-500 font-mono"
+            className="w-full pl-9 pr-3 py-1.5 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-xs text-slate-200 focus:outline-none focus:border-teal-500 font-mono"
           />
         </div>
       </div>
@@ -641,7 +641,7 @@ export const DoctorMedicationManagementView: React.FC<DoctorMedicationManagement
                           <h3 className="text-base font-bold text-slate-900 dark:text-slate-100 font-mono">
                             {med.name}
                           </h3>
-                          <span className="text-xs font-mono px-2 py-0.5 rounded bg-slate-800 text-cyan-300 border border-slate-700 font-semibold">
+                          <span className="text-xs font-mono px-2 py-0.5 rounded bg-slate-800 text-teal-300 border border-slate-700 font-semibold">
                             {med.strength || med.dosage}
                           </span>
                           <span className="text-xs font-mono px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">
@@ -802,7 +802,7 @@ export const DoctorMedicationManagementView: React.FC<DoctorMedicationManagement
                   resetDraftForm();
                   setIsDraftModalOpen(true);
                 }}
-                className="mt-3 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-white text-xs font-mono"
+                className="mt-3 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-teal-600 hover:bg-teal-500 text-white text-xs font-mono"
               >
                 <Plus className="w-3.5 h-3.5" />
                 <span>Create Order Draft</span>
@@ -834,7 +834,7 @@ export const DoctorMedicationManagementView: React.FC<DoctorMedicationManagement
                           <h3 className="text-base font-bold text-slate-900 dark:text-slate-100 font-mono">
                             {ord.name}
                           </h3>
-                          <span className="text-xs font-mono px-2 py-0.5 rounded bg-slate-800 text-cyan-300 border border-slate-700">
+                          <span className="text-xs font-mono px-2 py-0.5 rounded bg-slate-800 text-teal-300 border border-slate-700">
                             {ord.strength || ord.dosage}
                           </span>
                           <span className="text-xs font-mono px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">
@@ -1062,7 +1062,7 @@ export const DoctorMedicationManagementView: React.FC<DoctorMedicationManagement
           <div className="bg-slate-900 border border-slate-800 rounded-2xl max-w-2xl w-full p-6 space-y-5 shadow-2xl my-8">
             <div className="flex items-center justify-between border-b border-slate-800 pb-3">
               <div className="flex items-center gap-2.5">
-                <div className="p-2 rounded-lg bg-cyan-500/20 text-cyan-400">
+                <div className="p-2 rounded-lg bg-teal-500/20 text-teal-400">
                   <Pill className="w-5 h-5" />
                 </div>
                 <div>
@@ -1134,7 +1134,7 @@ export const DoctorMedicationManagementView: React.FC<DoctorMedicationManagement
                     value={draftMedName}
                     onChange={(e) => setDraftMedName(e.target.value)}
                     placeholder="e.g. Amlodipine Besylate, Lisinopril, Metformin"
-                    className="w-full px-3 py-2 bg-slate-800 border border-slate-700 rounded-xl text-xs text-slate-100 focus:outline-none focus:border-cyan-500 font-mono"
+                    className="w-full px-3 py-2 bg-slate-800 border border-slate-700 rounded-xl text-xs text-slate-100 focus:outline-none focus:border-teal-500 font-mono"
                   />
                   <span className="text-[10px] text-slate-500 font-mono mt-0.5 block">
                     Real-time allergy and cross-reactivity screening active as you type.
@@ -1151,7 +1151,7 @@ export const DoctorMedicationManagementView: React.FC<DoctorMedicationManagement
                     value={draftDosage}
                     onChange={(e) => setDraftDosage(e.target.value)}
                     placeholder="e.g. 1 tablet (5 mg), 250 mg capsule"
-                    className="w-full px-3 py-2 bg-slate-800 border border-slate-700 rounded-xl text-xs text-slate-100 focus:outline-none focus:border-cyan-500 font-mono"
+                    className="w-full px-3 py-2 bg-slate-800 border border-slate-700 rounded-xl text-xs text-slate-100 focus:outline-none focus:border-teal-500 font-mono"
                   />
                 </div>
 
@@ -1163,7 +1163,7 @@ export const DoctorMedicationManagementView: React.FC<DoctorMedicationManagement
                   <select
                     value={draftRoute}
                     onChange={(e) => setDraftRoute(e.target.value as MedicationRoute)}
-                    className="w-full px-3 py-2 bg-slate-800 border border-slate-700 rounded-xl text-xs text-slate-100 focus:outline-none focus:border-cyan-500 font-mono cursor-pointer"
+                    className="w-full px-3 py-2 bg-slate-800 border border-slate-700 rounded-xl text-xs text-slate-100 focus:outline-none focus:border-teal-500 font-mono cursor-pointer"
                   >
                     {['Oral', 'Sublingual', 'Inhalation', 'Topical', 'Subcutaneous', 'Intravenous', 'Ophthalmic', 'Otic', 'Transdermal'].map((r) => (
                       <option key={r} value={r}>{r}</option>
@@ -1179,7 +1179,7 @@ export const DoctorMedicationManagementView: React.FC<DoctorMedicationManagement
                   <select
                     value={draftFrequency}
                     onChange={(e) => setDraftFrequency(e.target.value)}
-                    className="w-full px-3 py-2 bg-slate-800 border border-slate-700 rounded-xl text-xs text-slate-100 focus:outline-none focus:border-cyan-500 font-mono cursor-pointer"
+                    className="w-full px-3 py-2 bg-slate-800 border border-slate-700 rounded-xl text-xs text-slate-100 focus:outline-none focus:border-teal-500 font-mono cursor-pointer"
                   >
                     {['Once daily', 'Twice daily', 'Three times daily', 'Every 8 hours', 'Every 12 hours', 'At bedtime', 'PRN (As needed)'].map((f) => (
                       <option key={f} value={f}>{f}</option>
@@ -1197,7 +1197,7 @@ export const DoctorMedicationManagementView: React.FC<DoctorMedicationManagement
                     value={draftDuration}
                     onChange={(e) => setDraftDuration(e.target.value)}
                     placeholder="e.g. 14 days, 30 days, Ongoing / Chronic"
-                    className="w-full px-3 py-2 bg-slate-800 border border-slate-700 rounded-xl text-xs text-slate-100 focus:outline-none focus:border-cyan-500 font-mono"
+                    className="w-full px-3 py-2 bg-slate-800 border border-slate-700 rounded-xl text-xs text-slate-100 focus:outline-none focus:border-teal-500 font-mono"
                   />
                 </div>
 
@@ -1211,7 +1211,7 @@ export const DoctorMedicationManagementView: React.FC<DoctorMedicationManagement
                     value={draftIndication}
                     onChange={(e) => setDraftIndication(e.target.value)}
                     placeholder="e.g. Essential Hypertension, Secondary Stroke Prophylaxis"
-                    className="w-full px-3 py-2 bg-slate-800 border border-slate-700 rounded-xl text-xs text-slate-100 focus:outline-none focus:border-cyan-500 font-mono"
+                    className="w-full px-3 py-2 bg-slate-800 border border-slate-700 rounded-xl text-xs text-slate-100 focus:outline-none focus:border-teal-500 font-mono"
                   />
                 </div>
 
@@ -1225,7 +1225,7 @@ export const DoctorMedicationManagementView: React.FC<DoctorMedicationManagement
                     value={draftInstructions}
                     onChange={(e) => setDraftInstructions(e.target.value)}
                     placeholder="e.g. Take 1 tablet by mouth daily in the morning with a full glass of water. Do not chew or crush."
-                    className="w-full px-3 py-2 bg-slate-800 border border-slate-700 rounded-xl text-xs text-slate-100 focus:outline-none focus:border-cyan-500 font-mono"
+                    className="w-full px-3 py-2 bg-slate-800 border border-slate-700 rounded-xl text-xs text-slate-100 focus:outline-none focus:border-teal-500 font-mono"
                   />
                 </div>
 
@@ -1239,7 +1239,7 @@ export const DoctorMedicationManagementView: React.FC<DoctorMedicationManagement
                     value={draftFoodNotes}
                     onChange={(e) => setDraftFoodNotes(e.target.value)}
                     placeholder="e.g. Take with morning meal. Avoid grapefruit juice or potassium salt substitutes."
-                    className="w-full px-3 py-2 bg-slate-800 border border-slate-700 rounded-xl text-xs text-slate-100 focus:outline-none focus:border-cyan-500 font-mono"
+                    className="w-full px-3 py-2 bg-slate-800 border border-slate-700 rounded-xl text-xs text-slate-100 focus:outline-none focus:border-teal-500 font-mono"
                   />
                 </div>
               </div>
@@ -1260,7 +1260,7 @@ export const DoctorMedicationManagementView: React.FC<DoctorMedicationManagement
                 </button>
                 <button
                   type="submit"
-                  className="px-5 py-2 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-white text-xs font-mono font-semibold shadow-xs"
+                  className="px-5 py-2 rounded-xl bg-teal-600 hover:bg-teal-500 text-white text-xs font-mono font-semibold shadow-xs"
                 >
                   SAVE DRAFT ORDER
                 </button>
@@ -1544,7 +1544,7 @@ export const DoctorMedicationManagementView: React.FC<DoctorMedicationManagement
           <div className="bg-slate-900 border border-slate-800 rounded-2xl max-w-xl w-full p-6 space-y-4 shadow-2xl">
             <div className="flex items-center justify-between border-b border-slate-800 pb-3">
               <div className="flex items-center gap-2">
-                <History className="w-5 h-5 text-cyan-400" />
+                <History className="w-5 h-5 text-teal-400" />
                 <h3 className="text-base font-bold text-slate-100 font-mono">
                   LONGITUDINAL AUDIT TRAIL
                 </h3>
@@ -1566,7 +1566,7 @@ export const DoctorMedicationManagementView: React.FC<DoctorMedicationManagement
                 selectedOrder.auditHistory.map((item, idx) => (
                   <div key={idx} className="p-3 rounded-xl bg-slate-800/80 border border-slate-700 space-y-1 text-xs font-mono">
                     <div className="flex items-center justify-between">
-                      <span className="font-bold text-cyan-300 uppercase">{item.action}</span>
+                      <span className="font-bold text-teal-300 uppercase">{item.action}</span>
                       <span className="text-[10px] text-slate-500">{item.timestamp}</span>
                     </div>
                     <p className="text-slate-300">{item.details}</p>
@@ -1580,7 +1580,7 @@ export const DoctorMedicationManagementView: React.FC<DoctorMedicationManagement
                 selectedMedication.changeLog.map((log, idx) => (
                   <div key={idx} className="p-3 rounded-xl bg-slate-800/80 border border-slate-700 space-y-1 text-xs font-mono">
                     <div className="flex items-center justify-between">
-                      <span className="font-bold text-cyan-300 uppercase">{log.action}</span>
+                      <span className="font-bold text-teal-300 uppercase">{log.action}</span>
                       <span className="text-[10px] text-slate-500">{log.timestamp}</span>
                     </div>
                     <p className="text-slate-300">{log.rationale}</p>

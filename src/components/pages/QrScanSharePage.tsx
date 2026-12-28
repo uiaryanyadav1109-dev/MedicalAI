@@ -230,7 +230,7 @@ export const QrScanSharePage: React.FC<QrScanSharePageProps> = ({
     return (
       <div className="min-h-screen bg-slate-900 flex items-center justify-center p-4">
         <div className="bg-slate-800 p-8 rounded-3xl border border-slate-700 shadow-2xl max-w-md w-full text-center space-y-4">
-          <div className="w-14 h-14 mx-auto rounded-2xl bg-blue-500/20 text-blue-400 border border-blue-500/30 flex items-center justify-center animate-pulse">
+          <div className="w-14 h-14 mx-auto rounded-2xl bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 flex items-center justify-center animate-pulse">
             <ShieldCheck className="w-7 h-7" />
           </div>
           <h2 className="text-lg font-bold text-white">Resolving Security Token...</h2>
@@ -337,7 +337,7 @@ export const QrScanSharePage: React.FC<QrScanSharePageProps> = ({
               <div className="text-right">
                 <div className="text-xs text-slate-400">Authorized Requester</div>
                 <div className="text-xs font-semibold text-slate-200">{activeRequest.requesterName}</div>
-                <div className="text-[11px] font-mono text-blue-400 capitalize">{activeRequest.requesterRole}</div>
+                <div className="text-[11px] font-mono text-emerald-400 capitalize">{activeRequest.requesterRole}</div>
               </div>
             </div>
 
@@ -421,7 +421,7 @@ export const QrScanSharePage: React.FC<QrScanSharePageProps> = ({
               {scopedData.vitals && scopedData.vitals.length > 0 && (
                 <div className="p-4 bg-slate-800/80 rounded-2xl border border-slate-700 space-y-2 sm:col-span-2">
                   <div className="flex items-center gap-2 text-xs font-medium text-slate-400">
-                    <Activity className="w-4 h-4 text-blue-400" />
+                    <Activity className="w-4 h-4 text-emerald-400" />
                     <span>Recent Ambulatory Vitals</span>
                   </div>
                   <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
@@ -481,14 +481,14 @@ export const QrScanSharePage: React.FC<QrScanSharePageProps> = ({
       <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col items-center justify-center p-4 sm:p-6 font-sans">
         <div className="w-full max-w-lg bg-slate-900 rounded-3xl border border-slate-800 shadow-2xl p-8 text-center space-y-6">
           <div className="relative w-20 h-20 mx-auto flex items-center justify-center">
-            <span className="absolute inset-0 rounded-full bg-blue-500/20 animate-ping" />
-            <div className="w-16 h-16 rounded-2xl bg-blue-600 text-white flex items-center justify-center shadow-lg">
+            <span className="absolute inset-0 rounded-full bg-emerald-500/20 animate-ping" />
+            <div className="w-16 h-16 rounded-2xl bg-emerald-600 text-white flex items-center justify-center shadow-lg">
               <Clock className="w-8 h-8 animate-spin" />
             </div>
           </div>
 
           <div className="space-y-2">
-            <span className="px-3 py-1 bg-blue-950/80 border border-blue-800 text-blue-400 text-xs font-mono font-bold uppercase rounded-full">
+            <span className="px-3 py-1 bg-emerald-950/80 border border-emerald-800 text-emerald-400 text-xs font-mono font-bold uppercase rounded-full">
               Status: Awaiting Patient Consent
             </span>
             <h2 className="text-xl font-black text-white tracking-tight mt-2">
@@ -510,7 +510,7 @@ export const QrScanSharePage: React.FC<QrScanSharePageProps> = ({
             </div>
             <div className="flex justify-between">
               <span className="text-slate-500">Requester:</span>
-              <span className="text-blue-400">{activeRequest.requesterName} ({activeRequest.requesterRole})</span>
+              <span className="text-emerald-400">{activeRequest.requesterName} ({activeRequest.requesterRole})</span>
             </div>
             <div className="flex justify-between">
               <span className="text-slate-500">Live Sync:</span>
@@ -573,7 +573,7 @@ export const QrScanSharePage: React.FC<QrScanSharePageProps> = ({
               setActiveRequest(null);
               setScopedData(null);
             }}
-            className="w-full py-2.5 bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold rounded-xl transition-colors cursor-pointer"
+            className="w-full py-2.5 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold rounded-xl transition-colors cursor-pointer"
           >
             Submit New Access Request
           </button>
@@ -591,7 +591,7 @@ export const QrScanSharePage: React.FC<QrScanSharePageProps> = ({
         {/* Step 0: Minimal Verification Strip (No Protected Data Revealed) */}
         <div className="bg-slate-950 px-6 py-4 border-b border-slate-800 flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <div className="w-8 h-8 rounded-xl bg-blue-600/20 border border-blue-500/40 text-blue-400 flex items-center justify-center font-bold">
+            <div className="w-8 h-8 rounded-xl bg-emerald-600/20 border border-emerald-500/40 text-emerald-400 flex items-center justify-center font-bold">
               <ShieldCheck className="w-4 h-4" />
             </div>
             <div>
@@ -636,7 +636,7 @@ export const QrScanSharePage: React.FC<QrScanSharePageProps> = ({
           <div className="space-y-2">
             <div className="flex items-center justify-between">
               <label className="text-xs font-bold text-slate-300 flex items-center gap-1.5">
-                <span className="w-5 h-5 rounded-full bg-blue-600/30 text-blue-400 text-[11px] font-mono flex items-center justify-center">1</span>
+                <span className="w-5 h-5 rounded-full bg-emerald-600/30 text-emerald-400 text-[11px] font-mono flex items-center justify-center">1</span>
                 <span>Requester Authenticated Identity</span>
               </label>
 
@@ -651,13 +651,13 @@ export const QrScanSharePage: React.FC<QrScanSharePageProps> = ({
             {isAuthenticated && user ? (
               <div className="p-3.5 bg-slate-950 rounded-2xl border border-slate-800 flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <div className="w-9 h-9 rounded-xl bg-blue-600 text-white flex items-center justify-center font-bold text-sm">
+                  <div className="w-9 h-9 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-bold text-sm">
                     {role === 'doctor' ? '🩺' : '👤'}
                   </div>
                   <div>
                     <div className="text-xs font-bold text-white flex items-center gap-2">
                       <span>{user.name || (role === 'doctor' ? 'Dr. Sarah Chen, MD' : 'Care Provider')}</span>
-                      <span className="px-1.5 py-0.5 rounded text-[9px] font-mono uppercase font-bold bg-blue-900/60 text-blue-300 border border-blue-700">
+                      <span className="px-1.5 py-0.5 rounded text-[9px] font-mono uppercase font-bold bg-emerald-900/60 text-emerald-300 border border-emerald-700">
                         {role || 'clinician'}
                       </span>
                     </div>
@@ -672,7 +672,7 @@ export const QrScanSharePage: React.FC<QrScanSharePageProps> = ({
                       logout();
                       window.location.href = '/login';
                     }}
-                    className="text-[11px] text-blue-400 hover:text-blue-300 underline font-mono cursor-pointer"
+                    className="text-[11px] text-emerald-400 hover:text-emerald-300 underline font-mono cursor-pointer"
                   >
                     Switch Account
                   </button>
@@ -689,7 +689,7 @@ export const QrScanSharePage: React.FC<QrScanSharePageProps> = ({
                 <div className="flex items-center gap-2 pt-1">
                   <a
                     href="/login"
-                    className="flex-1 py-2 bg-blue-600 hover:bg-blue-500 text-white rounded-xl text-xs font-semibold shadow-xs flex items-center justify-center gap-1.5 cursor-pointer"
+                    className="flex-1 py-2 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl text-xs font-semibold shadow-xs flex items-center justify-center gap-1.5 cursor-pointer"
                   >
                     <Stethoscope className="w-3.5 h-3.5" />
                     <span>Sign In to Request Access</span>
@@ -702,14 +702,14 @@ export const QrScanSharePage: React.FC<QrScanSharePageProps> = ({
           {/* STEP 2: Select Reason for Access */}
           <div className="space-y-2">
             <label className="text-xs font-bold text-slate-300 flex items-center gap-1.5">
-              <span className="w-5 h-5 rounded-full bg-blue-600/30 text-blue-400 text-[11px] font-mono flex items-center justify-center">2</span>
+              <span className="w-5 h-5 rounded-full bg-emerald-600/30 text-emerald-400 text-[11px] font-mono flex items-center justify-center">2</span>
               <span>Mandatory Purpose & Reason for Access</span>
             </label>
 
             <select
               value={reason}
               onChange={(e) => setReason(e.target.value as QrAccessReasonKey)}
-              className="w-full px-3.5 py-2.5 bg-slate-950 border border-slate-800 rounded-xl text-xs text-slate-200 focus:outline-none focus:border-blue-500 transition-colors"
+              className="w-full px-3.5 py-2.5 bg-slate-950 border border-slate-800 rounded-xl text-xs text-slate-200 focus:outline-none focus:border-emerald-500 transition-colors"
             >
               <option value="consultation_treatment">Patient consultation or clinical treatment</option>
               <option value="emergency_assistance">Emergency medical assistance</option>
@@ -737,7 +737,7 @@ export const QrScanSharePage: React.FC<QrScanSharePageProps> = ({
                     ? 'State the specific legitimate purpose and clinical basis for accessing this record...'
                     : 'e.g., Pre-encounter clinical review prior to scheduled outpatient triage.'
                 }
-                className="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-xl text-xs text-slate-200 placeholder-slate-600 focus:outline-none focus:border-blue-500 transition-colors"
+                className="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-xl text-xs text-slate-200 placeholder-slate-600 focus:outline-none focus:border-emerald-500 transition-colors"
               />
             </div>
           </div>
@@ -745,7 +745,7 @@ export const QrScanSharePage: React.FC<QrScanSharePageProps> = ({
           {/* STEP 3: Categories of Information Requested */}
           <div className="space-y-2">
             <label className="text-xs font-bold text-slate-300 flex items-center gap-1.5">
-              <span className="w-5 h-5 rounded-full bg-blue-600/30 text-blue-400 text-[11px] font-mono flex items-center justify-center">3</span>
+              <span className="w-5 h-5 rounded-full bg-emerald-600/30 text-emerald-400 text-[11px] font-mono flex items-center justify-center">3</span>
               <span>Requested Information Scope</span>
             </label>
 
@@ -755,7 +755,7 @@ export const QrScanSharePage: React.FC<QrScanSharePageProps> = ({
                   type="checkbox"
                   checked={scopes.bloodGroup}
                   onChange={() => handleScopeToggle('bloodGroup')}
-                  className="rounded text-blue-600 focus:ring-0"
+                  className="rounded text-emerald-600 focus:ring-0"
                 />
                 <span className="text-slate-300">Blood Type</span>
               </label>
@@ -765,7 +765,7 @@ export const QrScanSharePage: React.FC<QrScanSharePageProps> = ({
                   type="checkbox"
                   checked={scopes.allergies}
                   onChange={() => handleScopeToggle('allergies')}
-                  className="rounded text-blue-600 focus:ring-0"
+                  className="rounded text-emerald-600 focus:ring-0"
                 />
                 <span className="text-slate-300">Allergies & Contraindications</span>
               </label>
@@ -775,7 +775,7 @@ export const QrScanSharePage: React.FC<QrScanSharePageProps> = ({
                   type="checkbox"
                   checked={scopes.emergencyContacts}
                   onChange={() => handleScopeToggle('emergencyContacts')}
-                  className="rounded text-blue-600 focus:ring-0"
+                  className="rounded text-emerald-600 focus:ring-0"
                 />
                 <span className="text-slate-300">Emergency Contacts</span>
               </label>
@@ -785,7 +785,7 @@ export const QrScanSharePage: React.FC<QrScanSharePageProps> = ({
                   type="checkbox"
                   checked={scopes.emergencyNotes}
                   onChange={() => handleScopeToggle('emergencyNotes')}
-                  className="rounded text-blue-600 focus:ring-0"
+                  className="rounded text-emerald-600 focus:ring-0"
                 />
                 <span className="text-slate-300">Emergency Directives</span>
               </label>
@@ -795,7 +795,7 @@ export const QrScanSharePage: React.FC<QrScanSharePageProps> = ({
                   type="checkbox"
                   checked={scopes.vitals}
                   onChange={() => handleScopeToggle('vitals')}
-                  className="rounded text-blue-600 focus:ring-0"
+                  className="rounded text-emerald-600 focus:ring-0"
                 />
                 <span className="text-slate-300">Ambulatory Vitals</span>
               </label>
@@ -805,7 +805,7 @@ export const QrScanSharePage: React.FC<QrScanSharePageProps> = ({
                   type="checkbox"
                   checked={scopes.medications}
                   onChange={() => handleScopeToggle('medications')}
-                  className="rounded text-blue-600 focus:ring-0"
+                  className="rounded text-emerald-600 focus:ring-0"
                 />
                 <span className="text-slate-300">Active Medications</span>
               </label>
@@ -815,7 +815,7 @@ export const QrScanSharePage: React.FC<QrScanSharePageProps> = ({
                   type="checkbox"
                   checked={scopes.clinicalNotes}
                   onChange={() => handleScopeToggle('clinicalNotes')}
-                  className="rounded text-blue-600 focus:ring-0"
+                  className="rounded text-emerald-600 focus:ring-0"
                 />
                 <span className="text-slate-300">Clinical Consultation Notes</span>
               </label>
@@ -825,7 +825,7 @@ export const QrScanSharePage: React.FC<QrScanSharePageProps> = ({
                   type="checkbox"
                   checked={scopes.labReports}
                   onChange={() => handleScopeToggle('labReports')}
-                  className="rounded text-blue-600 focus:ring-0"
+                  className="rounded text-emerald-600 focus:ring-0"
                 />
                 <span className="text-slate-300">Diagnostic Reports</span>
               </label>
@@ -886,7 +886,7 @@ export const QrScanSharePage: React.FC<QrScanSharePageProps> = ({
               className={`w-full py-3 rounded-xl text-xs font-bold transition-all shadow-md flex items-center justify-center gap-2 cursor-pointer ${
                 isEmergencyBreakGlass
                   ? 'bg-amber-600 hover:bg-amber-500 text-white'
-                  : 'bg-blue-600 hover:bg-blue-500 text-white'
+                  : 'bg-emerald-600 hover:bg-emerald-500 text-white'
               } disabled:opacity-50 disabled:cursor-not-allowed`}
             >
               {isSubmitting ? (

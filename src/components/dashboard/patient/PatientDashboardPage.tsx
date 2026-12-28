@@ -52,8 +52,8 @@ export const PatientDashboardPage: React.FC<PatientDashboardPageProps> = ({
           <div className="space-y-6 max-w-4xl mx-auto">
             <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 shadow-xs flex flex-col md:flex-row items-start md:items-center justify-between gap-4 transition-colors">
               <div>
-                <div className="flex items-center gap-2 text-xs font-mono font-semibold uppercase text-blue-700 dark:text-blue-400">
-                  <span className="w-2 h-2 rounded-full bg-blue-500" />
+                <div className="flex items-center gap-2 text-xs font-mono font-semibold uppercase text-emerald-700 dark:text-emerald-400">
+                  <span className="w-2 h-2 rounded-full bg-emerald-500" />
                   <span>Digital Patient Identification</span>
                 </div>
                 <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white tracking-tight mt-1">
@@ -141,7 +141,7 @@ export const PatientDashboardPage: React.FC<PatientDashboardPageProps> = ({
   };
 
   return (
-    <div className="min-h-screen bg-[#F4F7FC] dark:bg-[#071326] flex text-[#071326] dark:text-[#F4F7FC] font-sans selection:bg-[#24D6B0]/20 selection:text-[#071326] dark:selection:text-white transition-colors">
+    <div className="min-h-screen bg-[#F7F6F2] dark:bg-[#101827] flex text-[#172033] dark:text-[#F7F6F2] font-sans selection:bg-[#19C7A0]/25 selection:text-[#172033] dark:selection:text-white transition-colors">
       {/* 1. Dedicated Patient Sidebar */}
       <PatientSidebar
         currentRoute={currentRoute}

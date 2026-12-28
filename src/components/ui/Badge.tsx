@@ -20,7 +20,7 @@ export const Badge: React.FC<BadgeProps> = ({
     urgent:
       'bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300 border-amber-200 dark:border-amber-800',
     routine:
-      'bg-blue-50 text-[#1769AA] dark:bg-blue-950/60 dark:text-[#38BDF8] border-blue-200 dark:border-blue-800',
+      'bg-emerald-50 text-[#0F9F80] dark:bg-emerald-950/60 dark:text-[#19C7A0] border-emerald-200 dark:border-emerald-800',
     success:
       'bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800',
     warning:
@@ -34,7 +34,7 @@ export const Badge: React.FC<BadgeProps> = ({
   const dotColors = {
     emergency: 'bg-rose-500',
     urgent: 'bg-amber-500',
-    routine: 'bg-blue-500',
+    routine: 'bg-emerald-500',
     success: 'bg-emerald-500',
     warning: 'bg-orange-500',
     teal: 'bg-[#16A6A1]',

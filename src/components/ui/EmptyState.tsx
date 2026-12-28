@@ -20,15 +20,15 @@ export const EmptyState: React.FC<EmptyStateProps> = ({
 }) => {
   return (
     <div
-      className={`p-8 sm:p-12 text-center rounded-2xl sm:rounded-3xl border border-dashed border-[#DCE6EF] dark:border-[#1E2E47] bg-[#F5F9FC]/60 dark:bg-[#0B1320]/60 space-y-4 max-w-lg mx-auto ${className}`}
+      className={`p-8 sm:p-12 text-center rounded-2xl sm:rounded-3xl border border-dashed border-[#E5E4DE] dark:border-[#283548] bg-[#F7F6F2]/60 dark:bg-[#101827]/60 space-y-4 max-w-lg mx-auto ${className}`}
     >
       {icon && (
-        <div className="w-14 h-14 rounded-2xl bg-white dark:bg-[#111D30] border border-[#DCE6EF] dark:border-[#1E2E47] text-[#1769AA] dark:text-[#38BDF8] flex items-center justify-center mx-auto shadow-xs">
+        <div className="w-14 h-14 rounded-2xl bg-white dark:bg-[#171F30] border border-[#E5E4DE] dark:border-[#283548] text-[#0F9F80] dark:text-[#19C7A0] flex items-center justify-center mx-auto shadow-xs">
           {icon}
         </div>
       )}
       <div className="space-y-1">
-        <h4 className="text-base font-bold text-[#102A43] dark:text-white">
+        <h4 className="text-base font-bold text-[#172033] dark:text-white">
           {title}
         </h4>
         <p className="text-xs sm:text-sm text-[#64748B] dark:text-slate-400 leading-relaxed">

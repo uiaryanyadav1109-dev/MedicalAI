@@ -56,7 +56,7 @@ export const AssessmentDemoModal: React.FC<AssessmentDemoModalProps> = ({ isOpen
         category: 'prompt_evaluation',
         title: 'Prompt Primary Care Evaluation',
         guidance: 'Symptoms persisting over several days warrant an in-person evaluation by your primary physician within 24–48 hours.',
-        urgencyColor: 'bg-blue-50 border-blue-300 text-blue-900'
+        urgencyColor: 'bg-emerald-50 border-emerald-300 text-emerald-900'
       }
     : {
         category: 'routine',
@@ -86,11 +86,11 @@ export const AssessmentDemoModal: React.FC<AssessmentDemoModalProps> = ({ isOpen
       aria-modal="true"
       aria-labelledby="modal-headline"
     >
-      <div className="bg-white dark:bg-[#0E1A2D] rounded-2xl max-w-2xl w-full shadow-2xl border border-slate-200 dark:border-[#1E2E47] overflow-hidden flex flex-col max-h-[90vh] transition-colors">
+      <div className="bg-white dark:bg-[#171F30] rounded-2xl max-w-2xl w-full shadow-2xl border border-slate-200 dark:border-[#283548] overflow-hidden flex flex-col max-h-[90vh] transition-colors">
         {/* Modal Header */}
-        <div className="px-6 py-4 bg-slate-50 dark:bg-[#12233C] border-b border-slate-200 dark:border-[#1E2E47] flex items-center justify-between">
+        <div className="px-6 py-4 bg-slate-50 dark:bg-[#12233C] border-b border-slate-200 dark:border-[#283548] flex items-center justify-between">
           <div className="flex items-center gap-2.5">
-            <span className="w-7 h-7 rounded-lg bg-medical-blue text-white flex items-center justify-center shadow-xs">
+            <span className="w-7 h-7 rounded-lg bg-emerald-600 text-white flex items-center justify-center shadow-xs">
               <Activity className="w-4 h-4" />
             </span>
             <div>
@@ -114,7 +114,7 @@ export const AssessmentDemoModal: React.FC<AssessmentDemoModalProps> = ({ isOpen
         {/* Progress bar */}
         <div className="bg-slate-100 dark:bg-slate-800 h-1.5 w-full">
           <div
-            className="bg-medical-blue h-1.5 transition-all duration-300"
+            className="bg-emerald-600 h-1.5 transition-all duration-300"
             style={{ width: `${(step / 4) * 100}%` }}
           />
         </div>
@@ -125,7 +125,7 @@ export const AssessmentDemoModal: React.FC<AssessmentDemoModalProps> = ({ isOpen
           {step === 1 && (
             <div className="space-y-5">
               <div>
-                <span className="text-xs font-mono uppercase text-medical-blue dark:text-teal-400 font-semibold tracking-wider">
+                <span className="text-xs font-mono uppercase text-emerald-600 dark:text-teal-400 font-semibold tracking-wider">
                   Step 1 of 4 · Chief Concern
                 </span>
                 <h3 className="text-xl font-heading font-bold text-slate-900 dark:text-white mt-1">
@@ -150,7 +150,7 @@ export const AssessmentDemoModal: React.FC<AssessmentDemoModalProps> = ({ isOpen
                       }}
                       className={`text-left p-3 rounded-lg text-xs font-medium border transition-colors ${
                         concern === qc && !customConcern
-                          ? 'border-medical-blue bg-blue-50/80 dark:bg-blue-950/40 text-medical-blue dark:text-blue-300 font-semibold'
+                          ? 'border-emerald-600 bg-emerald-50/80 dark:bg-emerald-950/40 text-emerald-600 dark:text-emerald-300 font-semibold'
                           : 'border-slate-200 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800/60 text-slate-700 dark:text-slate-300'
                       }`}
                     >
@@ -165,7 +165,7 @@ export const AssessmentDemoModal: React.FC<AssessmentDemoModalProps> = ({ isOpen
                     value={customConcern}
                     onChange={(e) => setCustomConcern(e.target.value)}
                     placeholder="Or type another health concern (e.g. pain in right knee when climbing stairs)..."
-                    className="w-full text-xs p-3 border border-slate-300 dark:border-slate-700 rounded-lg bg-white dark:bg-[#15233C] text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:ring-2 focus:ring-medical-blue focus:outline-none"
+                    className="w-full text-xs p-3 border border-slate-300 dark:border-slate-700 rounded-lg bg-white dark:bg-[#202B3C] text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:ring-2 focus:ring-emerald-600 focus:outline-none"
                   />
                 </div>
               </div>
@@ -183,7 +183,7 @@ export const AssessmentDemoModal: React.FC<AssessmentDemoModalProps> = ({ isOpen
           {step === 2 && (
             <div className="space-y-5">
               <div>
-                <span className="text-xs font-mono uppercase text-medical-blue dark:text-teal-400 font-semibold tracking-wider">
+                <span className="text-xs font-mono uppercase text-emerald-600 dark:text-teal-400 font-semibold tracking-wider">
                   Step 2 of 4 · Adaptive Context Clarification
                 </span>
                 <h3 className="text-xl font-heading font-bold text-slate-900 dark:text-white mt-1">
@@ -207,8 +207,8 @@ export const AssessmentDemoModal: React.FC<AssessmentDemoModalProps> = ({ isOpen
                         onClick={() => setDuration(dur)}
                         className={`px-3 py-1.5 rounded-md border text-xs font-medium transition-colors ${
                           duration === dur
-                            ? 'bg-medical-blue text-white border-medical-blue'
-                            : 'bg-white dark:bg-[#0E1A2D] text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800'
+                            ? 'bg-emerald-600 text-white border-emerald-600'
+                            : 'bg-white dark:bg-[#171F30] text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800'
                         }`}
                       >
                         {dur}
@@ -223,7 +223,7 @@ export const AssessmentDemoModal: React.FC<AssessmentDemoModalProps> = ({ isOpen
                     <label className="font-semibold text-slate-900 dark:text-white">
                       Discomfort / Severity Index (1 to 10)
                     </label>
-                    <span className="font-mono font-bold text-medical-blue dark:text-teal-400">{severity} / 10</span>
+                    <span className="font-mono font-bold text-emerald-600 dark:text-teal-400">{severity} / 10</span>
                   </div>
                   <input
                     type="range"
@@ -254,7 +254,7 @@ export const AssessmentDemoModal: React.FC<AssessmentDemoModalProps> = ({ isOpen
                       className={`px-3.5 py-1.5 rounded-lg border text-xs font-medium transition-colors ${
                         !hasRedFlag
                           ? 'bg-emerald-600 text-white border-emerald-600 shadow-xs'
-                          : 'bg-white dark:bg-[#0E1A2D] text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700'
+                          : 'bg-white dark:bg-[#171F30] text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700'
                       }`}
                     >
                       No red flags present
@@ -264,7 +264,7 @@ export const AssessmentDemoModal: React.FC<AssessmentDemoModalProps> = ({ isOpen
                       className={`px-3.5 py-1.5 rounded-lg border text-xs font-medium transition-colors ${
                         hasRedFlag
                           ? 'bg-rose-600 text-white border-rose-600 shadow-xs'
-                          : 'bg-white dark:bg-[#0E1A2D] text-rose-700 dark:text-rose-300 border-rose-200 dark:border-rose-900/60'
+                          : 'bg-white dark:bg-[#171F30] text-rose-700 dark:text-rose-300 border-rose-200 dark:border-rose-900/60'
                       }`}
                     >
                       Yes, potential warning sign
@@ -279,7 +279,7 @@ export const AssessmentDemoModal: React.FC<AssessmentDemoModalProps> = ({ isOpen
           {step === 3 && (
             <div className="space-y-5">
               <div>
-                <span className="text-xs font-mono uppercase text-medical-blue dark:text-teal-400 font-semibold tracking-wider">
+                <span className="text-xs font-mono uppercase text-emerald-600 dark:text-teal-400 font-semibold tracking-wider">
                   Step 3 of 4 · Structured Health Extraction
                 </span>
                 <h3 className="text-xl font-heading font-bold text-slate-900 dark:text-white mt-1">
@@ -315,8 +315,8 @@ export const AssessmentDemoModal: React.FC<AssessmentDemoModalProps> = ({ isOpen
                 </div>
               </div>
 
-              <div className="p-3.5 bg-blue-50 dark:bg-blue-950/40 rounded-xl border border-blue-100 dark:border-blue-900/60 text-xs text-blue-900 dark:text-blue-200 flex items-center gap-2.5">
-                <ShieldCheck className="w-4 h-4 text-medical-blue dark:text-teal-400 shrink-0" />
+              <div className="p-3.5 bg-emerald-50 dark:bg-emerald-950/40 rounded-xl border border-emerald-100 dark:border-emerald-900/60 text-xs text-emerald-900 dark:text-emerald-200 flex items-center gap-2.5">
+                <ShieldCheck className="w-4 h-4 text-emerald-600 dark:text-teal-400 shrink-0" />
                 <span>
                   All information remains on your device in this sandbox. No personal data is stored or transmitted.
                 </span>
@@ -328,7 +328,7 @@ export const AssessmentDemoModal: React.FC<AssessmentDemoModalProps> = ({ isOpen
           {step === 4 && (
             <div className="space-y-5">
               <div>
-                <span className="text-xs font-mono uppercase text-medical-blue dark:text-teal-400 font-semibold tracking-wider">
+                <span className="text-xs font-mono uppercase text-emerald-600 dark:text-teal-400 font-semibold tracking-wider">
                   Step 4 of 4 · Preliminary Care Guidance
                 </span>
                 <h3 className="text-xl font-heading font-bold text-slate-900 dark:text-white mt-1">
@@ -351,14 +351,14 @@ export const AssessmentDemoModal: React.FC<AssessmentDemoModalProps> = ({ isOpen
                   <span className="font-bold text-slate-900 dark:text-white">1-Page Doctor Preparation Brief</span>
                   <button
                     onClick={handleCopySummary}
-                    className="text-medical-blue hover:text-blue-700 dark:text-teal-400 font-medium flex items-center gap-1 transition-colors"
+                    className="text-emerald-600 hover:text-emerald-700 dark:text-teal-400 font-medium flex items-center gap-1 transition-colors"
                   >
                     {copied ? <Check className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" /> : <Copy className="w-3.5 h-3.5" />}
                     <span>{copied ? 'Copied' : 'Copy Text'}</span>
                   </button>
                 </div>
 
-                <div className="font-mono text-[11px] text-slate-800 dark:text-slate-200 bg-white dark:bg-[#0E1A2D] p-3.5 rounded-lg border border-slate-200 dark:border-slate-700 space-y-1.5">
+                <div className="font-mono text-[11px] text-slate-800 dark:text-slate-200 bg-white dark:bg-[#171F30] p-3.5 rounded-lg border border-slate-200 dark:border-slate-700 space-y-1.5">
                   <div><strong>CONCERN:</strong> {customConcern || concern}</div>
                   <div><strong>DURATION:</strong> {duration} | <strong>SEVERITY:</strong> {severity}/10</div>
                   <div><strong>RED FLAGS:</strong> {hasRedFlag ? 'POSITIVE' : 'NONE DETECTED'}</div>
@@ -379,11 +379,11 @@ export const AssessmentDemoModal: React.FC<AssessmentDemoModalProps> = ({ isOpen
         </div>
 
         {/* Modal Footer Controls */}
-        <div className="px-6 py-4 bg-slate-50 dark:bg-[#12233C] border-t border-slate-200 dark:border-[#1E2E47] flex items-center justify-between">
+        <div className="px-6 py-4 bg-slate-50 dark:bg-[#12233C] border-t border-slate-200 dark:border-[#283548] flex items-center justify-between">
           {step > 1 ? (
             <button
               onClick={() => setStep((prev) => (prev - 1) as 1 | 2 | 3 | 4)}
-              className="px-4 py-2 text-xs font-semibold text-slate-700 dark:text-slate-200 bg-white dark:bg-[#0E1A2D] border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-lg transition-colors flex items-center gap-1.5"
+              className="px-4 py-2 text-xs font-semibold text-slate-700 dark:text-slate-200 bg-white dark:bg-[#171F30] border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-lg transition-colors flex items-center gap-1.5"
             >
               <ArrowLeft className="w-3.5 h-3.5" />
               <span>Back</span>
@@ -403,7 +403,7 @@ export const AssessmentDemoModal: React.FC<AssessmentDemoModalProps> = ({ isOpen
                 if (step === 1) handleNextFromStep1();
                 else setStep((prev) => (prev + 1) as 1 | 2 | 3 | 4);
               }}
-              className="px-5 py-2 text-xs font-semibold text-white bg-medical-blue hover:bg-blue-700 rounded-lg shadow-xs transition-colors flex items-center gap-1.5"
+              className="px-5 py-2 text-xs font-semibold text-white bg-emerald-600 hover:bg-emerald-700 rounded-lg shadow-xs transition-colors flex items-center gap-1.5"
             >
               <span>Continue</span>
               <ArrowRight className="w-3.5 h-3.5" />
@@ -412,13 +412,13 @@ export const AssessmentDemoModal: React.FC<AssessmentDemoModalProps> = ({ isOpen
             <div className="flex items-center gap-2">
               <button
                 onClick={handleReset}
-                className="px-3.5 py-2 text-xs font-medium text-slate-700 dark:text-slate-200 bg-white dark:bg-[#0E1A2D] border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-lg transition-colors"
+                className="px-3.5 py-2 text-xs font-medium text-slate-700 dark:text-slate-200 bg-white dark:bg-[#171F30] border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-lg transition-colors"
               >
                 Start Over
               </button>
               <button
                 onClick={onClose}
-                className="px-4.5 py-2 text-xs font-semibold text-white bg-slate-900 hover:bg-slate-800 dark:bg-medical-blue dark:hover:bg-blue-700 rounded-lg transition-colors"
+                className="px-4.5 py-2 text-xs font-semibold text-white bg-slate-900 hover:bg-slate-800 dark:bg-emerald-600 dark:hover:bg-emerald-700 rounded-lg transition-colors"
               >
                 Done
               </button>

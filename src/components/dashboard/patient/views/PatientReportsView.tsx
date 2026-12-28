@@ -351,7 +351,7 @@ export const PatientReportsView: React.FC<PatientReportsViewProps> = ({ onNaviga
               setUploadError(null);
               setIsUploadModalOpen(true);
             }}
-            className="px-4 py-2.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold rounded-xl shadow-xs transition-colors flex items-center gap-2 shrink-0 cursor-pointer"
+            className="px-4 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold rounded-xl shadow-xs transition-colors flex items-center gap-2 shrink-0 cursor-pointer"
           >
             <Upload className="w-4 h-4" />
             <span>Upload Medical File</span>
@@ -378,7 +378,7 @@ export const PatientReportsView: React.FC<PatientReportsViewProps> = ({ onNaviga
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search by analyte, report, or lab..."
-              className="w-full pl-9 pr-8 py-2 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-xs text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              className="w-full pl-9 pr-8 py-2 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-xs text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-500"
             />
             {searchQuery && (
               <button
@@ -408,7 +408,7 @@ export const PatientReportsView: React.FC<PatientReportsViewProps> = ({ onNaviga
                 onClick={() => setViewMode('master-detail')}
                 className={`p-1.5 rounded-lg text-xs flex items-center gap-1.5 transition-colors cursor-pointer ${
                   viewMode === 'master-detail'
-                    ? 'bg-white dark:bg-slate-700 text-blue-600 dark:text-blue-400 font-semibold shadow-2xs'
+                    ? 'bg-white dark:bg-slate-700 text-emerald-600 dark:text-emerald-400 font-semibold shadow-2xs'
                     : 'text-slate-600 dark:text-slate-400 hover:text-slate-900'
                 }`}
                 title="Master-Detail View"
@@ -420,7 +420,7 @@ export const PatientReportsView: React.FC<PatientReportsViewProps> = ({ onNaviga
                 onClick={() => setViewMode('table')}
                 className={`p-1.5 rounded-lg text-xs flex items-center gap-1.5 transition-colors cursor-pointer ${
                   viewMode === 'table'
-                    ? 'bg-white dark:bg-slate-700 text-blue-600 dark:text-blue-400 font-semibold shadow-2xs'
+                    ? 'bg-white dark:bg-slate-700 text-emerald-600 dark:text-emerald-400 font-semibold shadow-2xs'
                     : 'text-slate-600 dark:text-slate-400 hover:text-slate-900'
                 }`}
                 title="All Records Table"
@@ -464,7 +464,7 @@ export const PatientReportsView: React.FC<PatientReportsViewProps> = ({ onNaviga
                 onClick={() => setCategoryFilter(tab.id as CategoryFilter)}
                 className={`px-3 py-1.5 rounded-xl font-medium whitespace-nowrap transition-colors flex items-center gap-1.5 cursor-pointer ${
                   isActive
-                    ? 'bg-blue-50 dark:bg-blue-950/50 text-blue-700 dark:text-blue-300 border border-blue-200 dark:border-blue-900 font-semibold'
+                    ? 'bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-900 font-semibold'
                     : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
                 }`}
               >
@@ -492,7 +492,7 @@ export const PatientReportsView: React.FC<PatientReportsViewProps> = ({ onNaviga
               setCategoryFilter('all');
               setStatusFilter('all');
             }}
-            className="px-3.5 py-1.5 text-xs text-blue-600 dark:text-blue-400 hover:underline font-semibold"
+            className="px-3.5 py-1.5 text-xs text-emerald-600 dark:text-emerald-400 hover:underline font-semibold"
           >
             Clear all filters
           </button>
@@ -546,7 +546,7 @@ export const PatientReportsView: React.FC<PatientReportsViewProps> = ({ onNaviga
                               setSelectedReportId(rep.id);
                               setViewMode('master-detail');
                             }}
-                            className="p-1.5 rounded-lg text-slate-600 hover:text-blue-600 hover:bg-slate-100 dark:hover:bg-slate-800"
+                            className="p-1.5 rounded-lg text-slate-600 hover:text-emerald-600 hover:bg-slate-100 dark:hover:bg-slate-800"
                             title="Inspect Details"
                           >
                             <Eye className="w-3.5 h-3.5" />
@@ -604,7 +604,7 @@ export const PatientReportsView: React.FC<PatientReportsViewProps> = ({ onNaviga
                     }}
                     className={`w-full text-left p-4 rounded-xl border transition-all cursor-pointer ${
                       isSelected
-                        ? 'bg-blue-50/70 dark:bg-blue-950/40 border-blue-400 dark:border-blue-700 shadow-xs'
+                        ? 'bg-emerald-50/70 dark:bg-emerald-950/40 border-emerald-400 dark:border-emerald-700 shadow-xs'
                         : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700'
                     }`}
                   >
@@ -631,7 +631,7 @@ export const PatientReportsView: React.FC<PatientReportsViewProps> = ({ onNaviga
 
                     <div className="flex items-center justify-between mt-2 pt-2 border-t border-slate-100 dark:border-slate-800 text-[10px] text-slate-400 font-mono">
                       <span>{rep.fileType} · {rep.fileSize}</span>
-                      <span className="text-blue-600 dark:text-blue-400 font-sans font-medium">
+                      <span className="text-emerald-600 dark:text-emerald-400 font-sans font-medium">
                         {(rep.results || []).length} analytes
                       </span>
                     </div>
@@ -643,7 +643,7 @@ export const PatientReportsView: React.FC<PatientReportsViewProps> = ({ onNaviga
             {/* Privacy Sandboxing Box */}
             <div className="p-4 bg-slate-50 dark:bg-slate-900/60 rounded-xl border border-slate-200 dark:border-slate-800 text-xs text-slate-600 dark:text-slate-400 space-y-1.5">
               <div className="flex items-center gap-1.5 font-bold text-slate-800 dark:text-slate-200">
-                <ShieldCheck className="w-4 h-4 text-blue-600 dark:text-blue-400" />
+                <ShieldCheck className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
                 <span>Encrypted Patient Isolation</span>
               </div>
               <p className="text-[11px] leading-relaxed">
@@ -717,13 +717,13 @@ export const PatientReportsView: React.FC<PatientReportsViewProps> = ({ onNaviga
                 </div>
 
                 {/* AI Clinical Context & Impression Box */}
-                <div className="p-4 rounded-xl bg-blue-50/70 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-900/60 space-y-1.5">
+                <div className="p-4 rounded-xl bg-emerald-50/70 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-900/60 space-y-1.5">
                   <div className="flex items-center justify-between">
-                    <div className="flex items-center gap-2 text-xs font-bold text-blue-900 dark:text-blue-300">
-                      <Sparkles className="w-4 h-4 text-blue-600 dark:text-blue-400" />
+                    <div className="flex items-center gap-2 text-xs font-bold text-emerald-900 dark:text-emerald-300">
+                      <Sparkles className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
                       <span>AI Clinical Synthesis & Key Findings</span>
                     </div>
-                    <span className="text-[10px] font-mono font-medium text-blue-700 dark:text-blue-400 bg-blue-100/70 dark:bg-blue-900/50 px-2 py-0.5 rounded">
+                    <span className="text-[10px] font-mono font-medium text-emerald-700 dark:text-emerald-400 bg-emerald-100/70 dark:bg-emerald-900/50 px-2 py-0.5 rounded">
                       Grounded in Document
                     </span>
                   </div>
@@ -767,7 +767,7 @@ export const PatientReportsView: React.FC<PatientReportsViewProps> = ({ onNaviga
                                   onClick={() => setSelectedAnalyte(item)}
                                   className={`cursor-pointer transition-colors ${
                                     isSelected
-                                      ? 'bg-blue-50/70 dark:bg-blue-950/40 font-semibold'
+                                      ? 'bg-emerald-50/70 dark:bg-emerald-950/40 font-semibold'
                                       : 'hover:bg-slate-50/80 dark:hover:bg-slate-800/50'
                                   }`}
                                 >
@@ -805,7 +805,7 @@ export const PatientReportsView: React.FC<PatientReportsViewProps> = ({ onNaviga
 
                 {/* Selected Analyte Detail Card */}
                 {selectedAnalyte && (
-                  <div className="p-4 bg-slate-50 dark:bg-slate-800/80 rounded-xl border border-blue-200 dark:border-blue-900 space-y-2 text-xs animate-in fade-in duration-150">
+                  <div className="p-4 bg-slate-50 dark:bg-slate-800/80 rounded-xl border border-emerald-200 dark:border-emerald-900 space-y-2 text-xs animate-in fade-in duration-150">
                     <div className="flex items-center justify-between">
                       <span className="font-bold text-slate-900 dark:text-white text-sm">
                         {selectedAnalyte.testName} Clinical Explanation
@@ -837,7 +837,7 @@ export const PatientReportsView: React.FC<PatientReportsViewProps> = ({ onNaviga
                           key={qIdx}
                           className="flex items-start gap-2 p-2.5 rounded-lg bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800"
                         >
-                          <ChevronRight className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400 shrink-0 mt-0.5" />
+                          <ChevronRight className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
                           <span>{q}</span>
                         </li>
                       ))}
@@ -875,7 +875,7 @@ export const PatientReportsView: React.FC<PatientReportsViewProps> = ({ onNaviga
           <div className="bg-white dark:bg-slate-900 rounded-2xl max-w-lg w-full p-6 shadow-2xl border border-slate-200 dark:border-slate-800 space-y-4">
             <div className="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-3">
               <div className="flex items-center gap-2">
-                <FileCheck className="w-5 h-5 text-blue-600 dark:text-blue-400" />
+                <FileCheck className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
                 <h3 className="text-base font-bold text-slate-900 dark:text-white">
                   Upload & Analyze Medical Record
                 </h3>
@@ -899,7 +899,7 @@ export const PatientReportsView: React.FC<PatientReportsViewProps> = ({ onNaviga
 
             {isProcessing ? (
               <div className="py-8 space-y-4 text-center">
-                <div className="w-12 h-12 rounded-full border-4 border-blue-200 border-t-blue-600 animate-spin mx-auto" />
+                <div className="w-12 h-12 rounded-full border-4 border-emerald-200 border-t-blue-600 animate-spin mx-auto" />
                 <div>
                   <h4 className="font-bold text-sm text-slate-900 dark:text-white">
                     Processing Medical Record
@@ -909,7 +909,7 @@ export const PatientReportsView: React.FC<PatientReportsViewProps> = ({ onNaviga
 
                 <div className="w-full bg-slate-100 dark:bg-slate-800 rounded-full h-2 overflow-hidden max-w-xs mx-auto">
                   <div
-                    className="bg-blue-600 h-2 rounded-full transition-all duration-300"
+                    className="bg-emerald-600 h-2 rounded-full transition-all duration-300"
                     style={{ width: `${processingProgress}%` }}
                   />
                 </div>
@@ -927,7 +927,7 @@ export const PatientReportsView: React.FC<PatientReportsViewProps> = ({ onNaviga
                   onClick={() => fileInputRef.current?.click()}
                   className={`p-8 border-2 border-dashed rounded-2xl text-center space-y-2 cursor-pointer transition-all ${
                     isDragOver
-                      ? 'border-blue-500 bg-blue-50/50 dark:bg-blue-950/30'
+                      ? 'border-emerald-500 bg-emerald-50/50 dark:bg-emerald-950/30'
                       : 'border-slate-300 dark:border-slate-700 bg-slate-50/50 dark:bg-slate-800/40 hover:bg-slate-50'
                   }`}
                 >
@@ -942,7 +942,7 @@ export const PatientReportsView: React.FC<PatientReportsViewProps> = ({ onNaviga
                       }
                     }}
                   />
-                  <div className="w-12 h-12 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 flex items-center justify-center mx-auto">
+                  <div className="w-12 h-12 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mx-auto">
                     <Upload className="w-6 h-6" />
                   </div>
                   <div>
@@ -963,7 +963,7 @@ export const PatientReportsView: React.FC<PatientReportsViewProps> = ({ onNaviga
                 {/* Pipeline Capabilities Information */}
                 <div className="p-3.5 bg-slate-50 dark:bg-slate-800/60 rounded-xl border border-slate-200 dark:border-slate-700 text-xs space-y-1.5 text-slate-600 dark:text-slate-400">
                   <div className="font-semibold text-slate-800 dark:text-slate-200 text-[11px] flex items-center gap-1.5">
-                    <Sparkles className="w-3.5 h-3.5 text-blue-600" />
+                    <Sparkles className="w-3.5 h-3.5 text-emerald-600" />
                     <span>Real-time Clinical Pipeline Features:</span>
                   </div>
                   <ul className="text-[11px] space-y-1 list-disc list-inside">
@@ -1057,7 +1057,7 @@ export const PatientReportsView: React.FC<PatientReportsViewProps> = ({ onNaviga
               </button>
               <button
                 onClick={() => setIsPreviewModalOpen(false)}
-                className="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-semibold"
+                className="px-4 py-2 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-semibold"
               >
                 Done
               </button>
@@ -1093,7 +1093,7 @@ export const PatientReportsView: React.FC<PatientReportsViewProps> = ({ onNaviga
                   type="text"
                   value={newReportTitle}
                   onChange={(e) => setNewReportTitle(e.target.value)}
-                  className="w-full px-3 py-2 bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+                  className="w-full px-3 py-2 bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500"
                   required
                 />
               </div>
@@ -1105,7 +1105,7 @@ export const PatientReportsView: React.FC<PatientReportsViewProps> = ({ onNaviga
                 <select
                   value={newReportCategory}
                   onChange={(e) => setNewReportCategory(e.target.value)}
-                  className="w-full px-3 py-2 bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+                  className="w-full px-3 py-2 bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500"
                 >
                   <option value="blood_report">Blood & Metabolic Report</option>
                   <option value="imaging">Radiology & Imaging</option>
@@ -1125,7 +1125,7 @@ export const PatientReportsView: React.FC<PatientReportsViewProps> = ({ onNaviga
                 </button>
                 <button
                   type="submit"
-                  className="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold"
+                  className="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold"
                 >
                   Save Changes
                 </button>

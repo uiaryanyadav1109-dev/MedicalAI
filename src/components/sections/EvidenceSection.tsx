@@ -38,7 +38,7 @@ export const EvidenceSection: React.FC = () => {
               className="p-5 rounded-xl border border-slate-200 bg-slate-50/60 flex flex-col justify-between"
             >
               <div>
-                <div className="w-8 h-8 rounded-lg bg-blue-50 text-blue-700 flex items-center justify-center mb-3">
+                <div className="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-700 flex items-center justify-center mb-3">
                   <BookOpen className="w-4 h-4" />
                 </div>
                 <h3 className="text-sm font-bold text-slate-900 mb-1">{src.title}</h3>

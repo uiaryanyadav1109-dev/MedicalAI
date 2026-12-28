@@ -296,7 +296,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
   if (createdDoctorId) {
     return (
       <div className="max-w-2xl mx-auto w-full py-12 px-4 text-center">
-        <div className="bg-white dark:bg-[#0E1A2D] rounded-3xl border border-slate-200 dark:border-[#1E2E47] p-8 sm:p-12 shadow-sm relative overflow-hidden">
+        <div className="bg-white dark:bg-[#171F30] rounded-3xl border border-slate-200 dark:border-[#283548] p-8 sm:p-12 shadow-sm relative overflow-hidden">
           <div className="w-16 h-16 rounded-2xl bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800 text-emerald-600 dark:text-emerald-400 mx-auto flex items-center justify-center shadow-xs mb-6">
             <CheckCircle2 className="w-9 h-9" />
           </div>
@@ -319,7 +319,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
             <div className="text-[11px] uppercase tracking-wider font-mono text-slate-500 dark:text-slate-400 mb-1">
               Physician Provider License Identifier
             </div>
-            <div className="text-2xl font-mono font-extrabold text-medical-blue dark:text-teal-400">
+            <div className="text-2xl font-mono font-extrabold text-emerald-600 dark:text-teal-400">
               {createdDoctorId}
             </div>
             <div className="text-xs text-slate-500 mt-1">
@@ -330,7 +330,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
           {/* Action Button */}
           <button
             onClick={() => onNavigate('/doctor')}
-            className="w-full sm:w-auto px-8 py-3.5 bg-[#1769AA] hover:bg-[#102A43] active:bg-[#0B1320] text-white font-bold text-sm rounded-xl shadow-md shadow-blue-600/20 hover:shadow-lg transition-all inline-flex items-center justify-center gap-2 cursor-pointer"
+            className="w-full sm:w-auto px-8 py-3.5 bg-[#0F9F80] hover:bg-[#172033] active:bg-[#101827] text-white font-bold text-sm rounded-xl shadow-md shadow-emerald-600/20 hover:shadow-lg transition-all inline-flex items-center justify-center gap-2 cursor-pointer"
           >
             <span>Launch Doctor Clinical Dashboard</span>
             <ArrowRight className="w-4 h-4" />
@@ -376,7 +376,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
       </div>
 
       {/* Stepper Navigation */}
-      <div className="mb-8 bg-white dark:bg-[#0E1A2D] rounded-2xl p-4 border border-slate-200 dark:border-[#1E2E47] shadow-xs">
+      <div className="mb-8 bg-white dark:bg-[#171F30] rounded-2xl p-4 border border-slate-200 dark:border-[#283548] shadow-xs">
         <div className="flex items-center justify-between pb-3 mb-3 border-b border-slate-100 dark:border-slate-800 text-xs">
           <div className="flex items-center gap-2">
             <span className="px-2 py-0.5 rounded-md font-semibold text-[11px] bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200/60 dark:border-emerald-900/40">
@@ -431,7 +431,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
       )}
 
       {/* FORM BODY */}
-      <div className="bg-white dark:bg-[#0E1A2D] rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-[#1E2E47] shadow-xs">
+      <div className="bg-white dark:bg-[#171F30] rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-[#283548] shadow-xs">
         {/* STEP 1: Clinical Account & Identity */}
         {currentStep === 1 && (
           <div className="space-y-6">
@@ -455,7 +455,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
                 <div className="absolute inset-0 flex items-center">
                   <div className="w-full border-t border-slate-200 dark:border-slate-800" />
                 </div>
-                <span className="relative px-3 bg-white dark:bg-[#0E1A2D] text-[11px] font-mono text-slate-400 uppercase">
+                <span className="relative px-3 bg-white dark:bg-[#171F30] text-[11px] font-mono text-slate-400 uppercase">
                   Or register with clinical credentials below
                 </span>
               </div>
@@ -469,7 +469,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
                 <select
                   value={formData.title}
                   onChange={(e) => setFormData({ ...formData, title: e.target.value })}
-                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
+                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#202B3C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
                 >
                   <option value="Dr.">Dr.</option>
                   <option value="Prof. Dr.">Prof. Dr.</option>
@@ -489,7 +489,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
                     placeholder="e.g. Sarah"
                     value={formData.firstName}
                     onChange={(e) => setFormData({ ...formData, firstName: e.target.value })}
-                    className="w-full text-xs p-3 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
+                    className="w-full text-xs p-3 bg-slate-50 dark:bg-[#202B3C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
                   />
                   {errors.firstName && <span className="text-rose-500 text-[11px] mt-1">{errors.firstName}</span>}
                 </div>
@@ -503,7 +503,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
                     placeholder="e.g. Chen"
                     value={formData.lastName}
                     onChange={(e) => setFormData({ ...formData, lastName: e.target.value })}
-                    className="w-full text-xs p-3 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
+                    className="w-full text-xs p-3 bg-slate-50 dark:bg-[#202B3C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
                   />
                   {errors.lastName && <span className="text-rose-500 text-[11px] mt-1">{errors.lastName}</span>}
                 </div>
@@ -520,7 +520,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
                   placeholder="e.g. dr.chen@hospital.org"
                   value={formData.email}
                   onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
+                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#202B3C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
                 />
                 {errors.email && <span className="text-rose-500 text-[11px] mt-1">{errors.email}</span>}
               </div>
@@ -534,7 +534,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
                   placeholder="+1 (555) 234-5678"
                   value={formData.phone}
                   onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
+                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#202B3C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
                 />
               </div>
             </div>
@@ -550,7 +550,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
                     type={showPassword ? 'text' : 'password'}
                     value={formData.password}
                     onChange={(e) => setFormData({ ...formData, password: e.target.value })}
-                    className="w-full text-xs p-3 pr-10 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
+                    className="w-full text-xs p-3 pr-10 bg-slate-50 dark:bg-[#202B3C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
                   />
                   <button
                     type="button"
@@ -572,7 +572,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
                     type={showPassword ? 'text' : 'password'}
                     value={formData.confirmPassword}
                     onChange={(e) => setFormData({ ...formData, confirmPassword: e.target.value })}
-                    className="w-full text-xs p-3 pr-10 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
+                    className="w-full text-xs p-3 pr-10 bg-slate-50 dark:bg-[#202B3C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
                   />
                 </div>
                 {errors.confirmPassword && (
@@ -583,7 +583,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
 
             {/* Password strength & requirements checklist - Full Size */}
             {formData.password && (
-              <div className="w-full p-4 bg-slate-50 dark:bg-[#15233C] rounded-2xl border border-slate-200 dark:border-slate-700 text-xs shadow-2xs">
+              <div className="w-full p-4 bg-slate-50 dark:bg-[#202B3C] rounded-2xl border border-slate-200 dark:border-slate-700 text-xs shadow-2xs">
                 <div className="flex items-center justify-between mb-2.5">
                   <span className="font-semibold text-slate-700 dark:text-slate-300 text-xs">
                     Password Strength:
@@ -654,7 +654,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
                   placeholder="e.g. MCI-2018-84291 or State Council Reg."
                   value={formData.licenseNumber}
                   onChange={(e) => setFormData({ ...formData, licenseNumber: e.target.value })}
-                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white font-mono"
+                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#202B3C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white font-mono"
                 />
                 {errors.licenseNumber && (
                   <span className="text-rose-500 text-[11px] mt-1">{errors.licenseNumber}</span>
@@ -669,7 +669,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
                   type="text"
                   value={formData.licensingBoard}
                   onChange={(e) => setFormData({ ...formData, licensingBoard: e.target.value })}
-                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
+                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#202B3C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
                 />
               </div>
             </div>
@@ -682,7 +682,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
                 <select
                   value={formData.primarySpecialty}
                   onChange={(e) => setFormData({ ...formData, primarySpecialty: e.target.value })}
-                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
+                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#202B3C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
                 >
                   {MEDICAL_SPECIALTIES.map((spec) => (
                     <option key={spec} value={spec}>
@@ -701,7 +701,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
                   placeholder="e.g. Preventive Cardiology, Heart Failure"
                   value={formData.subSpecialty}
                   onChange={(e) => setFormData({ ...formData, subSpecialty: e.target.value })}
-                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
+                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#202B3C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
                 />
               </div>
             </div>
@@ -714,7 +714,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
                 <select
                   value={formData.primaryDegree}
                   onChange={(e) => setFormData({ ...formData, primaryDegree: e.target.value })}
-                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
+                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#202B3C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
                 >
                   {MEDICAL_DEGREES.map((deg) => (
                     <option key={deg} value={deg}>
@@ -733,7 +733,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
                   placeholder="e.g. All India Institute of Medical Sciences"
                   value={formData.medicalSchool}
                   onChange={(e) => setFormData({ ...formData, medicalSchool: e.target.value })}
-                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
+                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#202B3C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
                 />
               </div>
 
@@ -744,7 +744,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
                 <select
                   value={formData.yearsExperience}
                   onChange={(e) => setFormData({ ...formData, yearsExperience: e.target.value })}
-                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
+                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#202B3C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
                 >
                   <option value="1-3">1 - 3 years</option>
                   <option value="3-5">3 - 5 years</option>
@@ -779,7 +779,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
                   placeholder="e.g. City Care Memorial Hospital"
                   value={formData.hospitalName}
                   onChange={(e) => setFormData({ ...formData, hospitalName: e.target.value })}
-                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
+                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#202B3C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
                 />
                 {errors.hospitalName && (
                   <span className="text-rose-500 text-[11px] mt-1">{errors.hospitalName}</span>
@@ -795,7 +795,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
                   placeholder="e.g. Department of Cardiology / OPD"
                   value={formData.department}
                   onChange={(e) => setFormData({ ...formData, department: e.target.value })}
-                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
+                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#202B3C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
                 />
               </div>
             </div>
@@ -807,7 +807,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
               <select
                 value={formData.practiceType}
                 onChange={(e) => setFormData({ ...formData, practiceType: e.target.value })}
-                className="w-full text-xs p-3 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
+                className="w-full text-xs p-3 bg-slate-50 dark:bg-[#202B3C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
               >
                 {PRACTICE_TYPES.map((pt) => (
                   <option key={pt} value={pt}>
@@ -827,7 +827,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
                   placeholder="e.g. New Delhi / New York"
                   value={formData.practiceCity}
                   onChange={(e) => setFormData({ ...formData, practiceCity: e.target.value })}
-                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
+                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#202B3C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
                 />
                 {errors.practiceCity && (
                   <span className="text-rose-500 text-[11px] mt-1">{errors.practiceCity}</span>
@@ -843,7 +843,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
                   placeholder="State / Province"
                   value={formData.practiceState}
                   onChange={(e) => setFormData({ ...formData, practiceState: e.target.value })}
-                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
+                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#202B3C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
                 />
               </div>
 
@@ -856,7 +856,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
                   placeholder="Postal Code"
                   value={formData.practicePincode}
                   onChange={(e) => setFormData({ ...formData, practicePincode: e.target.value })}
-                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
+                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#202B3C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
                 />
               </div>
             </div>
@@ -927,7 +927,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
                 <select
                   value={formData.emrSystem}
                   onChange={(e) => setFormData({ ...formData, emrSystem: e.target.value })}
-                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
+                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#202B3C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
                 >
                   <option value="CareNova Native & FHIR Standard">CareNova Native (FHIR JSON R4)</option>
                   <option value="Epic Systems Interconnect">Epic Systems Interconnect</option>
@@ -944,7 +944,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
                 <select
                   value={formData.patientVolumeDaily}
                   onChange={(e) => setFormData({ ...formData, patientVolumeDaily: e.target.value })}
-                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
+                  className="w-full text-xs p-3 bg-slate-50 dark:bg-[#202B3C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white"
                 >
                   <option value="1-10 Patients">1 - 10 Patients / day</option>
                   <option value="10-25 Patients">10 - 25 Patients / day</option>
@@ -1116,7 +1116,7 @@ export const DoctorSignupWizard: React.FC<DoctorSignupWizardProps> = ({
             <button
               type="button"
               onClick={handleNext}
-              className="px-6 py-2.5 bg-[#1769AA] hover:bg-[#102A43] active:bg-[#0B1320] text-white text-xs font-bold rounded-xl shadow-md shadow-blue-600/15 hover:shadow-lg transition-all flex items-center gap-2 cursor-pointer"
+              className="px-6 py-2.5 bg-[#0F9F80] hover:bg-[#172033] active:bg-[#101827] text-white text-xs font-bold rounded-xl shadow-md shadow-emerald-600/15 hover:shadow-lg transition-all flex items-center gap-2 cursor-pointer"
             >
               <span>Continue to {DOCTOR_STEPS[currentStep].title}</span>
               <ArrowRight className="w-4 h-4" />

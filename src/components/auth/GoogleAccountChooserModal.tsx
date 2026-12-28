@@ -168,12 +168,12 @@ export const GoogleAccountChooserModal: React.FC<GoogleAccountChooserModalProps>
                             className="w-9 h-9 rounded-full object-cover border border-slate-200 shrink-0"
                           />
                         ) : (
-                          <div className="w-9 h-9 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center font-bold text-sm shrink-0">
+                          <div className="w-9 h-9 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold text-sm shrink-0">
                             {account.name.charAt(0)}
                           </div>
                         )}
                         <div className="min-w-0">
-                          <p className="text-sm font-semibold text-slate-900 truncate group-hover:text-blue-600 transition-colors">
+                          <p className="text-sm font-semibold text-slate-900 truncate group-hover:text-emerald-600 transition-colors">
                             {account.name}
                           </p>
                           <p className="text-xs text-slate-500 font-mono truncate">{account.email}</p>
@@ -181,9 +181,9 @@ export const GoogleAccountChooserModal: React.FC<GoogleAccountChooserModalProps>
                       </div>
 
                       {isSelected && isLoading ? (
-                        <Loader2 className="w-4 h-4 text-blue-600 animate-spin shrink-0" />
+                        <Loader2 className="w-4 h-4 text-emerald-600 animate-spin shrink-0" />
                       ) : (
-                        <div className="w-2 h-2 rounded-full bg-slate-300 group-hover:bg-blue-600 transition-colors shrink-0" />
+                        <div className="w-2 h-2 rounded-full bg-slate-300 group-hover:bg-emerald-600 transition-colors shrink-0" />
                       )}
                     </button>
                   );
@@ -195,7 +195,7 @@ export const GoogleAccountChooserModal: React.FC<GoogleAccountChooserModalProps>
                 type="button"
                 onClick={() => setShowCustomInput(true)}
                 disabled={isLoading}
-                className="w-full py-3 px-4 rounded-xl border border-dashed border-slate-300 hover:border-blue-500 hover:bg-blue-50/50 text-xs sm:text-sm font-medium text-slate-700 hover:text-blue-700 flex items-center justify-center gap-2 transition-colors cursor-pointer"
+                className="w-full py-3 px-4 rounded-xl border border-dashed border-slate-300 hover:border-emerald-500 hover:bg-emerald-50/50 text-xs sm:text-sm font-medium text-slate-700 hover:text-emerald-700 flex items-center justify-center gap-2 transition-colors cursor-pointer"
               >
                 <Plus className="w-4 h-4" />
                 <span>Use another Google account</span>
@@ -212,7 +212,7 @@ export const GoogleAccountChooserModal: React.FC<GoogleAccountChooserModalProps>
                   value={customName}
                   onChange={(e) => setCustomName(e.target.value)}
                   placeholder="e.g. Dr. Alex Mercer / Jane Doe"
-                  className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-xs sm:text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                  className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-xs sm:text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-emerald-500"
                 />
               </div>
 
@@ -226,7 +226,7 @@ export const GoogleAccountChooserModal: React.FC<GoogleAccountChooserModalProps>
                   onChange={(e) => setCustomEmail(e.target.value)}
                   placeholder="you@gmail.com"
                   required
-                  className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-xs sm:text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                  className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-xs sm:text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-emerald-500"
                 />
               </div>
 
@@ -247,7 +247,7 @@ export const GoogleAccountChooserModal: React.FC<GoogleAccountChooserModalProps>
                 <button
                   type="submit"
                   disabled={isLoading}
-                  className="flex-1 py-2.5 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs sm:text-sm font-semibold transition-colors flex items-center justify-center gap-2 shadow-xs"
+                  className="flex-1 py-2.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-semibold transition-colors flex items-center justify-center gap-2 shadow-xs"
                 >
                   {isLoading ? <Loader2 className="w-4 h-4 animate-spin" /> : <span>Sign in</span>}
                 </button>

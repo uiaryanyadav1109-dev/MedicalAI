@@ -212,7 +212,7 @@ export const DoctorQrAccessModal: React.FC<DoctorQrAccessModalProps> = ({
         {/* Modal Header */}
         <div className="px-6 py-4 bg-slate-950 border-b border-slate-800 flex items-center justify-between sticky top-0 z-10">
           <div className="flex items-center gap-2.5">
-            <div className="w-8 h-8 rounded-xl bg-blue-600/20 text-blue-400 border border-blue-500/30 flex items-center justify-center">
+            <div className="w-8 h-8 rounded-xl bg-emerald-600/20 text-emerald-400 border border-emerald-500/30 flex items-center justify-center">
               <QrCode className="w-4 h-4" />
             </div>
             <div>
@@ -296,7 +296,7 @@ export const DoctorQrAccessModal: React.FC<DoctorQrAccessModalProps> = ({
                       onSelectPatient(resolvedPatientId);
                       onClose();
                     }}
-                    className="flex-1 py-2.5 bg-blue-600 hover:bg-blue-500 text-white rounded-xl text-xs font-bold transition-colors flex items-center justify-center gap-1.5 cursor-pointer"
+                    className="flex-1 py-2.5 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl text-xs font-bold transition-colors flex items-center justify-center gap-1.5 cursor-pointer"
                   >
                     <span>Open Patient Chart in Hub</span>
                     <ArrowRight className="w-4 h-4" />
@@ -313,7 +313,7 @@ export const DoctorQrAccessModal: React.FC<DoctorQrAccessModalProps> = ({
           ) : activeRequest && activeRequest.status === 'pending' ? (
             /* Pending Approval Polling View */
             <div className="p-6 text-center space-y-4 bg-slate-950 rounded-2xl border border-slate-800">
-              <div className="w-12 h-12 rounded-2xl bg-blue-600/20 text-blue-400 border border-blue-500/40 flex items-center justify-center mx-auto animate-pulse">
+              <div className="w-12 h-12 rounded-2xl bg-emerald-600/20 text-emerald-400 border border-emerald-500/40 flex items-center justify-center mx-auto animate-pulse">
                 <Clock className="w-6 h-6 animate-spin" />
               </div>
               <div className="space-y-1">
@@ -352,7 +352,7 @@ export const DoctorQrAccessModal: React.FC<DoctorQrAccessModalProps> = ({
                     value={tokenInput}
                     onChange={(e) => setTokenInput(e.target.value)}
                     placeholder="Enter token e.g. mai-mv2p5tyz..."
-                    className="flex-1 px-3.5 py-2 bg-slate-950 border border-slate-800 rounded-xl text-xs text-slate-200 font-mono focus:outline-none focus:border-blue-500"
+                    className="flex-1 px-3.5 py-2 bg-slate-950 border border-slate-800 rounded-xl text-xs text-slate-200 font-mono focus:outline-none focus:border-emerald-500"
                   />
                   <button
                     type="button"
@@ -374,7 +374,7 @@ export const DoctorQrAccessModal: React.FC<DoctorQrAccessModalProps> = ({
                         handleResolveToken(activeShare.token);
                       }
                     }}
-                    className="text-[11px] text-blue-400 hover:text-blue-300 flex items-center gap-1 cursor-pointer font-medium"
+                    className="text-[11px] text-emerald-400 hover:text-emerald-300 flex items-center gap-1 cursor-pointer font-medium"
                   >
                     <RefreshCw className="w-3 h-3" />
                     <span>Auto-Fill Active Patient Pass (Aryan Yadav · MAI-80429)</span>
@@ -412,7 +412,7 @@ export const DoctorQrAccessModal: React.FC<DoctorQrAccessModalProps> = ({
                 <select
                   value={reason}
                   onChange={(e) => setReason(e.target.value as QrAccessReasonKey)}
-                  className="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-xl text-xs text-slate-200 focus:outline-none focus:border-blue-500"
+                  className="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-xl text-xs text-slate-200 focus:outline-none focus:border-emerald-500"
                 >
                   <option value="consultation_treatment">Patient consultation or clinical treatment</option>
                   <option value="admission_assessment">Hospital admission or clinical assessment</option>
@@ -433,7 +433,7 @@ export const DoctorQrAccessModal: React.FC<DoctorQrAccessModalProps> = ({
                   value={explanation}
                   onChange={(e) => setExplanation(e.target.value)}
                   placeholder="Provide clinical rationale for accessing patient record..."
-                  className="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-xl text-xs text-slate-200 focus:outline-none focus:border-blue-500"
+                  className="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-xl text-xs text-slate-200 focus:outline-none focus:border-emerald-500"
                 />
               </div>
 
@@ -448,7 +448,7 @@ export const DoctorQrAccessModal: React.FC<DoctorQrAccessModalProps> = ({
                       type="checkbox"
                       checked={scopes.bloodGroup}
                       onChange={() => handleScopeToggle('bloodGroup')}
-                      className="rounded text-blue-600 focus:ring-0"
+                      className="rounded text-emerald-600 focus:ring-0"
                     />
                     <span className="text-slate-300">Blood Type</span>
                   </label>
@@ -457,7 +457,7 @@ export const DoctorQrAccessModal: React.FC<DoctorQrAccessModalProps> = ({
                       type="checkbox"
                       checked={scopes.allergies}
                       onChange={() => handleScopeToggle('allergies')}
-                      className="rounded text-blue-600 focus:ring-0"
+                      className="rounded text-emerald-600 focus:ring-0"
                     />
                     <span className="text-slate-300">Allergies</span>
                   </label>
@@ -466,7 +466,7 @@ export const DoctorQrAccessModal: React.FC<DoctorQrAccessModalProps> = ({
                       type="checkbox"
                       checked={scopes.vitals}
                       onChange={() => handleScopeToggle('vitals')}
-                      className="rounded text-blue-600 focus:ring-0"
+                      className="rounded text-emerald-600 focus:ring-0"
                     />
                     <span className="text-slate-300">Vitals</span>
                   </label>
@@ -475,7 +475,7 @@ export const DoctorQrAccessModal: React.FC<DoctorQrAccessModalProps> = ({
                       type="checkbox"
                       checked={scopes.medications}
                       onChange={() => handleScopeToggle('medications')}
-                      className="rounded text-blue-600 focus:ring-0"
+                      className="rounded text-emerald-600 focus:ring-0"
                     />
                     <span className="text-slate-300">Medications</span>
                   </label>
@@ -484,7 +484,7 @@ export const DoctorQrAccessModal: React.FC<DoctorQrAccessModalProps> = ({
                       type="checkbox"
                       checked={scopes.clinicalNotes}
                       onChange={() => handleScopeToggle('clinicalNotes')}
-                      className="rounded text-blue-600 focus:ring-0"
+                      className="rounded text-emerald-600 focus:ring-0"
                     />
                     <span className="text-slate-300">Consultation Notes</span>
                   </label>
@@ -493,7 +493,7 @@ export const DoctorQrAccessModal: React.FC<DoctorQrAccessModalProps> = ({
                       type="checkbox"
                       checked={scopes.labReports}
                       onChange={() => handleScopeToggle('labReports')}
-                      className="rounded text-blue-600 focus:ring-0"
+                      className="rounded text-emerald-600 focus:ring-0"
                     />
                     <span className="text-slate-300">Diagnostic Reports</span>
                   </label>
@@ -551,7 +551,7 @@ export const DoctorQrAccessModal: React.FC<DoctorQrAccessModalProps> = ({
                   className={`w-full py-3 rounded-xl text-xs font-bold transition-all shadow-md flex items-center justify-center gap-2 cursor-pointer ${
                     isEmergencyBreakGlass
                       ? 'bg-amber-600 hover:bg-amber-500 text-white'
-                      : 'bg-blue-600 hover:bg-blue-500 text-white'
+                      : 'bg-emerald-600 hover:bg-emerald-500 text-white'
                   } disabled:opacity-50 disabled:cursor-not-allowed`}
                 >
                   {isSubmitting ? (

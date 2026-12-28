@@ -28,22 +28,23 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigate }) => {
   };
 
   return (
-    <section className="relative pt-14 pb-16 md:pt-22 md:pb-24 bg-gradient-to-b from-[#F4F7FC] via-white to-[#F4F7FC] dark:from-[#071326] dark:via-[#0B1B36] dark:to-[#071326] border-b border-[#DCE6EF] dark:border-[#1B2E4F] transition-colors">
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <section className="relative pt-14 pb-16 md:pt-22 md:pb-24 hero-mesh-bg border-b border-[#E5E4DE] dark:border-[#283548] overflow-hidden transition-colors">
+      <div className="absolute inset-0 noise-texture pointer-events-none" aria-hidden="true" />
+      <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <div className="space-y-6 max-w-3xl mx-auto">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#24D6B0]/10 dark:bg-[#24D6B0]/15 border border-[#24D6B0]/30 text-[#0EA58A] dark:text-[#24D6B0] text-xs font-bold tracking-wide uppercase">
-            <span className="w-2 h-2 rounded-full bg-[#8065F5]" />
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#19C7A0]/12 dark:bg-[#19C7A0]/15 border border-[#19C7A0]/30 text-[#0F9F80] dark:text-[#19C7A0] text-xs font-bold tracking-wide uppercase">
+            <span className="w-2 h-2 rounded-full bg-[#A78BFA]" />
             <span>CareNova · Smarter Care. Clearer Health.</span>
           </div>
 
-          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#071326] dark:text-[#F4F7FC] tracking-tight leading-[1.12] font-heading">
+          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#172033] dark:text-[#F7F6F2] tracking-tight leading-[1.12] font-heading">
             Your Health, <br />
-            <span className="text-[#0EA58A] dark:text-[#24D6B0]">
+            <span className="bg-gradient-to-r from-[#0F9F80] via-[#19C7A0] to-[#A78BFA] bg-clip-text text-transparent">
               Better Understood.
             </span>
           </h1>
 
-          <p className="text-base sm:text-lg text-[#475569] dark:text-slate-300 leading-relaxed max-w-2xl mx-auto">
+          <p className="text-base sm:text-lg text-[#697386] dark:text-slate-300 leading-relaxed max-w-2xl mx-auto">
             Understand medical reports, organize your health records, and get AI-assisted health information in one place.
           </p>
 
@@ -51,7 +52,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigate }) => {
             <button
               onClick={handleGetStarted}
               disabled={isAuthLoading}
-              className="w-full sm:w-auto px-6 py-3 text-sm font-bold text-[#071326] bg-[#24D6B0] hover:bg-[#1EC19E] active:bg-[#16A688] disabled:opacity-60 rounded-xl shadow-sm transition-colors flex items-center justify-center gap-2 cursor-pointer"
+              className="w-full sm:w-auto px-6 py-3 text-sm font-bold btn-gradient-primary disabled:opacity-60 rounded-xl flex items-center justify-center gap-2 cursor-pointer focus-visible:ring-2 focus-visible:ring-[#19C7A0] focus:outline-none"
             >
               <span>{isAuthenticated ? 'Open Health Dashboard' : 'Get Started'}</span>
               <ArrowRight className="w-4 h-4" />
@@ -62,42 +63,42 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigate }) => {
                 onNavigate('/features');
                 window.scrollTo({ top: 0, behavior: 'smooth' });
               }}
-              className="w-full sm:w-auto px-6 py-3 text-sm font-semibold text-[#071326] dark:text-[#F4F7FC] bg-white dark:bg-[#0D1B35] hover:bg-slate-50 dark:hover:bg-[#132647] border border-[#DCE6EF] dark:border-[#1B2E4F] rounded-xl transition-colors flex items-center justify-center gap-2 cursor-pointer shadow-2xs"
+              className="w-full sm:w-auto px-6 py-3 text-sm font-semibold text-[#172033] dark:text-[#F7F6F2] bg-white/90 dark:bg-[#171F30]/90 hover:bg-white dark:hover:bg-[#202B3C] border border-[#E5E4DE] dark:border-[#283548] rounded-xl transition-all flex items-center justify-center gap-2 cursor-pointer shadow-2xs"
             >
-              <Compass className="w-4 h-4 text-[#8065F5]" />
+              <Compass className="w-4 h-4 text-[#A78BFA]" />
               <span>Explore Features</span>
             </button>
           </div>
         </div>
 
         {/* Concise Patient Trust Strip */}
-        <div className="mt-12 pt-8 border-t border-[#DCE6EF]/80 dark:border-[#1B2E4F] grid grid-cols-2 md:grid-cols-4 gap-4 text-left max-w-4xl mx-auto">
+        <div className="mt-12 pt-8 border-t border-[#E5E4DE]/80 dark:border-[#283548] grid grid-cols-2 md:grid-cols-4 gap-4 text-left max-w-4xl mx-auto">
           <div className="flex items-start gap-2.5">
-            <ShieldCheck className="w-4 h-4 text-[#0EA58A] dark:text-[#24D6B0] shrink-0 mt-0.5" />
+            <ShieldCheck className="w-4 h-4 text-[#0F9F80] dark:text-[#19C7A0] shrink-0 mt-0.5" />
             <div>
-              <p className="text-xs font-bold text-[#071326] dark:text-[#F4F7FC]">Informational Only</p>
-              <p className="text-[11px] text-[#64748B] dark:text-slate-400">Not a diagnosis or prescription</p>
+              <p className="text-xs font-bold text-[#172033] dark:text-[#F7F6F2]">Informational Only</p>
+              <p className="text-[11px] text-[#697386] dark:text-slate-400">Not a diagnosis or prescription</p>
             </div>
           </div>
           <div className="flex items-start gap-2.5">
-            <QrCode className="w-4 h-4 text-[#8065F5] shrink-0 mt-0.5" />
+            <QrCode className="w-4 h-4 text-[#A78BFA] shrink-0 mt-0.5" />
             <div>
-              <p className="text-xs font-bold text-[#071326] dark:text-[#F4F7FC]">Consented QR Sharing</p>
-              <p className="text-[11px] text-[#64748B] dark:text-slate-400">Time-limited doctor access</p>
+              <p className="text-xs font-bold text-[#172033] dark:text-[#F7F6F2]">Consented QR Sharing</p>
+              <p className="text-[11px] text-[#697386] dark:text-slate-400">Time-limited doctor access</p>
             </div>
           </div>
           <div className="flex items-start gap-2.5">
-            <FileText className="w-4 h-4 text-[#0EA58A] dark:text-[#24D6B0] shrink-0 mt-0.5" />
+            <FileText className="w-4 h-4 text-[#0F9F80] dark:text-[#19C7A0] shrink-0 mt-0.5" />
             <div>
-              <p className="text-xs font-bold text-[#071326] dark:text-[#F4F7FC]">Report Explainer</p>
-              <p className="text-[11px] text-[#64748B] dark:text-slate-400">PDF &amp; image analysis</p>
+              <p className="text-xs font-bold text-[#172033] dark:text-[#F7F6F2]">Report Explainer</p>
+              <p className="text-[11px] text-[#697386] dark:text-slate-400">PDF &amp; image analysis</p>
             </div>
           </div>
           <div className="flex items-start gap-2.5">
-            <Globe2 className="w-4 h-4 text-[#8065F5] shrink-0 mt-0.5" />
+            <Globe2 className="w-4 h-4 text-[#FB923C] shrink-0 mt-0.5" />
             <div>
-              <p className="text-xs font-bold text-[#071326] dark:text-[#F4F7FC]">Multilingual Access</p>
-              <p className="text-[11px] text-[#64748B] dark:text-slate-400">English, Hindi &amp; Bengali</p>
+              <p className="text-xs font-bold text-[#172033] dark:text-[#F7F6F2]">Multilingual Access</p>
+              <p className="text-[11px] text-[#697386] dark:text-slate-400">English, Hindi &amp; Bengali</p>
             </div>
           </div>
         </div>

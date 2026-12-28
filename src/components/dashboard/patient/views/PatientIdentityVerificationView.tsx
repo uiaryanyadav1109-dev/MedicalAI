@@ -190,7 +190,7 @@ export const PatientIdentityVerificationView: React.FC<PatientIdentityVerificati
         );
       case 'needs_review':
         return (
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-sky-100 text-sky-800 dark:bg-sky-950/60 dark:text-sky-300 border border-sky-300 dark:border-sky-700">
+          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-700">
             <AlertTriangle className="w-3.5 h-3.5" />
             Needs Review
           </span>
@@ -226,7 +226,7 @@ export const PatientIdentityVerificationView: React.FC<PatientIdentityVerificati
       {/* Header Banner */}
       <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 shadow-xs flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
-          <div className="flex items-center gap-2 text-xs font-mono font-semibold uppercase text-sky-600 dark:text-sky-400">
+          <div className="flex items-center gap-2 text-xs font-mono font-semibold uppercase text-emerald-600 dark:text-emerald-400">
             <ShieldCheck className="w-4 h-4" />
             <span>Identity Assurance & Document Governance</span>
           </div>
@@ -252,16 +252,16 @@ export const PatientIdentityVerificationView: React.FC<PatientIdentityVerificati
       </div>
 
       {/* 1. CRITICAL DISTINCTION CALLOUT: Patient ID vs Government ID */}
-      <div className="bg-gradient-to-r from-blue-50 to-indigo-50 dark:from-blue-950/30 dark:to-indigo-950/30 border border-blue-200 dark:border-blue-900/60 rounded-2xl p-5">
+      <div className="bg-gradient-to-r from-emerald-50 to-violet-50 dark:from-emerald-950/30 dark:to-violet-950/30 border border-emerald-200 dark:border-emerald-900/60 rounded-2xl p-5">
         <div className="flex items-start gap-3">
-          <Info className="w-5 h-5 text-blue-600 dark:text-blue-400 shrink-0 mt-0.5" />
+          <Info className="w-5 h-5 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
           <div className="space-y-2 text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
             <h3 className="text-sm font-bold text-slate-900 dark:text-white">
               Crucial Distinction: Application Patient ID vs. Government Identity Credential
             </h3>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-1">
-              <div className="p-3 bg-white/80 dark:bg-slate-900/80 rounded-xl border border-blue-100 dark:border-blue-900/40">
-                <div className="font-bold text-blue-700 dark:text-blue-400 flex items-center gap-1.5 mb-1">
+              <div className="p-3 bg-white/80 dark:bg-slate-900/80 rounded-xl border border-emerald-100 dark:border-emerald-900/40">
+                <div className="font-bold text-emerald-700 dark:text-emerald-400 flex items-center gap-1.5 mb-1">
                   <CreditCard className="w-4 h-4" />
                   Application Patient ID / MRN ({user?.patientId || user?.mrn || 'MAI-80429'})
                 </div>
@@ -271,8 +271,8 @@ export const PatientIdentityVerificationView: React.FC<PatientIdentityVerificati
                 </p>
               </div>
 
-              <div className="p-3 bg-white/80 dark:bg-slate-900/80 rounded-xl border border-indigo-100 dark:border-indigo-900/40">
-                <div className="font-bold text-indigo-700 dark:text-indigo-400 flex items-center gap-1.5 mb-1">
+              <div className="p-3 bg-white/80 dark:bg-slate-900/80 rounded-xl border border-violet-100 dark:border-violet-900/40">
+                <div className="font-bold text-violet-700 dark:text-violet-400 flex items-center gap-1.5 mb-1">
                   <ShieldCheck className="w-4 h-4" />
                   Government Identity Document (Optional)
                 </div>
@@ -299,7 +299,7 @@ export const PatientIdentityVerificationView: React.FC<PatientIdentityVerificati
             </span>
           </div>
           <div className="text-sm font-bold text-slate-900 dark:text-white flex items-center gap-2">
-            <Building className="w-4 h-4 text-sky-500" />
+            <Building className="w-4 h-4 text-emerald-500" />
             {providerStatus.providerName}
           </div>
           <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
@@ -390,7 +390,7 @@ export const PatientIdentityVerificationView: React.FC<PatientIdentityVerificati
               <div className="p-4 bg-slate-50 dark:bg-slate-800/40 rounded-xl border border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div className="space-y-1">
                   <div className="text-xs font-bold text-slate-800 dark:text-white flex items-center gap-2">
-                    <UserCheck className="w-4 h-4 text-sky-500" />
+                    <UserCheck className="w-4 h-4 text-emerald-500" />
                     Identity verification is completely optional
                   </div>
                   <p className="text-xs text-slate-500 dark:text-slate-400">
@@ -399,7 +399,7 @@ export const PatientIdentityVerificationView: React.FC<PatientIdentityVerificati
                 </div>
                 <button
                   onClick={handleStartVerification}
-                  className="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold rounded-xl shrink-0 cursor-pointer transition-colors shadow-xs"
+                  className="px-4 py-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-xl shrink-0 cursor-pointer transition-colors shadow-xs"
                 >
                   Start Optional Verification
                 </button>
@@ -428,19 +428,19 @@ export const PatientIdentityVerificationView: React.FC<PatientIdentityVerificati
             )}
 
             {record.status === 'needs_review' && (
-              <div className="p-4 bg-sky-50 dark:bg-sky-950/40 rounded-xl border border-sky-200 dark:border-sky-800/60 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div className="p-4 bg-emerald-50 dark:bg-emerald-950/40 rounded-xl border border-emerald-200 dark:border-emerald-800/60 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div className="space-y-1">
-                  <div className="text-xs font-bold text-sky-900 dark:text-sky-200 flex items-center gap-2">
-                    <AlertTriangle className="w-4 h-4 text-sky-600" />
+                  <div className="text-xs font-bold text-emerald-900 dark:text-emerald-200 flex items-center gap-2">
+                    <AlertTriangle className="w-4 h-4 text-emerald-600" />
                     Needs Manual Review
                   </div>
-                  <p className="text-xs text-sky-800/80 dark:text-sky-300/80">
+                  <p className="text-xs text-emerald-800/80 dark:text-emerald-300/80">
                     {record.reviewNotes || 'Verification provider flagged document clarity. A compliance officer has been notified.'}
                   </p>
                 </div>
                 <button
                   onClick={handleStartVerification}
-                  className="px-4 py-2 bg-sky-600 hover:bg-sky-700 text-white text-xs font-bold rounded-xl shrink-0 cursor-pointer transition-colors shadow-xs"
+                  className="px-4 py-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-xl shrink-0 cursor-pointer transition-colors shadow-xs"
                 >
                   Submit Updated Document
                 </button>
@@ -460,7 +460,7 @@ export const PatientIdentityVerificationView: React.FC<PatientIdentityVerificati
                 </div>
                 <button
                   onClick={handleStartVerification}
-                  className="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold rounded-xl shrink-0 cursor-pointer transition-colors shadow-xs"
+                  className="px-4 py-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-xl shrink-0 cursor-pointer transition-colors shadow-xs"
                 >
                   Try Again with Valid Document
                 </button>
@@ -529,7 +529,7 @@ export const PatientIdentityVerificationView: React.FC<PatientIdentityVerificati
                 type="checkbox"
                 checked={consentGiven}
                 onChange={(e) => setConsentGiven(e.target.checked)}
-                className="mt-1 w-4 h-4 rounded text-blue-600 focus:ring-blue-500 cursor-pointer"
+                className="mt-1 w-4 h-4 rounded text-emerald-600 focus:ring-emerald-500 cursor-pointer"
               />
               <span className="text-xs text-slate-800 dark:text-slate-200 font-medium">
                 I give explicit consent for the ephemeral processing of my official government identity document for clinical identity matching. I confirm the document is authentic and lawfully issued.
@@ -561,7 +561,7 @@ export const PatientIdentityVerificationView: React.FC<PatientIdentityVerificati
                   }
                 }}
                 className={`px-5 py-2 text-xs font-bold rounded-xl text-white transition-colors cursor-pointer ${
-                  consentGiven ? 'bg-blue-600 hover:bg-blue-700' : 'bg-slate-400 cursor-not-allowed'
+                  consentGiven ? 'bg-emerald-600 hover:bg-emerald-700' : 'bg-slate-400 cursor-not-allowed'
                 }`}
               >
                 Continue to Document Details
@@ -662,7 +662,7 @@ export const PatientIdentityVerificationView: React.FC<PatientIdentityVerificati
                 <span className="text-slate-500 dark:text-slate-400">
                   Storage & Log Masking Preview:
                 </span>
-                <span className="font-mono font-bold text-blue-600 dark:text-blue-400">
+                <span className="font-mono font-bold text-emerald-600 dark:text-emerald-400">
                   {documentNumberRaw ? maskDocumentNumber(documentNumberRaw) : '•••• •••• ••••'}
                 </span>
               </div>
@@ -682,7 +682,7 @@ export const PatientIdentityVerificationView: React.FC<PatientIdentityVerificati
               <button
                 type="submit"
                 disabled={!documentNumberRaw || !legalFullName}
-                className="px-5 py-2 bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold rounded-xl cursor-pointer"
+                className="px-5 py-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-xl cursor-pointer"
               >
                 Proceed to Document Upload
               </button>
@@ -712,7 +712,7 @@ export const PatientIdentityVerificationView: React.FC<PatientIdentityVerificati
             </div>
 
             {/* Ephemeral upload drop area */}
-            <div className="border-2 border-dashed border-slate-300 dark:border-slate-700 hover:border-blue-500 rounded-2xl p-6 text-center space-y-3 transition-colors bg-slate-50/50 dark:bg-slate-800/30">
+            <div className="border-2 border-dashed border-slate-300 dark:border-slate-700 hover:border-emerald-500 rounded-2xl p-6 text-center space-y-3 transition-colors bg-slate-50/50 dark:bg-slate-800/30">
               <Upload className="w-8 h-8 text-slate-400 mx-auto" />
               <div className="text-xs text-slate-700 dark:text-slate-300">
                 <span className="font-bold">Click to select file</span> or drag & drop image (JPEG, PNG, PDF up to 5MB)
@@ -762,7 +762,7 @@ export const PatientIdentityVerificationView: React.FC<PatientIdentityVerificati
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="px-6 py-2 bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold rounded-xl cursor-pointer shadow-xs"
+                className="px-6 py-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-xl cursor-pointer shadow-xs"
               >
                 {isSubmitting ? 'Submitting for Optical Analysis...' : 'Submit Verification Request'}
               </button>
@@ -794,7 +794,7 @@ export const PatientIdentityVerificationView: React.FC<PatientIdentityVerificati
           </button>
           <button
             onClick={() => handleSimulateStatus('needs_review')}
-            className="px-3 py-1.5 bg-sky-50 hover:bg-sky-100 dark:bg-sky-950/40 dark:hover:bg-sky-900/60 text-sky-800 dark:text-sky-300 text-xs font-bold rounded-xl border border-sky-300 dark:border-sky-700 transition-colors cursor-pointer"
+            className="px-3 py-1.5 bg-emerald-50 hover:bg-emerald-100 dark:bg-emerald-950/40 dark:hover:bg-emerald-900/60 text-emerald-800 dark:text-emerald-300 text-xs font-bold rounded-xl border border-emerald-300 dark:border-emerald-700 transition-colors cursor-pointer"
           >
             Simulate Provider: Needs Review (Glare / Rescan)
           </button>
@@ -846,7 +846,7 @@ export const PatientIdentityVerificationView: React.FC<PatientIdentityVerificati
                   <div className="flex items-center gap-2 font-mono font-bold text-slate-800 dark:text-slate-200">
                     <span>{log.action}</span>
                     <span className="text-slate-400 font-normal">·</span>
-                    <span className="text-sky-600 dark:text-sky-400">{log.status}</span>
+                    <span className="text-emerald-600 dark:text-emerald-400">{log.status}</span>
                   </div>
                   <div className="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">
                     {log.details || 'Identity assertion update'}
@@ -857,7 +857,7 @@ export const PatientIdentityVerificationView: React.FC<PatientIdentityVerificati
                     {new Date(log.timestamp).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' })}
                   </div>
                   {log.maskedDocumentNumber && (
-                    <div className="font-mono text-[10px] text-blue-500">
+                    <div className="font-mono text-[10px] text-emerald-500">
                       {log.maskedDocumentNumber}
                     </div>
                   )}
@@ -873,7 +873,7 @@ export const PatientIdentityVerificationView: React.FC<PatientIdentityVerificati
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div>
             <div className="flex items-center gap-2 text-xs font-bold text-slate-900 dark:text-white uppercase tracking-wider">
-              <Play className="w-4 h-4 text-blue-500" />
+              <Play className="w-4 h-4 text-emerald-500" />
               <span>Automated Verification Test Suite</span>
             </div>
             <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
@@ -883,7 +883,7 @@ export const PatientIdentityVerificationView: React.FC<PatientIdentityVerificati
           <button
             onClick={handleRunTests}
             disabled={isRunningTests}
-            className="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold rounded-xl flex items-center gap-2 transition-colors cursor-pointer shrink-0 shadow-xs"
+            className="px-4 py-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-xl flex items-center gap-2 transition-colors cursor-pointer shrink-0 shadow-xs"
           >
             <Play className="w-3.5 h-3.5 fill-current" />
             {isRunningTests ? 'Running Automated Tests...' : 'Run Identity Verification Tests'}

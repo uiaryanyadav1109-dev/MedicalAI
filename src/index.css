@@ -7,52 +7,66 @@
   --font-heading: "Manrope", "Plus Jakarta Sans", sans-serif;
   --font-mono: "JetBrains Mono", monospace;
 
-  /* CareNova Brand Palette */
-  --color-carenova-navy: #071326;
-  --color-carenova-soft: #F4F7FC;
-  --color-carenova-mint: #24D6B0;
-  --color-carenova-violet: #8065F5;
+  /* CareNova Premium Charcoal & Warm Ivory Design Tokens */
+  --color-midnight-charcoal: #101827;
+  --color-deep-charcoal: #171F30;
+  --color-soft-surface: #202B3C;
 
-  --color-medical-primary: #0EA58A;
-  --color-medical-navy: #071326;
-  --color-medical-teal: #24D6B0;
-  --color-medical-violet: #8065F5;
-  --color-medical-soft: #F4F7FC;
+  --color-emerald-mint: #19C7A0;
+  --color-lavender-ai: #A78BFA;
+  --color-warm-orange: #FB923C;
+  --color-soft-coral: #FB7185;
+  --color-warm-gold: #FBBF24;
+
+  --color-ivory-bg: #F7F6F2;
+  --color-ivory-secondary: #F0F0EB;
+  --color-ink-primary: #172033;
+  --color-ink-secondary: #697386;
+
+  /* Semantic Aliases */
+  --color-medical-primary: #19C7A0;
+  --color-medical-navy: #101827;
+  --color-medical-teal: #19C7A0;
+  --color-medical-violet: #A78BFA;
+  --color-medical-soft: #F7F6F2;
   --color-medical-surface: #FFFFFF;
-  --color-medical-text: #071326;
-  --color-medical-muted: #475569;
-  --color-medical-success: #16865C;
-  --color-medical-warning: #D97706;
-  --color-medical-error: #DC2626;
-  --color-medical-border: #DCE6EF;
-
-  /* Backward Compatibility Tokens */
-  --color-clinical-navy: #071326;
-  --color-clinical-blue: #8065F5;
-  --color-medical-blue: #0EA58A;
+  --color-medical-text: #172033;
+  --color-medical-muted: #697386;
+  --color-medical-success: #19C7A0;
+  --color-medical-warning: #FB923C;
+  --color-medical-error: #FB7185;
+  --color-medical-border: #E5E4DE;
 }
 
 @layer base {
   :root {
-    --bg-main: #F4F7FC;
-    --text-main: #071326;
+    --bg-main: #F7F6F2;
+    --bg-deep: #FFFFFF;
+    --bg-soft: #F0F0EB;
+    --text-main: #172033;
+    --text-muted: #697386;
     --card-bg: #FFFFFF;
-    --card-border: #DCE6EF;
-    --primary-blue: #0EA58A;
-    --deep-navy: #071326;
-    --health-teal: #24D6B0;
-    --accent-violet: #8065F5;
+    --card-border: #E5E4DE;
+    --accent-emerald: #0F9F80;
+    --accent-lavender: #7C5CFA;
+    --accent-orange: #EA761C;
+    --accent-coral: #E14D67;
+    --accent-gold: #D99B06;
   }
 
   .dark {
-    --bg-main: #071326;
-    --text-main: #F4F7FC;
-    --card-bg: #0D1B35;
-    --card-border: #1B2E4F;
-    --primary-blue: #24D6B0;
-    --deep-navy: #071326;
-    --health-teal: #24D6B0;
-    --accent-violet: #8065F5;
+    --bg-main: #101827;
+    --bg-deep: #171F30;
+    --bg-soft: #202B3C;
+    --text-main: #F7F6F2;
+    --text-muted: #9CA3AF;
+    --card-bg: #171F30;
+    --card-border: #283548;
+    --accent-emerald: #19C7A0;
+    --accent-lavender: #A78BFA;
+    --accent-orange: #FB923C;
+    --accent-coral: #FB7185;
+    --accent-gold: #FBBF24;
     color-scheme: dark;
   }
 
@@ -72,56 +86,104 @@
   }
 }
 
-/* Restrained Medical Animations */
-@keyframes heartbeat {
-  0%, 100% {
-    transform: scale(1);
-  }
-  14% {
-    transform: scale(1.1);
-  }
-  28% {
-    transform: scale(1);
-  }
-  42% {
-    transform: scale(1.06);
-  }
-  70% {
-    transform: scale(1);
-  }
+/* =========================================================
+   PREMIUM GRADIENT & TEXTURE SYSTEM
+   ========================================================= */
+
+/* Emerald-to-Teal Primary Action Gradient */
+.btn-gradient-primary {
+  background: linear-gradient(135deg, #19C7A0 0%, #0EA58A 100%);
+  color: #101827;
+  box-shadow: 0 4px 14px -2px rgba(25, 199, 160, 0.28);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+.btn-gradient-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 22px -4px rgba(25, 199, 160, 0.4);
+  filter: brightness(1.04);
+}
+.btn-gradient-primary:active {
+  transform: translateY(0) scale(0.98);
 }
 
-@keyframes pulseGlow {
-  0%, 100% {
-    opacity: 0.6;
-    transform: scale(1);
-  }
-  50% {
-    opacity: 0.95;
-    transform: scale(1.03);
-  }
+/* Lavender-to-Violet AI Action Gradient */
+.btn-gradient-ai {
+  background: linear-gradient(135deg, #A78BFA 0%, #7C3AED 100%);
+  color: #FFFFFF;
+  box-shadow: 0 4px 14px -2px rgba(167, 139, 250, 0.28);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+.btn-gradient-ai:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 22px -4px rgba(167, 139, 250, 0.4);
+  filter: brightness(1.05);
+}
+.btn-gradient-ai:active {
+  transform: translateY(0) scale(0.98);
 }
 
-@keyframes ecgScroll {
-  0% {
-    stroke-dashoffset: 400;
-  }
-  100% {
-    stroke-dashoffset: 0;
-  }
+/* Coral-to-Orange Highlight Gradient */
+.btn-gradient-coral {
+  background: linear-gradient(135deg, #FB7185 0%, #FB923C 100%);
+  color: #FFFFFF;
+  box-shadow: 0 4px 14px -2px rgba(251, 113, 133, 0.28);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+.btn-gradient-coral:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 22px -4px rgba(251, 113, 133, 0.38);
 }
 
-.animate-heartbeat {
-  animation: heartbeat 2.2s ease-in-out infinite;
+/* Hero Mesh Gradient (Light & Dark) */
+.hero-mesh-bg {
+  background-color: #F7F6F2;
+  background-image:
+    radial-gradient(at 15% 20%, rgba(25, 199, 160, 0.14) 0px, transparent 50%),
+    radial-gradient(at 85% 15%, rgba(167, 139, 250, 0.16) 0px, transparent 50%),
+    radial-gradient(at 50% 90%, rgba(251, 113, 133, 0.10) 0px, transparent 55%);
+}
+.dark .hero-mesh-bg {
+  background-color: #101827;
+  background-image:
+    radial-gradient(at 15% 20%, rgba(25, 199, 160, 0.16) 0px, transparent 50%),
+    radial-gradient(at 85% 15%, rgba(167, 139, 250, 0.16) 0px, transparent 50%),
+    radial-gradient(at 50% 90%, rgba(251, 113, 133, 0.10) 0px, transparent 55%);
 }
 
-.animate-pulse-glow {
-  animation: pulseGlow 3s ease-in-out infinite;
+/* Subtle Aurora Section Surface */
+.aurora-surface {
+  background-image:
+    radial-gradient(ellipse at 0% 0%, rgba(25, 199, 160, 0.08), transparent 55%),
+    radial-gradient(ellipse at 100% 100%, rgba(167, 139, 250, 0.08), transparent 55%);
+}
+.dark .aurora-surface {
+  background-image:
+    radial-gradient(ellipse at 0% 0%, rgba(25, 199, 160, 0.12), transparent 55%),
+    radial-gradient(ellipse at 100% 100%, rgba(167, 139, 250, 0.12), transparent 55%);
 }
 
-.animate-ecg {
-  stroke-dasharray: 400;
-  animation: ecgScroll 3s linear infinite;
+/* Fine Grain / Noise Texture Overlay */
+.noise-texture {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+}
+
+/* Subtle Gradient Border Card */
+.gradient-border-card {
+  position: relative;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+}
+.gradient-border-card::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(135deg, rgba(25, 199, 160, 0.35), rgba(167, 139, 250, 0.35), rgba(251, 146, 60, 0.25));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
 }
 
 /* Glassmorphism Surface Utilities */
@@ -129,22 +191,35 @@
   background: rgba(255, 255, 255, 0.85);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(220, 230, 239, 0.8);
+  border: 1px solid rgba(229, 228, 222, 0.9);
 }
 
 .dark .clinical-glass {
-  background: rgba(17, 29, 48, 0.85);
+  background: rgba(23, 31, 48, 0.86);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(30, 46, 71, 0.8);
+  border: 1px solid rgba(40, 53, 72, 0.85);
 }
 
 .clinical-subtle-glow {
-  box-shadow: 0 4px 20px -2px rgba(23, 105, 170, 0.08);
+  box-shadow: 0 4px 20px -2px rgba(25, 199, 160, 0.10);
 }
 
 .dark .clinical-subtle-glow {
-  box-shadow: 0 4px 24px -2px rgba(56, 189, 248, 0.06);
+  box-shadow: 0 4px 24px -2px rgba(167, 139, 250, 0.08);
+}
+
+/* Restrained Medical Animations */
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  14% { transform: scale(1.08); }
+  28% { transform: scale(1); }
+  42% { transform: scale(1.05); }
+  70% { transform: scale(1); }
+}
+
+.animate-heartbeat {
+  animation: heartbeat 2.4s ease-in-out infinite;
 }
 
 /* 3D Flip Card Utilities for Patient ID Card */
@@ -192,13 +267,5 @@
   .print-page-break {
     page-break-after: always;
     break-after: page;
-  }
-
-  .patient-card-print-container {
-    width: 100% !important;
-    max-width: 600px !important;
-    margin: 20px auto !important;
-    box-shadow: none !important;
-    border: 1px solid #1e293b !important;
   }
 }

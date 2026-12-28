@@ -162,7 +162,7 @@ export const PatientConsultationView: React.FC = () => {
     <div className="space-y-6">
       {/* 1. Header Banner with Clear Non-Diagnostic Labeling */}
       <div className="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-xs transition-colors space-y-2">
-        <div className="flex items-center gap-2 text-xs font-mono font-semibold uppercase text-blue-700 dark:text-blue-400">
+        <div className="flex items-center gap-2 text-xs font-mono font-semibold uppercase text-emerald-700 dark:text-emerald-400">
           <MessageSquareText className="w-4 h-4" />
           <span>Clinical Intake & Preliminary Care Prioritization</span>
         </div>
@@ -265,7 +265,7 @@ export const PatientConsultationView: React.FC = () => {
                   onClick={() => setComplaint(qc)}
                   className={`text-left p-2.5 rounded-xl border text-xs transition-colors cursor-pointer ${
                     complaint === qc
-                      ? 'border-blue-500 bg-blue-50 dark:bg-blue-950 text-blue-900 dark:text-blue-200 font-semibold'
+                      ? 'border-emerald-500 bg-emerald-50 dark:bg-emerald-950 text-emerald-900 dark:text-emerald-200 font-semibold'
                       : 'border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800'
                   }`}
                 >
@@ -285,7 +285,7 @@ export const PatientConsultationView: React.FC = () => {
               value={complaint}
               onChange={(e) => setComplaint(e.target.value)}
               placeholder="e.g. Throbbing band-like pressure across forehead and upper neck after 8 hours of screen work..."
-              className="w-full text-xs p-3.5 bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-xl focus:ring-2 focus:ring-blue-500 focus:outline-none text-slate-900 dark:text-white"
+              className="w-full text-xs p-3.5 bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-xl focus:ring-2 focus:ring-emerald-500 focus:outline-none text-slate-900 dark:text-white"
             />
           </div>
 
@@ -343,7 +343,7 @@ export const PatientConsultationView: React.FC = () => {
               <label className="text-xs font-semibold text-slate-700 dark:text-slate-300">
                 Symptom Severity (1 to 10 Scale)
               </label>
-              <span className="font-mono text-xs font-bold text-blue-600 dark:text-blue-400">
+              <span className="font-mono text-xs font-bold text-emerald-600 dark:text-emerald-400">
                 {severity} / 10 {severity <= 3 ? '(Mild)' : severity <= 6 ? '(Moderate)' : severity <= 8 ? '(Severe)' : '(Excruciating)'}
               </span>
             </div>
@@ -353,7 +353,7 @@ export const PatientConsultationView: React.FC = () => {
               max="10"
               value={severity}
               onChange={(e) => setSeverity(Number(e.target.value))}
-              className="w-full accent-blue-600 cursor-pointer"
+              className="w-full accent-emerald-600 cursor-pointer"
             />
             <div className="flex justify-between text-[10px] text-slate-400 font-mono mt-1">
               <span>1 (Mild / Distracting)</span>
@@ -377,12 +377,12 @@ export const PatientConsultationView: React.FC = () => {
                     onClick={() => handleToggleSymptom(sym)}
                     className={`p-2.5 rounded-xl border text-[11px] text-left transition-colors flex items-center justify-between cursor-pointer ${
                       checked
-                        ? 'border-blue-600 bg-blue-50 dark:bg-blue-950/80 text-blue-900 dark:text-blue-200 font-semibold'
+                        ? 'border-emerald-600 bg-emerald-50 dark:bg-emerald-950/80 text-emerald-900 dark:text-emerald-200 font-semibold'
                         : 'border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800'
                     }`}
                   >
                     <span>{sym}</span>
-                    {checked && <CheckCircle2 className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400 shrink-0" />}
+                    {checked && <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0" />}
                   </button>
                 );
               })}
@@ -418,7 +418,7 @@ export const PatientConsultationView: React.FC = () => {
 
           {/* Integrated Profile Context Notice */}
           <div className="p-3 bg-slate-50 dark:bg-slate-800/60 rounded-xl border border-slate-200 dark:border-slate-700 text-xs text-slate-600 dark:text-slate-300 flex items-center gap-2.5">
-            <User className="w-4 h-4 text-blue-600 shrink-0" />
+            <User className="w-4 h-4 text-emerald-600 shrink-0" />
             <span>
               Connected to patient profile: <strong className="text-slate-900 dark:text-white">{user?.name || 'Aryan Yadav'}</strong> · Documented Allergies: <strong className="text-rose-600">Penicillin, Sulfa</strong> · Active Regimen: <strong>Lisinopril 10mg</strong>.
             </span>
@@ -433,7 +433,7 @@ export const PatientConsultationView: React.FC = () => {
               type="button"
               disabled={isProcessing}
               onClick={handleStartIntake}
-              className="px-6 py-2.5 bg-blue-600 hover:bg-blue-700 active:bg-blue-800 disabled:bg-blue-400 text-white text-xs sm:text-sm font-bold rounded-xl shadow-xs transition-colors flex items-center gap-2 cursor-pointer"
+              className="px-6 py-2.5 bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 disabled:bg-emerald-400 text-white text-xs sm:text-sm font-bold rounded-xl shadow-xs transition-colors flex items-center gap-2 cursor-pointer"
             >
               {isProcessing ? (
                 <span>Synthesizing Context...</span>
@@ -474,7 +474,7 @@ export const PatientConsultationView: React.FC = () => {
                         ? 'bg-rose-50 text-rose-800 border-rose-300'
                         : completedResult.triageCategory === 'urgent'
                         ? 'bg-amber-50 text-amber-800 border-amber-300'
-                        : 'bg-blue-50 dark:bg-blue-950 text-blue-800 dark:text-blue-300 border-blue-300 dark:border-blue-800'
+                        : 'bg-emerald-50 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 border-emerald-300 dark:border-emerald-800'
                     }`}
                   >
                     Tier: {completedResult.triageCategory.replace('_', ' ')}
@@ -486,9 +486,9 @@ export const PatientConsultationView: React.FC = () => {
               </div>
 
               {/* Guidance Recommendation */}
-              <div className="p-4 rounded-2xl bg-blue-50/70 dark:bg-blue-950/50 border border-blue-200 dark:border-blue-900 space-y-1.5 text-slate-800 dark:text-slate-200">
-                <div className="font-bold text-blue-900 dark:text-blue-300 flex items-center gap-1.5">
-                  <Sparkles className="w-4 h-4 text-blue-600 dark:text-blue-400" />
+              <div className="p-4 rounded-2xl bg-emerald-50/70 dark:bg-emerald-950/50 border border-emerald-200 dark:border-emerald-900 space-y-1.5 text-slate-800 dark:text-slate-200">
+                <div className="font-bold text-emerald-900 dark:text-emerald-300 flex items-center gap-1.5">
+                  <Sparkles className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
                   <span>Preliminary Care Direction & Timeframe</span>
                 </div>
                 <p className="leading-relaxed">{completedResult.preliminaryGuidance}</p>
@@ -514,7 +514,7 @@ export const PatientConsultationView: React.FC = () => {
               {/* Questions for Doctor */}
               <div className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 space-y-2">
                 <span className="font-bold text-slate-900 dark:text-white flex items-center gap-1.5">
-                  <HelpCircle className="w-4 h-4 text-blue-600 dark:text-blue-400" />
+                  <HelpCircle className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
                   <span>Suggested Discussion Points for Your Doctor:</span>
                 </span>
                 <ul className="list-disc list-inside space-y-1 text-slate-600 dark:text-slate-300 text-[11px]">

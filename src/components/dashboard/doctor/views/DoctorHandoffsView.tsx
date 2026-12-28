@@ -532,7 +532,7 @@ export const DoctorHandoffsView: React.FC<{ onNavigate: (route: RoutePath) => vo
             onClick={() => setIsNewReferralModalOpen(true)}
             className="px-3.5 py-2 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 rounded-xl text-xs font-semibold transition-colors flex items-center gap-1.5"
           >
-            <Building className="w-4 h-4 text-blue-600" />
+            <Building className="w-4 h-4 text-emerald-600" />
             <span>Specialist Referral</span>
           </button>
 
@@ -582,7 +582,7 @@ export const DoctorHandoffsView: React.FC<{ onNavigate: (route: RoutePath) => vo
                 : 'text-slate-600 dark:text-slate-400 hover:text-slate-900'
             }`}
           >
-            <FileText className="w-3.5 h-3.5 text-blue-600" />
+            <FileText className="w-3.5 h-3.5 text-emerald-600" />
             <span>Handoff Briefs ({handoffs.length})</span>
           </button>
 
@@ -630,7 +630,7 @@ export const DoctorHandoffsView: React.FC<{ onNavigate: (route: RoutePath) => vo
                 : 'text-slate-600 dark:text-slate-400 hover:text-slate-900'
             }`}
           >
-            <Clock className="w-3.5 h-3.5 text-sky-600" />
+            <Clock className="w-3.5 h-3.5 text-emerald-600" />
             <span>Audit & Alerts ({notifications.length})</span>
           </button>
         </div>
@@ -752,7 +752,7 @@ export const DoctorHandoffsView: React.FC<{ onNavigate: (route: RoutePath) => vo
                               : isDraft
                               ? 'bg-purple-100 dark:bg-purple-950 text-purple-800 dark:text-purple-200 border-purple-300 border-dashed'
                               : isAccepted
-                              ? 'bg-blue-100 dark:bg-blue-950 text-blue-800 dark:text-blue-200 border-blue-300'
+                              ? 'bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-200 border-emerald-300'
                               : isCompleted
                               ? 'bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-200 border-emerald-300'
                               : 'bg-amber-100 dark:bg-amber-950 text-amber-800 dark:text-amber-200 border-amber-300'
@@ -829,12 +829,12 @@ export const DoctorHandoffsView: React.FC<{ onNavigate: (route: RoutePath) => vo
                       </div>
 
                       {/* Current Regimens */}
-                      <div className="p-3.5 rounded-xl bg-blue-50/50 dark:bg-blue-950/30 border border-blue-200 dark:border-blue-900/60 space-y-1.5">
-                        <div className="flex items-center gap-1.5 text-[10px] font-mono uppercase font-bold text-blue-800 dark:text-blue-300">
-                          <Pill className="w-3.5 h-3.5 text-blue-600" />
+                      <div className="p-3.5 rounded-xl bg-emerald-50/50 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-900/60 space-y-1.5">
+                        <div className="flex items-center gap-1.5 text-[10px] font-mono uppercase font-bold text-emerald-800 dark:text-emerald-300">
+                          <Pill className="w-3.5 h-3.5 text-emerald-600" />
                           <span>4. CONCURRENT ACTIVE MEDICATIONS</span>
                         </div>
-                        <div className="text-xs font-semibold text-blue-900 dark:text-blue-200">
+                        <div className="text-xs font-semibold text-emerald-900 dark:text-emerald-200">
                           {brief.currentMedications && brief.currentMedications.length > 0 ? (
                             brief.currentMedications.join(', ')
                           ) : (
@@ -946,7 +946,7 @@ export const DoctorHandoffsView: React.FC<{ onNavigate: (route: RoutePath) => vo
                           <button
                             disabled={isLoading}
                             onClick={() => handleTransitionState(brief.id, 'accepted', 'Handoff acknowledged by receiving clinician')}
-                            className="px-3.5 py-1.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold rounded-lg shadow-xs transition-colors flex items-center gap-1.5"
+                            className="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold rounded-lg shadow-xs transition-colors flex items-center gap-1.5"
                           >
                             <CheckCircle2 className="w-3.5 h-3.5" />
                             <span>Acknowledge Handoff</span>
@@ -1022,8 +1022,8 @@ export const DoctorHandoffsView: React.FC<{ onNavigate: (route: RoutePath) => vo
             </div>
 
             <div className="p-4 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-xs">
-              <div className="text-xs font-medium text-blue-600 dark:text-blue-400">Reports Awaiting Review</div>
-              <div className="text-2xl font-bold text-blue-700 dark:text-blue-300 mt-1">{unreviewedReports.length}</div>
+              <div className="text-xs font-medium text-emerald-600 dark:text-emerald-400">Reports Awaiting Review</div>
+              <div className="text-2xl font-bold text-emerald-700 dark:text-emerald-300 mt-1">{unreviewedReports.length}</div>
               <div className="text-[11px] text-slate-400 font-mono mt-1">Diagnostic lab panels requiring signoff</div>
             </div>
           </div>
@@ -1086,7 +1086,7 @@ export const DoctorHandoffsView: React.FC<{ onNavigate: (route: RoutePath) => vo
           {/* Section B: Reports Awaiting Review */}
           <div className="space-y-3 pt-4">
             <div className="font-bold text-sm text-slate-900 dark:text-slate-100 flex items-center gap-2">
-              <FileCheck className="w-4 h-4 text-blue-600" />
+              <FileCheck className="w-4 h-4 text-emerald-600" />
               <span>Diagnostic Reports Awaiting Clinician Review ({unreviewedReports.length})</span>
             </div>
 
@@ -1117,7 +1117,7 @@ export const DoctorHandoffsView: React.FC<{ onNavigate: (route: RoutePath) => vo
 
                     <button
                       onClick={() => onNavigate('/doctor/lab-review')}
-                      className="px-3.5 py-1.5 bg-blue-600 hover:bg-blue-700 text-white rounded-lg text-xs font-semibold shrink-0 flex items-center gap-1.5"
+                      className="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-lg text-xs font-semibold shrink-0 flex items-center gap-1.5"
                     >
                       <Eye className="w-3.5 h-3.5" />
                       <span>Review in Lab Portal</span>
@@ -1266,7 +1266,7 @@ export const DoctorHandoffsView: React.FC<{ onNavigate: (route: RoutePath) => vo
                               apt.status === 'confirmed'
                                 ? 'bg-emerald-100 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-800'
                                 : apt.status === 'scheduled'
-                                ? 'bg-blue-100 dark:bg-blue-950/60 text-blue-800 dark:text-blue-300 border border-blue-300 dark:border-blue-800'
+                                ? 'bg-emerald-100 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-800'
                                 : apt.status === 'pending'
                                 ? 'bg-amber-100 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 border border-amber-300 dark:border-amber-800 animate-pulse'
                                 : apt.status === 'completed'
@@ -1328,7 +1328,7 @@ export const DoctorHandoffsView: React.FC<{ onNavigate: (route: RoutePath) => vo
                           <button
                             disabled={isActionBusy}
                             onClick={() => handleCompleteAppointment(apt.id)}
-                            className="px-3 py-1.5 bg-blue-600 hover:bg-blue-700 text-white rounded-lg text-xs font-semibold shadow-xs flex items-center gap-1.5 transition-colors disabled:opacity-50"
+                            className="px-3 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-lg text-xs font-semibold shadow-xs flex items-center gap-1.5 transition-colors disabled:opacity-50"
                           >
                             <Check className="w-3.5 h-3.5" />
                             <span>Mark Completed</span>
@@ -1379,7 +1379,7 @@ export const DoctorHandoffsView: React.FC<{ onNavigate: (route: RoutePath) => vo
             </div>
             <button
               onClick={() => setIsNewReferralModalOpen(true)}
-              className="px-3.5 py-1.5 bg-blue-600 hover:bg-blue-700 text-white rounded-lg text-xs font-semibold flex items-center gap-1.5"
+              className="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-lg text-xs font-semibold flex items-center gap-1.5"
             >
               <Plus className="w-3.5 h-3.5" />
               <span>Create Specialist Referral</span>
@@ -1395,7 +1395,7 @@ export const DoctorHandoffsView: React.FC<{ onNavigate: (route: RoutePath) => vo
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-100 dark:border-slate-800 pb-2.5">
                   <div className="flex items-center gap-2">
                     <span className="font-bold text-sm text-slate-900 dark:text-slate-100">{ref.destination}</span>
-                    <span className="text-xs font-mono text-blue-700 dark:text-blue-300 bg-blue-50 dark:bg-blue-950 px-2 py-0.5 rounded font-semibold">
+                    <span className="text-xs font-mono text-emerald-700 dark:text-emerald-300 bg-emerald-50 dark:bg-emerald-950 px-2 py-0.5 rounded font-semibold">
                       {ref.specialty}
                     </span>
                     <span
@@ -1667,7 +1667,7 @@ export const DoctorHandoffsView: React.FC<{ onNavigate: (route: RoutePath) => vo
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/70 p-4">
           <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 max-w-sm w-full p-6 shadow-2xl space-y-4 text-xs">
             <div className="font-bold text-sm text-slate-900 dark:text-slate-100 flex items-center gap-2">
-              <UserCheck className="w-4 h-4 text-blue-600" />
+              <UserCheck className="w-4 h-4 text-emerald-600" />
               <span>Reassign Patient Handoff</span>
             </div>
 
@@ -1710,7 +1710,7 @@ export const DoctorHandoffsView: React.FC<{ onNavigate: (route: RoutePath) => vo
               </button>
               <button
                 onClick={handleReassignHandoff}
-                className="px-4 py-1.5 bg-blue-600 hover:bg-blue-700 text-white rounded-lg font-semibold"
+                className="px-4 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-lg font-semibold"
               >
                 Confirm Reassignment
               </button>
@@ -1770,7 +1770,7 @@ export const DoctorHandoffsView: React.FC<{ onNavigate: (route: RoutePath) => vo
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/70 p-4">
           <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 max-w-md w-full p-6 shadow-2xl space-y-4 text-xs">
             <div className="font-bold text-sm text-slate-900 dark:text-slate-100 flex items-center gap-2">
-              <Building className="w-4 h-4 text-blue-600" />
+              <Building className="w-4 h-4 text-emerald-600" />
               <span>Create Specialist Referral</span>
             </div>
 
@@ -1853,7 +1853,7 @@ export const DoctorHandoffsView: React.FC<{ onNavigate: (route: RoutePath) => vo
               </button>
               <button
                 onClick={handleCreateReferral}
-                className="px-4 py-1.5 bg-blue-600 hover:bg-blue-700 text-white rounded-lg font-semibold"
+                className="px-4 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-lg font-semibold"
               >
                 Submit Referral
               </button>

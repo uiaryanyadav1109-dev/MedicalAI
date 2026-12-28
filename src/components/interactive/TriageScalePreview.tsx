@@ -13,7 +13,7 @@ export const TriageScalePreview: React.FC = () => {
       {/* Top Banner */}
       <div className="bg-slate-50 border-b border-slate-200 px-4 py-3 flex flex-wrap items-center justify-between gap-2">
         <div className="flex items-center gap-2">
-          <Clock className="w-4 h-4 text-blue-600" />
+          <Clock className="w-4 h-4 text-emerald-600" />
           <span className="font-semibold text-xs text-slate-800">5-Tier Preliminary Triage Taxonomy</span>
           <span className="text-slate-300">·</span>
           <span className="text-[11px] font-mono text-slate-500">Operational Care Timing</span>
@@ -32,7 +32,7 @@ export const TriageScalePreview: React.FC = () => {
                 onClick={() => setSelectedCategory(level.id)}
                 className={`p-3 rounded-lg border text-left transition-all ${
                   isSelected
-                    ? `${level.badgeColor} ring-2 ring-offset-1 ring-blue-500 shadow-xs font-semibold`
+                    ? `${level.badgeColor} ring-2 ring-offset-1 ring-emerald-500 shadow-xs font-semibold`
                     : 'border-slate-200 hover:border-slate-300 bg-white text-slate-700'
                 }`}
               >
@@ -79,7 +79,7 @@ export const TriageScalePreview: React.FC = () => {
               <ul className="space-y-2 text-slate-600">
                 {currentLevel.exampleScenarios.map((sc, i) => (
                   <li key={i} className="flex items-start gap-2">
-                    <span className="w-1.5 h-1.5 rounded-full bg-blue-600 mt-1.5 shrink-0" />
+                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-600 mt-1.5 shrink-0" />
                     <span>{sc}</span>
                   </li>
                 ))}

@@ -20,7 +20,7 @@ export const SectionHeader: React.FC<SectionHeaderProps> = ({
       className={`mb-12 ${align === 'center' ? 'text-center mx-auto' : 'text-left'} max-w-3xl ${className}`}
     >
       {kicker && (
-        <div className="text-xs font-semibold tracking-wider text-blue-700 dark:text-blue-400 uppercase mb-3">
+        <div className="text-xs font-semibold tracking-wider text-emerald-700 dark:text-emerald-400 uppercase mb-3">
           {kicker}
         </div>
       )}

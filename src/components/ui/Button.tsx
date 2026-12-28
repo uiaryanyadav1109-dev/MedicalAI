@@ -2,7 +2,7 @@ import React from 'react';
 import { Loader2 } from 'lucide-react';
 
 export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
-  variant?: 'primary' | 'secondary' | 'outline' | 'danger' | 'ghost' | 'teal';
+  variant?: 'primary' | 'ai' | 'coral' | 'secondary' | 'outline' | 'danger' | 'ghost' | 'teal';
   size?: 'sm' | 'md' | 'lg';
   isLoading?: boolean;
   leftIcon?: React.ReactNode;
@@ -25,17 +25,21 @@ export const Button: React.FC<ButtonProps> = ({
 
   const variantStyles = {
     primary:
-      'bg-[#1769AA] hover:bg-[#102A43] text-white shadow-sm hover:shadow focus-visible:ring-[#1769AA]',
+      'btn-gradient-primary focus-visible:ring-[#19C7A0]',
+    ai:
+      'btn-gradient-ai focus-visible:ring-[#A78BFA]',
+    coral:
+      'btn-gradient-coral focus-visible:ring-[#FB7185]',
     secondary:
-      'bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-[#243447] dark:text-slate-100 focus-visible:ring-slate-400',
+      'bg-[#F0F0EB] dark:bg-[#202B3C] hover:bg-[#E5E4DE] dark:hover:bg-[#283548] text-[#172033] dark:text-[#F7F6F2] focus-visible:ring-[#19C7A0]',
     outline:
-      'bg-transparent hover:bg-slate-50 dark:hover:bg-slate-800 text-[#243447] dark:text-slate-200 border border-[#DCE6EF] dark:border-[#1E2E47] focus-visible:ring-[#1769AA]',
+      'bg-transparent hover:bg-[#F0F0EB] dark:hover:bg-[#202B3C] text-[#172033] dark:text-[#F7F6F2] border border-[#E5E4DE] dark:border-[#283548] focus-visible:ring-[#19C7A0]',
     danger:
-      'bg-[#DC2626] hover:bg-rose-700 text-white shadow-sm focus-visible:ring-rose-500',
+      'bg-[#FB7185] hover:bg-[#F43F5E] text-white shadow-sm focus-visible:ring-[#FB7185]',
     ghost:
-      'bg-transparent hover:bg-slate-100 dark:hover:bg-slate-800 text-[#64748B] dark:text-slate-300 hover:text-[#102A43] dark:hover:text-white focus-visible:ring-slate-400',
+      'bg-transparent hover:bg-[#F0F0EB] dark:hover:bg-[#202B3C] text-[#697386] dark:text-slate-300 hover:text-[#172033] dark:hover:text-white focus-visible:ring-[#19C7A0]',
     teal:
-      'bg-[#16A6A1] hover:bg-[#138A86] text-white shadow-sm focus-visible:ring-[#16A6A1]'
+      'btn-gradient-primary focus-visible:ring-[#19C7A0]'
   };
 
   const sizeStyles = {

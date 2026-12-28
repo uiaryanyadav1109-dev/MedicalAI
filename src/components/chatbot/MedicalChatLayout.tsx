@@ -674,7 +674,7 @@ export const MedicalChatLayout: React.FC<MedicalChatLayoutProps> = ({ onBack }) 
           {messages.length === 0 ? (
             /* Professional Medical Empty Chat State */
             <div className="min-h-full flex flex-col items-center justify-center p-4 sm:p-8 text-center max-w-2xl mx-auto my-auto">
-              <div className="w-14 h-14 rounded-2xl bg-gradient-to-tr from-blue-600 via-indigo-600 to-sky-500 text-white flex items-center justify-center shadow-lg shadow-blue-500/20 mb-4 animate-in zoom-in-90 duration-300">
+              <div className="w-14 h-14 rounded-2xl bg-gradient-to-tr from-emerald-600 via-violet-600 to-emerald-500 text-white flex items-center justify-center shadow-lg shadow-emerald-500/20 mb-4 animate-in zoom-in-90 duration-300">
                 <Sparkles className="w-7 h-7" />
               </div>
 
@@ -696,7 +696,7 @@ export const MedicalChatLayout: React.FC<MedicalChatLayoutProps> = ({ onBack }) 
                   {
                     title: 'Summarize my uploaded medical reports.',
                     desc: 'Synthesize key diagnostic findings and abnormal flags',
-                    icon: <FileText className="w-4 h-4 text-blue-500" />
+                    icon: <FileText className="w-4 h-4 text-emerald-500" />
                   },
                   {
                     title: 'What should I ask my doctor about this report?',
@@ -706,22 +706,22 @@ export const MedicalChatLayout: React.FC<MedicalChatLayoutProps> = ({ onBack }) 
                   {
                     title: 'Explain normal hemoglobin and platelet reference ranges.',
                     desc: 'Explore physiological parameters and clinical thresholds',
-                    icon: <Pill className="w-4 h-4 text-indigo-500" />
+                    icon: <Pill className="w-4 h-4 text-violet-500" />
                   }
                 ].map((item, idx) => (
                   <button
                     key={idx}
                     onClick={() => handleSelectSuggestion(item.title)}
-                    className="p-3.5 rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-slate-50/70 hover:bg-blue-50/60 dark:bg-slate-800/50 dark:hover:bg-slate-800 hover:border-blue-300 dark:hover:border-blue-700 transition-all text-left group shadow-2xs cursor-pointer"
+                    className="p-3.5 rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-slate-50/70 hover:bg-emerald-50/60 dark:bg-slate-800/50 dark:hover:bg-slate-800 hover:border-emerald-300 dark:hover:border-emerald-700 transition-all text-left group shadow-2xs cursor-pointer"
                   >
                     <div className="flex items-start gap-2.5">
                       <div className="p-2 rounded-xl bg-white dark:bg-slate-700 shadow-2xs group-hover:scale-105 transition-transform flex-shrink-0">
                         {item.icon}
                       </div>
                       <div className="flex-1 min-w-0">
-                        <div className="text-xs font-semibold text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors flex items-center justify-between">
+                        <div className="text-xs font-semibold text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors flex items-center justify-between">
                           <span>{item.title}</span>
-                          <ChevronRight className="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 transition-opacity flex-shrink-0 text-blue-500" />
+                          <ChevronRight className="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 transition-opacity flex-shrink-0 text-emerald-500" />
                         </div>
                         <div className="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5 line-clamp-1">
                           {item.desc}
@@ -759,15 +759,15 @@ export const MedicalChatLayout: React.FC<MedicalChatLayoutProps> = ({ onBack }) 
               {isGenerating && (!messages[messages.length - 1]?.content || messages[messages.length - 1]?.role === 'user') && (
                 <div className="py-4 px-4 sm:px-6 bg-slate-50/70 dark:bg-slate-900/60 border-y border-slate-100/80 dark:border-slate-800">
                   <div className="max-w-4xl mx-auto flex gap-3.5 sm:gap-4 items-center">
-                    <div className="w-8 h-8 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-700 text-white flex items-center justify-center shadow-xs flex-shrink-0 animate-pulse">
+                    <div className="w-8 h-8 rounded-xl bg-gradient-to-br from-emerald-600 to-violet-700 text-white flex items-center justify-center shadow-xs flex-shrink-0 animate-pulse">
                       <Sparkles className="w-4 h-4 text-white" />
                     </div>
                     <div className="flex items-center gap-2 text-xs font-medium text-slate-600 dark:text-slate-300">
                       <span>{currentStatusText || 'CareNova is analyzing clinical information...'}</span>
                       <span className="flex gap-1 items-center ml-1">
-                        <span className="w-1.5 h-1.5 rounded-full bg-blue-600 animate-bounce [animation-delay:-0.3s]" />
-                        <span className="w-1.5 h-1.5 rounded-full bg-blue-600 animate-bounce [animation-delay:-0.15s]" />
-                        <span className="w-1.5 h-1.5 rounded-full bg-blue-600 animate-bounce" />
+                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-600 animate-bounce [animation-delay:-0.3s]" />
+                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-600 animate-bounce [animation-delay:-0.15s]" />
+                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-600 animate-bounce" />
                       </span>
                     </div>
                   </div>

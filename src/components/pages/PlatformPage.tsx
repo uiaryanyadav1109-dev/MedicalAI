@@ -20,7 +20,7 @@ export const PlatformPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssessm
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
         {/* Header */}
         <div className="max-w-3xl">
-          <div className="text-xs font-mono font-semibold uppercase text-blue-700 dark:text-blue-400 tracking-wider mb-2">
+          <div className="text-xs font-mono font-semibold uppercase text-emerald-700 dark:text-emerald-400 tracking-wider mb-2">
             System Architecture
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight">
@@ -42,7 +42,7 @@ export const PlatformPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssessm
 
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
             <div className="p-5 bg-slate-50 dark:bg-slate-800/50 rounded-xl border border-slate-200 dark:border-slate-700 space-y-3">
-              <div className="w-8 h-8 rounded-lg bg-blue-100 dark:bg-blue-950/80 text-blue-700 dark:text-blue-300 flex items-center justify-center font-bold text-xs">
+              <div className="w-8 h-8 rounded-lg bg-emerald-100 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300 flex items-center justify-center font-bold text-xs">
                 L1
               </div>
               <h3 className="text-sm font-bold text-slate-900 dark:text-white">Ingestion Layer</h3>
@@ -51,8 +51,8 @@ export const PlatformPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssessm
               </p>
             </div>
 
-            <div className="p-5 bg-blue-50/50 dark:bg-blue-950/40 rounded-xl border border-blue-200 dark:border-blue-800/60 space-y-3">
-              <div className="w-8 h-8 rounded-lg bg-blue-600 text-white flex items-center justify-center font-bold text-xs">
+            <div className="p-5 bg-emerald-50/50 dark:bg-emerald-950/40 rounded-xl border border-emerald-200 dark:border-emerald-800/60 space-y-3">
+              <div className="w-8 h-8 rounded-lg bg-emerald-600 text-white flex items-center justify-center font-bold text-xs">
                 L2
               </div>
               <h3 className="text-sm font-bold text-slate-900 dark:text-white">Adaptive Inquiry</h3>
@@ -116,7 +116,7 @@ export const PlatformPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssessm
           </div>
           <button
             onClick={onOpenAssessment}
-            className="px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold rounded-xl whitespace-nowrap shadow-xs cursor-pointer"
+            className="px-6 py-3 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold rounded-xl whitespace-nowrap shadow-xs cursor-pointer"
           >
             Start Assessment Sandbox
           </button>

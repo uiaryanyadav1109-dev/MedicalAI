@@ -32,9 +32,9 @@ export const HowItWorksSection: React.FC<HowItWorksSectionProps> = ({
       badge: 'Step 1',
       description: 'Sign up securely with email or Google Authentication with encrypted identity.',
       icon: UserPlus,
-      color: '#1769AA',
-      bgLight: 'bg-blue-50',
-      bgDark: 'dark:bg-blue-950/50',
+      color: '#0F9F80',
+      bgLight: 'bg-emerald-50',
+      bgDark: 'dark:bg-emerald-950/50',
       consentNote: 'Encrypted & isolated'
     },
     {
@@ -77,7 +77,7 @@ export const HowItWorksSection: React.FC<HowItWorksSectionProps> = ({
       className={
         className !== undefined
           ? className
-          : 'py-16 lg:py-20 bg-[#F5F9FC] dark:bg-[#090E17] border-b border-[#DCE6EF] dark:border-[#1E2E47] transition-colors'
+          : 'py-16 lg:py-20 bg-[#F7F6F2] dark:bg-[#090E17] border-b border-[#E5E4DE] dark:border-[#283548] transition-colors'
       }
       id="how-it-works"
     >
@@ -85,10 +85,10 @@ export const HowItWorksSection: React.FC<HowItWorksSectionProps> = ({
         {/* Section Header */}
         {!hideHeader && (
           <div className="text-center max-w-2xl mx-auto mb-12 space-y-2.5">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-900/60 text-[#1769AA] dark:text-[#38BDF8] text-xs font-bold uppercase tracking-wider">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-900/60 text-[#0F9F80] dark:text-[#19C7A0] text-xs font-bold uppercase tracking-wider">
               <span>Workflow</span>
             </div>
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-[#102A43] dark:text-white tracking-tight">
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-[#172033] dark:text-white tracking-tight">
               How It Works
             </h2>
             <p className="text-sm sm:text-base text-[#64748B] dark:text-slate-300 font-normal">
@@ -105,7 +105,7 @@ export const HowItWorksSection: React.FC<HowItWorksSectionProps> = ({
             return (
               <div
                 key={idx}
-                className="p-5 rounded-2xl border border-[#DCE6EF] dark:border-[#1E2E47] bg-white dark:bg-[#111D30] flex flex-col justify-between text-left shadow-2xs hover:shadow-xs transition-all"
+                className="p-5 rounded-2xl border border-[#E5E4DE] dark:border-[#283548] bg-white dark:bg-[#171F30] flex flex-col justify-between text-left shadow-2xs hover:shadow-xs transition-all"
               >
                 <div>
                   <div className="flex items-center justify-between mb-4">
@@ -123,10 +123,10 @@ export const HowItWorksSection: React.FC<HowItWorksSectionProps> = ({
                     </div>
                   </div>
 
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-[#1769AA] dark:text-[#38BDF8]">
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-[#0F9F80] dark:text-[#19C7A0]">
                     {st.badge}
                   </span>
-                  <h3 className="text-sm font-bold text-[#102A43] dark:text-white mt-0.5 mb-1.5">
+                  <h3 className="text-sm font-bold text-[#172033] dark:text-white mt-0.5 mb-1.5">
                     {st.title}
                   </h3>
                   <p className="text-xs text-[#64748B] dark:text-slate-400 leading-relaxed">

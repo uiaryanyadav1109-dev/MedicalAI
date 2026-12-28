@@ -39,11 +39,11 @@ export const GoogleLoginButton: React.FC<GoogleLoginButtonProps> = ({
       disabled={isDisabled}
       aria-label={`${text} for ${roleContext === 'doctor' ? 'Clinician Portal' : 'Patient Portal'}`}
       aria-busy={isLoading}
-      className={`w-full py-2.5 sm:py-3 px-4 bg-white hover:bg-slate-50/90 active:bg-slate-100 disabled:bg-slate-50 disabled:opacity-70 border border-slate-300 hover:border-slate-400 focus:border-blue-500 text-slate-700 hover:text-slate-900 text-xs sm:text-sm font-medium rounded-lg sm:rounded-xl transition-all duration-150 flex items-center justify-center gap-3 shadow-2xs hover:shadow-xs focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2 cursor-pointer disabled:cursor-not-allowed select-none ${className}`}
+      className={`w-full py-2.5 sm:py-3 px-4 bg-white hover:bg-slate-50/90 active:bg-slate-100 disabled:bg-slate-50 disabled:opacity-70 border border-slate-300 hover:border-slate-400 focus:border-emerald-500 text-slate-700 hover:text-slate-900 text-xs sm:text-sm font-medium rounded-lg sm:rounded-xl transition-all duration-150 flex items-center justify-center gap-3 shadow-2xs hover:shadow-xs focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 focus-visible:ring-offset-2 cursor-pointer disabled:cursor-not-allowed select-none ${className}`}
     >
       {isLoading ? (
         <>
-          <Loader2 className="w-4 h-4 sm:w-5 sm:h-5 animate-spin text-blue-600 shrink-0" />
+          <Loader2 className="w-4 h-4 sm:w-5 sm:h-5 animate-spin text-emerald-600 shrink-0" />
           <span className="font-semibold text-slate-800">Connecting to Google...</span>
         </>
       ) : (

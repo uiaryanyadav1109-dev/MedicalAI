@@ -89,8 +89,8 @@ export const Navbar: React.FC<NavbarProps> = ({
     <header
       className={`sticky top-0 z-40 transition-all duration-300 ${
         scrolled
-          ? 'bg-white/95 dark:bg-[#0B1320]/95 backdrop-blur-md shadow-xs border-b border-[#DCE6EF] dark:border-[#1E2E47]'
-          : 'bg-white/90 dark:bg-[#0B1320]/90 backdrop-blur-sm border-b border-slate-100/80 dark:border-[#1E2E47]/50'
+          ? 'bg-[#F7F6F2]/95 dark:bg-[#101827]/95 backdrop-blur-md shadow-xs border-b border-[#E5E4DE] dark:border-[#283548]'
+          : 'bg-[#F7F6F2]/90 dark:bg-[#101827]/90 backdrop-blur-sm border-b border-[#E5E4DE]/70 dark:border-[#283548]/50'
       }`}
     >
       <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
@@ -112,10 +112,10 @@ export const Navbar: React.FC<NavbarProps> = ({
                 <button
                   key={item.label}
                   onClick={() => handleNavClick(item.route, item.isAction)}
-                  className={`px-2.5 xl:px-3 py-1.5 text-xs xl:text-[13px] font-semibold rounded-xl transition-all whitespace-nowrap focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1769AA] cursor-pointer flex items-center ${
+                  className={`px-2.5 xl:px-3 py-1.5 text-xs xl:text-[13px] font-semibold rounded-xl transition-all whitespace-nowrap focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0F9F80] cursor-pointer flex items-center ${
                     isActive
-                      ? 'text-[#1769AA] dark:text-[#38BDF8] bg-blue-50/90 dark:bg-blue-950/70 font-bold shadow-2xs'
-                      : 'text-slate-600 dark:text-slate-300 hover:text-[#102A43] dark:hover:text-white hover:bg-slate-100/70 dark:hover:bg-slate-800/60'
+                      ? 'text-[#0F9F80] dark:text-[#19C7A0] bg-emerald-50/90 dark:bg-emerald-950/70 font-bold shadow-2xs'
+                      : 'text-slate-600 dark:text-slate-300 hover:text-[#172033] dark:hover:text-white hover:bg-slate-100/70 dark:hover:bg-slate-800/60'
                   }`}
                 >
                   <span>{item.label}</span>
@@ -127,7 +127,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           {/* Controls & Auth Actions - Properly Grouped & Separated */}
           <div className="hidden sm:flex items-center gap-2 xl:gap-3 shrink-0">
             {/* Utility Controls Dock */}
-            <div className="flex items-center gap-0.5 bg-slate-50 dark:bg-[#111D30] p-1 rounded-xl border border-slate-200/80 dark:border-[#1E2E47]">
+            <div className="flex items-center gap-0.5 bg-slate-50 dark:bg-[#171F30] p-1 rounded-xl border border-slate-200/80 dark:border-[#283548]">
               <LanguageSelector variant="compact" />
               <ThemeToggle variant="icon" />
             </div>
@@ -141,7 +141,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               <div className="relative" ref={userMenuRef}>
                 <button
                   onClick={() => setUserMenuOpen(!userMenuOpen)}
-                  className="px-3 py-1.5 rounded-xl border border-[#DCE6EF] dark:border-[#1E2E47] bg-white dark:bg-[#111D30] hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-2 transition-all cursor-pointer shadow-xs"
+                  className="px-3 py-1.5 rounded-xl border border-[#E5E4DE] dark:border-[#283548] bg-white dark:bg-[#171F30] hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-2 transition-all cursor-pointer shadow-xs"
                   aria-expanded={userMenuOpen}
                 >
                   {role === 'doctor' ? (
@@ -167,9 +167,9 @@ export const Navbar: React.FC<NavbarProps> = ({
                 </button>
 
                 {userMenuOpen && (
-                  <div className="absolute right-0 mt-2 w-56 rounded-2xl bg-white dark:bg-[#111D30] border border-[#DCE6EF] dark:border-[#1E2E47] shadow-xl py-2 z-50 transition-all animate-in fade-in zoom-in-95">
-                    <div className="px-3.5 py-2 border-b border-[#DCE6EF] dark:border-[#1E2E47]">
-                      <p className="text-xs font-bold text-[#102A43] dark:text-white truncate">
+                  <div className="absolute right-0 mt-2 w-56 rounded-2xl bg-white dark:bg-[#171F30] border border-[#E5E4DE] dark:border-[#283548] shadow-xl py-2 z-50 transition-all animate-in fade-in zoom-in-95">
+                    <div className="px-3.5 py-2 border-b border-[#E5E4DE] dark:border-[#283548]">
+                      <p className="text-xs font-bold text-[#172033] dark:text-white truncate">
                         {user?.name || (role === 'doctor' ? 'Dr. Sarah Chen, MD' : 'Patient Account')}
                       </p>
                       <p className="text-[11px] text-[#64748B] dark:text-slate-400 truncate">
@@ -182,7 +182,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                         onClick={() => handleNavClick(role === 'doctor' ? '/doctor' : '/dashboard')}
                         className="w-full text-left px-3.5 py-2 text-xs font-medium text-[#243447] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-2 cursor-pointer"
                       >
-                        {role === 'doctor' ? <Stethoscope className="w-4 h-4 text-[#16A6A1]" /> : <User className="w-4 h-4 text-[#1769AA]" />}
+                        {role === 'doctor' ? <Stethoscope className="w-4 h-4 text-[#16A6A1]" /> : <User className="w-4 h-4 text-[#0F9F80]" />}
                         <span>{role === 'doctor' ? 'Clinician Dashboard' : 'Patient Portal'}</span>
                       </button>
                       <button
@@ -194,7 +194,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                       </button>
                     </div>
 
-                    <div className="border-t border-[#DCE6EF] dark:border-[#1E2E47] pt-1">
+                    <div className="border-t border-[#E5E4DE] dark:border-[#283548] pt-1">
                       <button
                         onClick={handleLogout}
                         className="w-full text-left px-3.5 py-2 text-xs font-medium text-[#DC2626] dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/40 flex items-center gap-2 cursor-pointer"
@@ -211,13 +211,13 @@ export const Navbar: React.FC<NavbarProps> = ({
               <div className="flex items-center gap-1.5">
                 <button
                   onClick={() => handleNavClick('/signin')}
-                  className="px-3 py-2 text-xs xl:text-[13px] font-semibold text-slate-700 dark:text-slate-200 hover:text-[#1769AA] dark:hover:text-[#38BDF8] hover:bg-slate-100/70 dark:hover:bg-slate-800/60 rounded-xl transition-colors cursor-pointer whitespace-nowrap"
+                  className="px-3 py-2 text-xs xl:text-[13px] font-semibold text-slate-700 dark:text-slate-200 hover:text-[#0F9F80] dark:hover:text-[#19C7A0] hover:bg-slate-100/70 dark:hover:bg-slate-800/60 rounded-xl transition-colors cursor-pointer whitespace-nowrap"
                 >
                   Sign In
                 </button>
                 <button
                   onClick={() => handleNavClick('/signup')}
-                  className="px-3.5 xl:px-4 py-2 text-xs xl:text-[13px] font-bold text-[#071326] bg-[#24D6B0] hover:bg-[#1EC19E] active:bg-[#16A688] rounded-xl shadow-xs hover:shadow transition-all flex items-center gap-1.5 cursor-pointer whitespace-nowrap"
+                  className="px-3.5 xl:px-4 py-2 text-xs xl:text-[13px] font-bold btn-gradient-primary rounded-xl flex items-center gap-1.5 cursor-pointer whitespace-nowrap"
                 >
                   <span>Get Started</span>
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -233,7 +233,7 @@ export const Navbar: React.FC<NavbarProps> = ({
 
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2 text-[#64748B] dark:text-slate-300 hover:text-[#102A43] dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg focus:outline-none transition-colors"
+              className="p-2 text-[#64748B] dark:text-slate-300 hover:text-[#172033] dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg focus:outline-none transition-colors"
               aria-label={mobileMenuOpen ? 'Close Menu' : 'Open Menu'}
               aria-expanded={mobileMenuOpen}
             >
@@ -245,7 +245,7 @@ export const Navbar: React.FC<NavbarProps> = ({
 
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
-        <div className="lg:hidden border-b border-[#DCE6EF] dark:border-[#1E2E47] bg-white dark:bg-[#0B1320] px-4 pt-2 pb-6 space-y-3 shadow-2xl animate-in slide-in-from-top-2">
+        <div className="lg:hidden border-b border-[#E5E4DE] dark:border-[#283548] bg-white dark:bg-[#101827] px-4 pt-2 pb-6 space-y-3 shadow-2xl animate-in slide-in-from-top-2">
           <nav className="flex flex-col space-y-1 pt-2" aria-label="Mobile Navigation">
             {navLinks.map((item) => (
               <button
@@ -253,7 +253,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 onClick={() => handleNavClick(item.route, item.isAction)}
                 className={`text-left px-3.5 py-2.5 text-sm font-semibold rounded-xl transition-colors cursor-pointer ${
                   currentRoute === item.route
-                    ? 'bg-blue-50 dark:bg-blue-950/60 text-[#1769AA] dark:text-[#38BDF8] font-bold'
+                    ? 'bg-emerald-50 dark:bg-emerald-950/60 text-[#0F9F80] dark:text-[#19C7A0] font-bold'
                     : 'text-[#243447] dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800'
                 }`}
               >
@@ -262,12 +262,12 @@ export const Navbar: React.FC<NavbarProps> = ({
             ))}
           </nav>
 
-          <div className="pt-3 border-t border-[#DCE6EF] dark:border-[#1E2E47] flex flex-col gap-2">
+          <div className="pt-3 border-t border-[#E5E4DE] dark:border-[#283548] flex flex-col gap-2">
             {isAuthenticated ? (
               <div className="space-y-2">
                 <button
                   onClick={() => handleNavClick(role === 'doctor' ? '/doctor' : '/dashboard')}
-                  className="w-full text-center px-4 py-2.5 text-xs font-bold text-white bg-[#1769AA] hover:bg-[#102A43] rounded-xl transition-colors shadow-xs"
+                  className="w-full text-center px-4 py-2.5 text-xs font-bold text-white bg-[#0F9F80] hover:bg-[#172033] rounded-xl transition-colors shadow-xs"
                 >
                   {role === 'doctor' ? 'Enter Doctor Portal' : 'Open Patient Portal'}
                 </button>
@@ -282,13 +282,13 @@ export const Navbar: React.FC<NavbarProps> = ({
               <div className="grid grid-cols-2 gap-2">
                 <button
                   onClick={() => handleNavClick('/signin')}
-                  className="w-full text-center px-4 py-2.5 text-xs font-bold text-[#1769AA] dark:text-[#38BDF8] bg-blue-50 dark:bg-blue-950/60 rounded-xl transition-colors"
+                  className="w-full text-center px-4 py-2.5 text-xs font-bold text-[#0F9F80] dark:text-[#19C7A0] bg-emerald-50 dark:bg-emerald-950/60 rounded-xl transition-colors"
                 >
                   Sign In
                 </button>
                 <button
                   onClick={() => handleNavClick('/signup')}
-                  className="w-full text-center px-4 py-2.5 text-xs font-bold text-white bg-[#1769AA] hover:bg-[#102A43] rounded-xl transition-colors shadow-xs"
+                  className="w-full text-center px-4 py-2.5 text-xs font-bold text-white bg-[#0F9F80] hover:bg-[#172033] rounded-xl transition-colors shadow-xs"
                 >
                   Get Started
                 </button>

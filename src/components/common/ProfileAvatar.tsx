@@ -57,7 +57,7 @@ export const ProfileAvatar: React.FC<ProfileAvatarProps> = ({
         />
       ) : (
         <div
-          className={`${sizeClass} rounded-2xl bg-gradient-to-br from-blue-700 via-blue-800 to-indigo-900 text-white font-bold flex items-center justify-center tracking-wider shadow-xs border-2 border-white select-none`}
+          className={`${sizeClass} rounded-2xl bg-gradient-to-br from-emerald-700 via-emerald-800 to-violet-900 text-white font-bold flex items-center justify-center tracking-wider shadow-xs border-2 border-white select-none`}
         >
           {initials}
         </div>

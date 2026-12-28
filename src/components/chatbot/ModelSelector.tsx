@@ -66,7 +66,7 @@ export const ModelSelector: React.FC<ModelSelectorProps> = ({
   const getProviderIcon = (provider: AIProviderId) => {
     switch (provider) {
       case 'google':
-        return <Sparkles className="w-3.5 h-3.5 text-blue-500" />;
+        return <Sparkles className="w-3.5 h-3.5 text-emerald-500" />;
       case 'openai':
         return <Zap className="w-3.5 h-3.5 text-emerald-500" />;
       case 'anthropic':
@@ -82,7 +82,7 @@ export const ModelSelector: React.FC<ModelSelectorProps> = ({
   const getProviderBadgeColor = (provider: AIProviderId) => {
     switch (provider) {
       case 'google':
-        return 'bg-blue-50 text-blue-700 border-blue-200 dark:bg-blue-950/50 dark:text-blue-300 dark:border-blue-800';
+        return 'bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/50 dark:text-emerald-300 dark:border-emerald-800';
       case 'openai':
         return 'bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/50 dark:text-emerald-300 dark:border-emerald-800';
       case 'anthropic':
@@ -104,13 +104,13 @@ export const ModelSelector: React.FC<ModelSelectorProps> = ({
         disabled={disabled}
         className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl border text-xs font-medium transition-all shadow-2xs ${
           isOpen
-            ? 'bg-slate-100 dark:bg-slate-800 border-blue-500 ring-2 ring-blue-500/20 text-slate-900 dark:text-white'
+            ? 'bg-slate-100 dark:bg-slate-800 border-emerald-500 ring-2 ring-emerald-500/20 text-slate-900 dark:text-white'
             : 'bg-slate-50 dark:bg-slate-800/80 hover:bg-slate-100 dark:hover:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200'
         } ${disabled ? 'opacity-50 cursor-not-allowed' : 'cursor-pointer'}`}
         title="Select AI Clinical Reasoning Model"
       >
         <span className="flex items-center gap-1.5">
-          {currentModel ? getProviderIcon(currentModel.provider) : <Cpu className="w-3.5 h-3.5 text-blue-500" />}
+          {currentModel ? getProviderIcon(currentModel.provider) : <Cpu className="w-3.5 h-3.5 text-emerald-500" />}
           <span className="font-semibold max-w-[120px] sm:max-w-[160px] truncate">
             {currentModel ? currentModel.name : 'Select AI Model'}
           </span>
@@ -126,7 +126,7 @@ export const ModelSelector: React.FC<ModelSelectorProps> = ({
 
         <ChevronDown
           className={`w-3.5 h-3.5 text-slate-400 transition-transform duration-200 ${
-            isOpen ? 'rotate-180 text-blue-500' : ''
+            isOpen ? 'rotate-180 text-emerald-500' : ''
           }`}
         />
       </button>
@@ -138,7 +138,7 @@ export const ModelSelector: React.FC<ModelSelectorProps> = ({
           <div className="p-3 border-b border-slate-100 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-800/40">
             <div className="flex items-center justify-between mb-2">
               <span className="text-xs font-bold text-slate-900 dark:text-white flex items-center gap-1.5">
-                <Cpu className="w-4 h-4 text-blue-600" />
+                <Cpu className="w-4 h-4 text-emerald-600" />
                 Select AI Clinical Model
               </span>
               <span className="text-[11px] text-slate-500 dark:text-slate-400">
@@ -154,7 +154,7 @@ export const ModelSelector: React.FC<ModelSelectorProps> = ({
                 placeholder="Search models or providers..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full pl-8 pr-3 py-1.5 text-xs rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-1 focus:ring-blue-500"
+                className="w-full pl-8 pr-3 py-1.5 text-xs rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-1 focus:ring-emerald-500"
               />
             </div>
 
@@ -167,7 +167,7 @@ export const ModelSelector: React.FC<ModelSelectorProps> = ({
                   onClick={() => setSelectedProviderFilter(prov)}
                   className={`px-2 py-0.5 rounded-md font-medium transition-colors capitalize whitespace-nowrap cursor-pointer ${
                     selectedProviderFilter === prov
-                      ? 'bg-blue-600 text-white font-semibold'
+                      ? 'bg-emerald-600 text-white font-semibold'
                       : 'text-slate-600 dark:text-slate-400 hover:bg-slate-200/60 dark:hover:bg-slate-700/60'
                   }`}
                 >
@@ -201,7 +201,7 @@ export const ModelSelector: React.FC<ModelSelectorProps> = ({
                     disabled={!isAvailable}
                     className={`w-full text-left p-2.5 rounded-xl transition-all flex items-start gap-2.5 ${
                       isSelected
-                        ? 'bg-blue-50/80 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-800'
+                        ? 'bg-emerald-50/80 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800'
                         : isAvailable
                         ? 'hover:bg-slate-100 dark:hover:bg-slate-800/60 cursor-pointer'
                         : 'opacity-55 cursor-not-allowed bg-slate-50/50 dark:bg-slate-800/20'
@@ -237,7 +237,7 @@ export const ModelSelector: React.FC<ModelSelectorProps> = ({
                       {/* Capabilities Row */}
                       <div className="flex items-center gap-2 mt-1 text-[10px] text-slate-400 dark:text-slate-500">
                         {model.supportsVision && (
-                          <span className="flex items-center gap-0.5 text-blue-600 dark:text-blue-400 font-medium">
+                          <span className="flex items-center gap-0.5 text-emerald-600 dark:text-emerald-400 font-medium">
                             <Eye className="w-2.5 h-2.5" /> Multimodal Vision
                           </span>
                         )}
@@ -251,7 +251,7 @@ export const ModelSelector: React.FC<ModelSelectorProps> = ({
                     </div>
 
                     {isSelected && (
-                      <div className="mt-1 text-blue-600 dark:text-blue-400">
+                      <div className="mt-1 text-emerald-600 dark:text-emerald-400">
                         <Check className="w-4 h-4" />
                       </div>
                     )}
@@ -280,7 +280,7 @@ export const ModelSelector: React.FC<ModelSelectorProps> = ({
                 type="button"
                 onClick={() => onToggleAutoFallback(!autoFallbackEnabled)}
                 className={`w-9 h-5 rounded-full transition-colors relative cursor-pointer ${
-                  autoFallbackEnabled ? 'bg-blue-600' : 'bg-slate-300 dark:bg-slate-700'
+                  autoFallbackEnabled ? 'bg-emerald-600' : 'bg-slate-300 dark:bg-slate-700'
                 }`}
                 title={autoFallbackEnabled ? 'Auto-fallback enabled' : 'Auto-fallback disabled'}
               >

@@ -12,7 +12,7 @@ export const FaqPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssessment }
     <div className="py-12 sm:py-16 bg-slate-50 dark:bg-slate-950 min-h-screen transition-colors">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         <div className="max-w-3xl">
-          <div className="text-xs font-mono font-semibold uppercase text-blue-700 dark:text-blue-400 tracking-wider mb-2">
+          <div className="text-xs font-mono font-semibold uppercase text-emerald-700 dark:text-emerald-400 tracking-wider mb-2">
             Questions & Inquiries
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 dark:text-slate-100 tracking-tight">

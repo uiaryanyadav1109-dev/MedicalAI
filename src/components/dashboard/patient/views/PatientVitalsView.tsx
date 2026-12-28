@@ -358,7 +358,7 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
           name: 'Blood Pressure',
           unit: 'mmHg',
           targetRange: '90–120 / 60–80 mmHg',
-          icon: <Activity className="w-4 h-4 text-blue-600 dark:text-blue-400" />,
+          icon: <Activity className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
           color: 'blue'
         };
       case 'hr':
@@ -374,7 +374,7 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
           name: 'Oxygen Saturation (SpO2)',
           unit: '%',
           targetRange: '95–100% (Ambient Air)',
-          icon: <Wind className="w-4 h-4 text-cyan-600 dark:text-cyan-400" />,
+          icon: <Wind className="w-4 h-4 text-teal-600 dark:text-teal-400" />,
           color: 'cyan'
         };
       case 'temp':
@@ -406,7 +406,7 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
           name: 'Weight',
           unit: weightUnit,
           targetRange: 'Target Mass Baseline',
-          icon: <Scale className="w-4 h-4 text-indigo-600 dark:text-indigo-400" />,
+          icon: <Scale className="w-4 h-4 text-violet-600 dark:text-violet-400" />,
           color: 'indigo'
         };
       case 'height':
@@ -427,8 +427,8 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
       {/* 1. Page Header */}
       <div className="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-xs flex flex-col md:flex-row items-start md:items-center justify-between gap-6 transition-colors">
         <div>
-          <div className="flex items-center gap-2 text-xs font-mono font-semibold uppercase text-blue-700 dark:text-blue-400">
-            <span className="w-2 h-2 rounded-full bg-blue-500 animate-pulse" />
+          <div className="flex items-center gap-2 text-xs font-mono font-semibold uppercase text-emerald-700 dark:text-emerald-400">
+            <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
             <span>Ambulatory Telemetry · Vitals Intelligence</span>
           </div>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight mt-1">
@@ -442,7 +442,7 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
         <div className="flex items-center gap-2 shrink-0">
           <button
             onClick={() => setIsLogModalOpen(true)}
-            className="px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-semibold text-xs sm:text-sm rounded-xl shadow-xs transition-colors flex items-center gap-2 cursor-pointer"
+            className="px-5 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs sm:text-sm rounded-xl shadow-xs transition-colors flex items-center gap-2 cursor-pointer"
           >
             <Plus className="w-4 h-4" />
             <span>Log New Measurement</span>
@@ -464,13 +464,13 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
           onClick={() => setSelectedMetric('bp')}
           className={`text-left p-5 rounded-2xl border transition-all cursor-pointer ${
             selectedMetric === 'bp'
-              ? 'bg-blue-50/80 dark:bg-blue-950/40 border-blue-400 dark:border-blue-600 shadow-xs ring-2 ring-blue-500/20'
+              ? 'bg-emerald-50/80 dark:bg-emerald-950/40 border-emerald-400 dark:border-emerald-600 shadow-xs ring-2 ring-emerald-500/20'
               : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700'
           }`}
         >
           <div className="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 mb-2">
             <span className="font-semibold text-slate-700 dark:text-slate-300">Blood Pressure</span>
-            <Activity className="w-4 h-4 text-blue-600 dark:text-blue-400" />
+            <Activity className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
           </div>
           <div className="text-2xl font-black font-mono text-slate-900 dark:text-white">
             {latestVital?.systolic != null && latestVital?.diastolic != null ? `${latestVital.systolic}/${latestVital.diastolic}` : '118/76'}{' '}
@@ -489,7 +489,7 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
           onClick={() => setSelectedMetric('hr')}
           className={`text-left p-5 rounded-2xl border transition-all cursor-pointer ${
             selectedMetric === 'hr'
-              ? 'bg-blue-50/80 dark:bg-blue-950/40 border-blue-400 dark:border-blue-600 shadow-xs ring-2 ring-blue-500/20'
+              ? 'bg-emerald-50/80 dark:bg-emerald-950/40 border-emerald-400 dark:border-emerald-600 shadow-xs ring-2 ring-emerald-500/20'
               : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700'
           }`}
         >
@@ -514,13 +514,13 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
           onClick={() => setSelectedMetric('spo2')}
           className={`text-left p-5 rounded-2xl border transition-all cursor-pointer ${
             selectedMetric === 'spo2'
-              ? 'bg-blue-50/80 dark:bg-blue-950/40 border-blue-400 dark:border-blue-600 shadow-xs ring-2 ring-blue-500/20'
+              ? 'bg-emerald-50/80 dark:bg-emerald-950/40 border-emerald-400 dark:border-emerald-600 shadow-xs ring-2 ring-emerald-500/20'
               : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700'
           }`}
         >
           <div className="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 mb-2">
             <span className="font-semibold text-slate-700 dark:text-slate-300">Oxygen (SpO2)</span>
-            <Wind className="w-4 h-4 text-cyan-600 dark:text-cyan-400" />
+            <Wind className="w-4 h-4 text-teal-600 dark:text-teal-400" />
           </div>
           <div className="text-2xl font-black font-mono text-slate-900 dark:text-white">
             {latestVital?.spo2 != null ? `${latestVital.spo2}%` : '99%'}
@@ -538,7 +538,7 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
           onClick={() => setSelectedMetric('temp')}
           className={`text-left p-5 rounded-2xl border transition-all cursor-pointer ${
             selectedMetric === 'temp'
-              ? 'bg-blue-50/80 dark:bg-blue-950/40 border-blue-400 dark:border-blue-600 shadow-xs ring-2 ring-blue-500/20'
+              ? 'bg-emerald-50/80 dark:bg-emerald-950/40 border-emerald-400 dark:border-emerald-600 shadow-xs ring-2 ring-emerald-500/20'
               : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700'
           }`}
         >
@@ -565,7 +565,7 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
           onClick={() => setSelectedMetric('rr')}
           className={`p-3.5 rounded-xl border text-left transition-colors cursor-pointer ${
             selectedMetric === 'rr'
-              ? 'bg-blue-50 dark:bg-blue-950/40 border-blue-400 text-blue-900 dark:text-blue-200'
+              ? 'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-400 text-emerald-900 dark:text-emerald-200'
               : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300'
           }`}
         >
@@ -581,7 +581,7 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
           onClick={() => setSelectedMetric('glucose')}
           className={`p-3.5 rounded-xl border text-left transition-colors cursor-pointer ${
             selectedMetric === 'glucose'
-              ? 'bg-blue-50 dark:bg-blue-950/40 border-blue-400 text-blue-900 dark:text-blue-200'
+              ? 'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-400 text-emerald-900 dark:text-emerald-200'
               : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300'
           }`}
         >
@@ -597,7 +597,7 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
           onClick={() => setSelectedMetric('weight')}
           className={`p-3.5 rounded-xl border text-left transition-colors cursor-pointer ${
             selectedMetric === 'weight'
-              ? 'bg-blue-50 dark:bg-blue-950/40 border-blue-400 text-blue-900 dark:text-blue-200'
+              ? 'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-400 text-emerald-900 dark:text-emerald-200'
               : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300'
           }`}
         >
@@ -613,7 +613,7 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
           onClick={() => setSelectedMetric('height')}
           className={`p-3.5 rounded-xl border text-left transition-colors cursor-pointer ${
             selectedMetric === 'height'
-              ? 'bg-blue-50 dark:bg-blue-950/40 border-blue-400 text-blue-900 dark:text-blue-200'
+              ? 'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-400 text-emerald-900 dark:text-emerald-200'
               : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300'
           }`}
         >
@@ -630,7 +630,7 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
         {/* Controls Bar: Metric Info, Unit Toggles, Time Filters */}
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-slate-100 dark:border-slate-800 pb-5">
           <div className="flex items-center gap-3">
-            <div className="p-2.5 rounded-xl bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-900">
+            <div className="p-2.5 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-900">
               {metricMeta.icon}
             </div>
             <div>
@@ -655,7 +655,7 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
                 <button
                   onClick={() => setTempUnit('F')}
                   className={`px-2.5 py-1 rounded-lg transition-colors cursor-pointer ${
-                    tempUnit === 'F' ? 'bg-white dark:bg-slate-700 text-blue-600 shadow-xs' : 'text-slate-500'
+                    tempUnit === 'F' ? 'bg-white dark:bg-slate-700 text-emerald-600 shadow-xs' : 'text-slate-500'
                   }`}
                 >
                   °F
@@ -663,7 +663,7 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
                 <button
                   onClick={() => setTempUnit('C')}
                   className={`px-2.5 py-1 rounded-lg transition-colors cursor-pointer ${
-                    tempUnit === 'C' ? 'bg-white dark:bg-slate-700 text-blue-600 shadow-xs' : 'text-slate-500'
+                    tempUnit === 'C' ? 'bg-white dark:bg-slate-700 text-emerald-600 shadow-xs' : 'text-slate-500'
                   }`}
                 >
                   °C
@@ -677,7 +677,7 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
                 <button
                   onClick={() => setWeightUnit('lbs')}
                   className={`px-2.5 py-1 rounded-lg transition-colors cursor-pointer ${
-                    weightUnit === 'lbs' ? 'bg-white dark:bg-slate-700 text-blue-600 shadow-xs' : 'text-slate-500'
+                    weightUnit === 'lbs' ? 'bg-white dark:bg-slate-700 text-emerald-600 shadow-xs' : 'text-slate-500'
                   }`}
                 >
                   lbs
@@ -685,7 +685,7 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
                 <button
                   onClick={() => setWeightUnit('kg')}
                   className={`px-2.5 py-1 rounded-lg transition-colors cursor-pointer ${
-                    weightUnit === 'kg' ? 'bg-white dark:bg-slate-700 text-blue-600 shadow-xs' : 'text-slate-500'
+                    weightUnit === 'kg' ? 'bg-white dark:bg-slate-700 text-emerald-600 shadow-xs' : 'text-slate-500'
                   }`}
                 >
                   kg
@@ -699,7 +699,7 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
                 <button
                   onClick={() => setGlucoseUnit('mg/dL')}
                   className={`px-2.5 py-1 rounded-lg transition-colors cursor-pointer ${
-                    glucoseUnit === 'mg/dL' ? 'bg-white dark:bg-slate-700 text-blue-600 shadow-xs' : 'text-slate-500'
+                    glucoseUnit === 'mg/dL' ? 'bg-white dark:bg-slate-700 text-emerald-600 shadow-xs' : 'text-slate-500'
                   }`}
                 >
                   mg/dL
@@ -707,7 +707,7 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
                 <button
                   onClick={() => setGlucoseUnit('mmol/L')}
                   className={`px-2.5 py-1 rounded-lg transition-colors cursor-pointer ${
-                    glucoseUnit === 'mmol/L' ? 'bg-white dark:bg-slate-700 text-blue-600 shadow-xs' : 'text-slate-500'
+                    glucoseUnit === 'mmol/L' ? 'bg-white dark:bg-slate-700 text-emerald-600 shadow-xs' : 'text-slate-500'
                   }`}
                 >
                   mmol/L
@@ -723,7 +723,7 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
                   onClick={() => setTimeFilter(tf)}
                   className={`px-3 py-1.5 rounded-lg transition-colors cursor-pointer ${
                     timeFilter === tf
-                      ? 'bg-blue-600 text-white font-bold shadow-xs'
+                      ? 'bg-emerald-600 text-white font-bold shadow-xs'
                       : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white'
                   }`}
                 >
@@ -828,12 +828,12 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
                         style={{ height: `${heightPct}%` }}
                         className={`w-full max-w-[44px] rounded-t-xl transition-all shadow-xs relative ${
                           selectedMetric === 'bp'
-                            ? 'bg-gradient-to-t from-blue-700 to-blue-500 group-hover:from-blue-600 group-hover:to-blue-400'
+                            ? 'bg-gradient-to-t from-emerald-700 to-emerald-500 group-hover:from-emerald-600 group-hover:to-emerald-400'
                             : selectedMetric === 'hr'
                             ? 'bg-gradient-to-t from-rose-700 to-rose-500 group-hover:from-rose-600 group-hover:to-rose-400'
                             : selectedMetric === 'spo2'
-                            ? 'bg-gradient-to-t from-cyan-700 to-cyan-500 group-hover:from-cyan-600 group-hover:to-cyan-400'
-                            : 'bg-gradient-to-t from-indigo-700 to-indigo-500 group-hover:from-indigo-600 group-hover:to-indigo-400'
+                            ? 'bg-gradient-to-t from-teal-700 to-teal-500 group-hover:from-teal-600 group-hover:to-teal-400'
+                            : 'bg-gradient-to-t from-violet-700 to-violet-500 group-hover:from-violet-600 group-hover:to-violet-400'
                         }`}
                       >
                         {/* Source dot */}
@@ -865,7 +865,7 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
             {hoveredPoint && (
               <div className="absolute top-2 right-4 z-20 bg-slate-900/95 text-white p-3.5 rounded-2xl shadow-xl border border-slate-700 text-xs space-y-1.5 max-w-xs animate-in fade-in zoom-in-95 pointer-events-none">
                 <div className="flex items-center justify-between gap-2 border-b border-slate-800 pb-1.5">
-                  <span className="font-mono text-[11px] text-blue-400 font-bold">
+                  <span className="font-mono text-[11px] text-emerald-400 font-bold">
                     {formatDateTime(hoveredPoint.point.date, hoveredPoint.point.timestamp)}
                   </span>
                   <span className="px-1.5 py-0.5 rounded bg-emerald-950 text-emerald-300 font-mono text-[10px] border border-emerald-800">
@@ -907,7 +907,7 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
             </p>
             <button
               onClick={() => setIsLogModalOpen(true)}
-              className="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold rounded-xl transition-colors cursor-pointer"
+              className="px-4 py-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold rounded-xl transition-colors cursor-pointer"
             >
               Log Measurement Now
             </button>
@@ -918,7 +918,7 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
         <div className="space-y-3 pt-4">
           <div className="flex items-center justify-between">
             <h4 className="text-sm font-bold text-slate-900 dark:text-white flex items-center gap-2">
-              <Clock className="w-4 h-4 text-blue-600" />
+              <Clock className="w-4 h-4 text-emerald-600" />
               <span>Full Clinical Telemetry Records</span>
             </h4>
             <span className="text-xs font-mono text-slate-400">
@@ -996,7 +996,7 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
           <div className="bg-white dark:bg-slate-900 rounded-3xl max-w-xl w-full p-6 sm:p-8 shadow-2xl border border-slate-200 dark:border-slate-800 space-y-5 transition-colors">
             <div className="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-4">
               <div className="flex items-center gap-3">
-                <div className="p-2.5 rounded-xl bg-blue-50 dark:bg-blue-950 text-blue-600 dark:text-blue-400">
+                <div className="p-2.5 rounded-xl bg-emerald-50 dark:bg-emerald-950 text-emerald-600 dark:text-emerald-400">
                   <HeartPulse className="w-6 h-6" />
                 </div>
                 <div>
@@ -1119,14 +1119,14 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
                       <button
                         type="button"
                         onClick={() => setInputTempUnit('F')}
-                        className={`px-1.5 py-0.5 rounded ${inputTempUnit === 'F' ? 'bg-blue-600 text-white font-bold' : 'text-slate-400'}`}
+                        className={`px-1.5 py-0.5 rounded ${inputTempUnit === 'F' ? 'bg-emerald-600 text-white font-bold' : 'text-slate-400'}`}
                       >
                         °F
                       </button>
                       <button
                         type="button"
                         onClick={() => setInputTempUnit('C')}
-                        className={`px-1.5 py-0.5 rounded ${inputTempUnit === 'C' ? 'bg-blue-600 text-white font-bold' : 'text-slate-400'}`}
+                        className={`px-1.5 py-0.5 rounded ${inputTempUnit === 'C' ? 'bg-emerald-600 text-white font-bold' : 'text-slate-400'}`}
                       >
                         °C
                       </button>
@@ -1176,14 +1176,14 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
                       <button
                         type="button"
                         onClick={() => setInputGlucoseUnit('mg/dL')}
-                        className={`px-1.5 py-0.5 rounded ${inputGlucoseUnit === 'mg/dL' ? 'bg-blue-600 text-white font-bold' : 'text-slate-400'}`}
+                        className={`px-1.5 py-0.5 rounded ${inputGlucoseUnit === 'mg/dL' ? 'bg-emerald-600 text-white font-bold' : 'text-slate-400'}`}
                       >
                         mg/dL
                       </button>
                       <button
                         type="button"
                         onClick={() => setInputGlucoseUnit('mmol/L')}
-                        className={`px-1.5 py-0.5 rounded ${inputGlucoseUnit === 'mmol/L' ? 'bg-blue-600 text-white font-bold' : 'text-slate-400'}`}
+                        className={`px-1.5 py-0.5 rounded ${inputGlucoseUnit === 'mmol/L' ? 'bg-emerald-600 text-white font-bold' : 'text-slate-400'}`}
                       >
                         mmol/L
                       </button>
@@ -1212,14 +1212,14 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
                       <button
                         type="button"
                         onClick={() => setInputWeightUnit('lbs')}
-                        className={`px-1.5 py-0.5 rounded ${inputWeightUnit === 'lbs' ? 'bg-blue-600 text-white font-bold' : 'text-slate-400'}`}
+                        className={`px-1.5 py-0.5 rounded ${inputWeightUnit === 'lbs' ? 'bg-emerald-600 text-white font-bold' : 'text-slate-400'}`}
                       >
                         lbs
                       </button>
                       <button
                         type="button"
                         onClick={() => setInputWeightUnit('kg')}
-                        className={`px-1.5 py-0.5 rounded ${inputWeightUnit === 'kg' ? 'bg-blue-600 text-white font-bold' : 'text-slate-400'}`}
+                        className={`px-1.5 py-0.5 rounded ${inputWeightUnit === 'kg' ? 'bg-emerald-600 text-white font-bold' : 'text-slate-400'}`}
                       >
                         kg
                       </button>
@@ -1283,7 +1283,7 @@ export const PatientVitalsView: React.FC<{ onNavigate: (route: RoutePath) => voi
                 </button>
                 <button
                   type="submit"
-                  className="px-5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold shadow-xs cursor-pointer flex items-center gap-2"
+                  className="px-5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold shadow-xs cursor-pointer flex items-center gap-2"
                 >
                   <CheckCircle2 className="w-4 h-4" />
                   <span>Save Verified Reading</span>

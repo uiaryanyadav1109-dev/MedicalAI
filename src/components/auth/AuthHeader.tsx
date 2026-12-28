@@ -14,7 +14,7 @@ export const AuthHeader: React.FC<AuthHeaderProps> = ({ currentMode, onNavigate 
       {/* Brand Zone */}
       <button
         onClick={() => onNavigate('/')}
-        className="group text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 rounded cursor-pointer"
+        className="group text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 rounded cursor-pointer"
         aria-label="CareNova home"
       >
         <MedicalLogo size="sm" layout="compact" />
@@ -27,7 +27,7 @@ export const AuthHeader: React.FC<AuthHeaderProps> = ({ currentMode, onNavigate 
             <span className="hidden sm:inline">Don't have an account?</span>
             <button
               onClick={() => onNavigate('/signup')}
-              className="font-semibold text-blue-600 hover:text-blue-700 hover:underline focus:outline-none focus-visible:ring-1 focus-visible:ring-blue-600 rounded"
+              className="font-semibold text-emerald-600 hover:text-emerald-700 hover:underline focus:outline-none focus-visible:ring-1 focus-visible:ring-emerald-600 rounded"
             >
               Sign up
             </button>
@@ -39,7 +39,7 @@ export const AuthHeader: React.FC<AuthHeaderProps> = ({ currentMode, onNavigate 
             <span className="hidden sm:inline">Already have an account?</span>
             <button
               onClick={() => onNavigate('/signin')}
-              className="font-semibold text-blue-600 hover:text-blue-700 hover:underline focus:outline-none focus-visible:ring-1 focus-visible:ring-blue-600 rounded"
+              className="font-semibold text-emerald-600 hover:text-emerald-700 hover:underline focus:outline-none focus-visible:ring-1 focus-visible:ring-emerald-600 rounded"
             >
               Sign in
             </button>
@@ -49,7 +49,7 @@ export const AuthHeader: React.FC<AuthHeaderProps> = ({ currentMode, onNavigate 
         {(currentMode === 'forgot' || currentMode === 'reset' || currentMode === 'verify') && (
           <button
             onClick={() => onNavigate('/signin')}
-            className="flex items-center gap-1 font-semibold text-slate-700 hover:text-slate-900 transition-colors focus:outline-none focus-visible:ring-1 focus-visible:ring-blue-600 rounded"
+            className="flex items-center gap-1 font-semibold text-slate-700 hover:text-slate-900 transition-colors focus:outline-none focus-visible:ring-1 focus-visible:ring-emerald-600 rounded"
           >
             <ArrowLeft className="w-3.5 h-3.5" />
             <span>Back to sign in</span>

@@ -19,7 +19,7 @@ export const GoogleOAuthModal: React.FC<GoogleOAuthModalProps> = ({ isOpen, onCl
       <div className="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl border border-slate-200 space-y-4">
         <div className="flex items-center justify-between border-b border-slate-100 pb-3">
           <div className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center">
+            <div className="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center">
               <Key className="w-4 h-4" />
             </div>
             <h3 id="oauth-modal-title" className="text-base font-bold text-slate-900">
@@ -39,12 +39,12 @@ export const GoogleOAuthModal: React.FC<GoogleOAuthModalProps> = ({ isOpen, onCl
           <p>
             In production deployments, the <strong>"Continue with Google"</strong> action initiates a federated client-side OAuth 2.0 handshake using Google Identity Services.
           </p>
-          <div className="p-3 bg-blue-50/70 border border-blue-200/80 rounded-xl space-y-1.5 text-blue-950">
+          <div className="p-3 bg-emerald-50/70 border border-emerald-200/80 rounded-xl space-y-1.5 text-emerald-950">
             <span className="font-semibold block flex items-center gap-1.5">
-              <ShieldCheck className="w-3.5 h-3.5 text-blue-600" />
+              <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
               Integration Specification
             </span>
-            <p className="text-[11px] text-blue-900">
+            <p className="text-[11px] text-emerald-900">
               To activate Google OAuth in your cloud instance, configure your OAuth Client ID in your Google Cloud Console and register authorized JavaScript origins.
             </p>
           </div>

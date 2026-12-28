@@ -75,7 +75,7 @@ export class ErrorBoundary extends Component<Props, State> {
             <div className="pt-2 flex flex-col gap-2">
               <button
                 onClick={this.handleRetry}
-                className="w-full py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-semibold flex items-center justify-center gap-1.5 transition-colors shadow-xs"
+                className="w-full py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-semibold flex items-center justify-center gap-1.5 transition-colors shadow-xs"
               >
                 <RefreshCw className="w-3.5 h-3.5" />
                 <span>Retry Component</span>

@@ -251,7 +251,7 @@ export const DoctorQueueView: React.FC<DoctorQueueViewProps> = ({
       case 'urgent':
         return 'bg-amber-500/20 text-amber-300 border-amber-500/40';
       case 'prompt_evaluation':
-        return 'bg-blue-500/20 text-blue-300 border-blue-500/40';
+        return 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40';
       case 'routine':
       default:
         return 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40';
@@ -269,8 +269,8 @@ export const DoctorQueueView: React.FC<DoctorQueueViewProps> = ({
         );
       case 'configured_rule':
         return (
-          <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-blue-500/20 text-blue-300 border border-blue-500/40 font-semibold flex items-center gap-1">
-            <ShieldCheck className="w-3 h-3 text-blue-400" />
+          <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 font-semibold flex items-center gap-1">
+            <ShieldCheck className="w-3 h-3 text-emerald-400" />
             <span>Configured Clinical Rule</span>
           </span>
         );
@@ -483,7 +483,7 @@ export const DoctorQueueView: React.FC<DoctorQueueViewProps> = ({
                 id: 'prompt_evaluation',
                 label: 'Prompt Eval',
                 count: patients.filter((p) => p.triageStatus === 'prompt_evaluation').length,
-                color: 'text-blue-600 dark:text-blue-400'
+                color: 'text-emerald-600 dark:text-emerald-400'
               },
               {
                 id: 'routine',
@@ -912,7 +912,7 @@ export const DoctorQueueView: React.FC<DoctorQueueViewProps> = ({
                 {[
                   { id: 'emergency', label: 'Emergency (STAT)', color: 'border-rose-500/40 text-rose-400' },
                   { id: 'urgent', label: 'Urgent (<20m)', color: 'border-amber-500/40 text-amber-400' },
-                  { id: 'prompt_evaluation', label: 'Prompt Eval (24h)', color: 'border-blue-500/40 text-blue-400' },
+                  { id: 'prompt_evaluation', label: 'Prompt Eval (24h)', color: 'border-emerald-500/40 text-emerald-400' },
                   { id: 'routine', label: 'Routine (Elective)', color: 'border-emerald-500/40 text-emerald-400' }
                 ].map((tier) => (
                   <button

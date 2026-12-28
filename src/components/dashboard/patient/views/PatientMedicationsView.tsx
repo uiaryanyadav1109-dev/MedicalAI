@@ -342,7 +342,7 @@ export const PatientMedicationsView: React.FC<PatientMedicationsViewProps> = ({ 
               resetForm();
               setIsAddModalOpen(true);
             }}
-            className="w-full sm:w-auto px-4 py-2.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold rounded-xl shadow-xs transition-colors flex items-center justify-center gap-2 cursor-pointer"
+            className="w-full sm:w-auto px-4 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-xl shadow-xs transition-colors flex items-center justify-center gap-2 cursor-pointer"
           >
             <Plus className="w-4 h-4" />
             <span>Add Medication</span>
@@ -395,7 +395,7 @@ export const PatientMedicationsView: React.FC<PatientMedicationsViewProps> = ({ 
           onClick={() => setActiveTab('reminders')}
           className={`px-4 py-2 text-xs font-bold rounded-xl transition-all cursor-pointer whitespace-nowrap flex items-center gap-1.5 ${
             activeTab === 'reminders'
-              ? 'bg-white dark:bg-slate-900 text-blue-700 dark:text-blue-300 shadow-xs'
+              ? 'bg-white dark:bg-slate-900 text-emerald-700 dark:text-emerald-300 shadow-xs'
               : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
           }`}
         >
@@ -503,7 +503,7 @@ export const PatientMedicationsView: React.FC<PatientMedicationsViewProps> = ({ 
                           <span
                             className={`text-[10px] font-mono uppercase font-bold px-2 py-0.5 rounded-full ${
                               med.sourceType === 'clinician_verified'
-                                ? 'bg-blue-100 dark:bg-blue-950 text-blue-800 dark:text-blue-300 border border-blue-200 dark:border-blue-800'
+                                ? 'bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800'
                                 : med.sourceType === 'extracted_from_prescription'
                                 ? 'bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800'
                                 : 'bg-amber-100 dark:bg-amber-950 text-amber-800 dark:text-amber-300 border border-amber-200 dark:border-amber-800'
@@ -621,7 +621,7 @@ export const PatientMedicationsView: React.FC<PatientMedicationsViewProps> = ({ 
                         <button
                           type="button"
                           onClick={() => handleToggleReminderPause(med.id)}
-                          className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors flex items-center gap-1 cursor-pointer"
+                          className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors flex items-center gap-1 cursor-pointer"
                         >
                           {med.reminders.paused ? (
                             <>
@@ -673,7 +673,7 @@ export const PatientMedicationsView: React.FC<PatientMedicationsViewProps> = ({ 
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-100 dark:border-slate-800 pb-4">
             <div>
               <h3 className="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                <Clock className="w-4 h-4 text-blue-600" />
+                <Clock className="w-4 h-4 text-emerald-600" />
                 <span>Reminder Schedules & Notification Privacy</span>
               </h3>
               <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
@@ -698,7 +698,7 @@ export const PatientMedicationsView: React.FC<PatientMedicationsViewProps> = ({ 
                 <button
                   type="button"
                   onClick={handleRequestNotificationPermission}
-                  className="px-3 py-1 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs rounded-lg transition-colors cursor-pointer"
+                  className="px-3 py-1 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs rounded-lg transition-colors cursor-pointer"
                 >
                   Enable
                 </button>
@@ -759,7 +759,7 @@ export const PatientMedicationsView: React.FC<PatientMedicationsViewProps> = ({ 
                   <button
                     type="button"
                     onClick={() => openEditModal(med)}
-                    className="px-3 py-1.5 rounded-xl text-xs font-bold bg-blue-600 hover:bg-blue-700 text-white transition-colors cursor-pointer"
+                    className="px-3 py-1.5 rounded-xl text-xs font-bold bg-emerald-600 hover:bg-emerald-700 text-white transition-colors cursor-pointer"
                   >
                     Adjust Schedule
                   </button>
@@ -1159,7 +1159,7 @@ export const PatientMedicationsView: React.FC<PatientMedicationsViewProps> = ({ 
               <div className="p-3.5 bg-slate-50 dark:bg-slate-800/40 rounded-2xl border border-slate-200 dark:border-slate-700 space-y-2.5">
                 <div className="flex items-center justify-between">
                   <span className="font-bold text-slate-800 dark:text-slate-200 flex items-center gap-1.5">
-                    <Clock className="w-3.5 h-3.5 text-blue-600" />
+                    <Clock className="w-3.5 h-3.5 text-emerald-600" />
                     <span>Reminder Times ({reminderTimes.length})</span>
                   </span>
                   <span className="text-[11px] font-mono text-slate-500">
@@ -1206,7 +1206,7 @@ export const PatientMedicationsView: React.FC<PatientMedicationsViewProps> = ({ 
                     type="checkbox"
                     checked={maskNotificationPreview}
                     onChange={(e) => setMaskNotificationPreview(e.target.checked)}
-                    className="w-4 h-4 rounded text-blue-600 focus:ring-blue-500"
+                    className="w-4 h-4 rounded text-emerald-600 focus:ring-emerald-500"
                   />
                   <span>Mask medication name in lock-screen preview (Privacy Protection)</span>
                 </label>
@@ -1223,7 +1223,7 @@ export const PatientMedicationsView: React.FC<PatientMedicationsViewProps> = ({ 
                 </button>
                 <button
                   type="submit"
-                  className="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold transition-colors cursor-pointer shadow-xs"
+                  className="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold transition-colors cursor-pointer shadow-xs"
                 >
                   {editingMedId ? 'Save Changes' : 'Save Regimen'}
                 </button>

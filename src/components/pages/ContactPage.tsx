@@ -66,7 +66,7 @@ export const ContactPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssessme
     <div className="py-12 sm:py-16 bg-slate-50 dark:bg-slate-950 min-h-screen transition-colors">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         <div className="max-w-3xl space-y-3">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-900/40 text-medical-blue dark:text-teal-400 text-xs font-semibold uppercase tracking-wider">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-900/40 text-emerald-600 dark:text-teal-400 text-xs font-semibold uppercase tracking-wider">
             <Mail className="w-3.5 h-3.5" />
             <span>Institutional Inquiries &amp; Clinical Support</span>
           </div>
@@ -80,7 +80,7 @@ export const ContactPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssessme
 
         <div className="max-w-3xl">
           {/* Form Card */}
-          <div className="bg-white dark:bg-[#0E1A2D] p-6 sm:p-8 rounded-3xl border border-slate-200 dark:border-[#1E2E47] shadow-xs transition-colors">
+          <div className="bg-white dark:bg-[#171F30] p-6 sm:p-8 rounded-3xl border border-slate-200 dark:border-[#283548] shadow-xs transition-colors">
             {submitted ? (
               <div className="text-center py-12 space-y-4">
                 <div className="w-14 h-14 rounded-2xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mx-auto shadow-xs">
@@ -133,7 +133,7 @@ export const ContactPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssessme
                       value={formData.fullName}
                       onChange={(e) => setFormData({ ...formData, fullName: e.target.value })}
                       placeholder="Dr. Sarah Chen or John Doe"
-                      className="w-full text-xs p-3 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white focus:ring-2 focus:ring-medical-blue focus:outline-none"
+                      className="w-full text-xs p-3 bg-slate-50 dark:bg-[#202B3C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white focus:ring-2 focus:ring-emerald-600 focus:outline-none"
                     />
                   </div>
 
@@ -146,7 +146,7 @@ export const ContactPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssessme
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                       placeholder="sarah.chen@hospital.org"
-                      className="w-full text-xs p-3 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white focus:ring-2 focus:ring-medical-blue focus:outline-none"
+                      className="w-full text-xs p-3 bg-slate-50 dark:bg-[#202B3C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white focus:ring-2 focus:ring-emerald-600 focus:outline-none"
                     />
                   </div>
                 </div>
@@ -159,7 +159,7 @@ export const ContactPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssessme
                     <select
                       value={formData.role}
                       onChange={(e) => setFormData({ ...formData, role: e.target.value })}
-                      className="w-full text-xs p-3 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white focus:ring-2 focus:ring-medical-blue focus:outline-none"
+                      className="w-full text-xs p-3 bg-slate-50 dark:bg-[#202B3C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white focus:ring-2 focus:ring-emerald-600 focus:outline-none"
                     >
                       <option value="clinician">Practicing Physician / Clinician</option>
                       <option value="health_system">Hospital / Health System Leader</option>
@@ -178,7 +178,7 @@ export const ContactPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssessme
                       value={formData.organization}
                       onChange={(e) => setFormData({ ...formData, organization: e.target.value })}
                       placeholder="Metro Health or Independent Practice"
-                      className="w-full text-xs p-3 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white focus:ring-2 focus:ring-medical-blue focus:outline-none"
+                      className="w-full text-xs p-3 bg-slate-50 dark:bg-[#202B3C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white focus:ring-2 focus:ring-emerald-600 focus:outline-none"
                     />
                   </div>
                 </div>
@@ -192,7 +192,7 @@ export const ContactPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssessme
                     value={formData.subject}
                     onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
                     placeholder="e.g. Clinical Pilot Program, Feedback on Triage Flow"
-                    className="w-full text-xs p-3 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white focus:ring-2 focus:ring-medical-blue focus:outline-none"
+                    className="w-full text-xs p-3 bg-slate-50 dark:bg-[#202B3C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white focus:ring-2 focus:ring-emerald-600 focus:outline-none"
                   />
                 </div>
 
@@ -205,14 +205,14 @@ export const ContactPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssessme
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                     placeholder="Describe your inquiry, practice needs, or questions regarding CareNova..."
-                    className="w-full text-xs p-3 bg-slate-50 dark:bg-[#15233C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white focus:ring-2 focus:ring-medical-blue focus:outline-none"
+                    className="w-full text-xs p-3 bg-slate-50 dark:bg-[#202B3C] border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white focus:ring-2 focus:ring-emerald-600 focus:outline-none"
                   />
                 </div>
 
                 <div className="pt-2">
                   <button
                     type="submit"
-                    className="w-full py-3.5 px-4 bg-[#1769AA] hover:bg-[#102A43] active:bg-[#0B1320] text-white text-xs font-bold rounded-xl shadow-md shadow-blue-600/20 hover:shadow-lg transition-all flex items-center justify-center gap-2 cursor-pointer"
+                    className="w-full py-3.5 px-4 bg-[#0F9F80] hover:bg-[#172033] active:bg-[#101827] text-white text-xs font-bold rounded-xl shadow-md shadow-emerald-600/20 hover:shadow-lg transition-all flex items-center justify-center gap-2 cursor-pointer"
                   >
                     <Send className="w-3.5 h-3.5" />
                     <span>Send Message to Clinical Relations</span>

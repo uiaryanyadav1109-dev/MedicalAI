@@ -78,8 +78,8 @@ export const DocumentPanel: React.FC<DocumentPanelProps> = ({
         );
       case 'processing':
         return (
-          <span className="inline-flex items-center gap-1 text-[11px] font-medium text-blue-700 bg-blue-50 px-2 py-0.5 rounded-md border border-blue-200 animate-pulse">
-            <Clock className="w-3 h-3 text-blue-600 animate-spin" />
+          <span className="inline-flex items-center gap-1 text-[11px] font-medium text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-md border border-emerald-200 animate-pulse">
+            <Clock className="w-3 h-3 text-emerald-600 animate-spin" />
             Processing...
           </span>
         );
@@ -112,7 +112,7 @@ export const DocumentPanel: React.FC<DocumentPanelProps> = ({
         {/* Drawer Header */}
         <div className="p-4 border-b border-slate-200 flex items-center justify-between bg-slate-50/70">
           <div className="flex items-center gap-2">
-            <Layers className="w-4 h-4 text-blue-600" />
+            <Layers className="w-4 h-4 text-emerald-600" />
             <h2 className="font-bold text-sm text-slate-900">
               Document Management ({documents.length})
             </h2>
@@ -139,7 +139,7 @@ export const DocumentPanel: React.FC<DocumentPanelProps> = ({
           <button
             onClick={() => fileInputRef.current?.click()}
             disabled={isProcessing}
-            className="w-full flex items-center justify-center gap-2 py-2 px-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold shadow-xs transition-colors disabled:bg-slate-300"
+            className="w-full flex items-center justify-center gap-2 py-2 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold shadow-xs transition-colors disabled:bg-slate-300"
           >
             <Upload className="w-3.5 h-3.5" />
             <span>Upload New Documents</span>
@@ -151,7 +151,7 @@ export const DocumentPanel: React.FC<DocumentPanelProps> = ({
                 onClose();
                 onOpenCompare();
               }}
-              className="w-full flex items-center justify-center gap-2 py-2 px-3 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 text-xs font-semibold shadow-2xs transition-colors"
+              className="w-full flex items-center justify-center gap-2 py-2 px-3 rounded-xl bg-violet-50 hover:bg-violet-100 text-violet-700 border border-violet-200 text-xs font-semibold shadow-2xs transition-colors"
             >
               <GitCompare className="w-3.5 h-3.5" />
               <span>Launch Document Comparison Mode</span>
@@ -166,7 +166,7 @@ export const DocumentPanel: React.FC<DocumentPanelProps> = ({
               value={searchDocQuery}
               onChange={(e) => setSearchDocQuery(e.target.value)}
               placeholder="Search in uploaded documents..."
-              className="w-full pl-8 pr-3 py-1.5 text-xs rounded-lg bg-slate-50 border border-slate-200 text-slate-900 placeholder:text-slate-400 focus:outline-none focus:border-blue-600"
+              className="w-full pl-8 pr-3 py-1.5 text-xs rounded-lg bg-slate-50 border border-slate-200 text-slate-900 placeholder:text-slate-400 focus:outline-none focus:border-emerald-600"
             />
           </div>
         </div>
@@ -184,12 +184,12 @@ export const DocumentPanel: React.FC<DocumentPanelProps> = ({
             filteredDocs.map((doc) => (
               <div
                 key={doc.id}
-                className="p-3 rounded-xl border border-slate-200/90 bg-white hover:border-blue-300 transition-all shadow-2xs space-y-2"
+                className="p-3 rounded-xl border border-slate-200/90 bg-white hover:border-emerald-300 transition-all shadow-2xs space-y-2"
               >
                 {/* File Header */}
                 <div className="flex items-start justify-between gap-2">
                   <div className="flex items-center gap-2 min-w-0">
-                    <span className="p-2 rounded-lg bg-blue-50 text-blue-600 flex-shrink-0">
+                    <span className="p-2 rounded-lg bg-emerald-50 text-emerald-600 flex-shrink-0">
                       <FileText className="w-4 h-4" />
                     </span>
                     <div className="min-w-0">
@@ -226,7 +226,7 @@ export const DocumentPanel: React.FC<DocumentPanelProps> = ({
                   <div className="flex items-center gap-1">
                     <button
                       onClick={() => setSelectedDocForPreview(doc)}
-                      className="p-1.5 rounded-md text-slate-600 hover:text-blue-600 hover:bg-blue-50 text-xs transition-colors flex items-center gap-1"
+                      className="p-1.5 rounded-md text-slate-600 hover:text-emerald-600 hover:bg-emerald-50 text-xs transition-colors flex items-center gap-1"
                       title="Preview Extracted Content"
                     >
                       <Eye className="w-3.5 h-3.5" />
@@ -267,7 +267,7 @@ export const DocumentPanel: React.FC<DocumentPanelProps> = ({
           <div className="bg-white rounded-2xl shadow-2xl max-w-2xl w-full max-h-[85vh] flex flex-col border border-slate-200 overflow-hidden">
             <div className="p-4 border-b border-slate-200 flex items-center justify-between bg-slate-50">
               <div className="flex items-center gap-2">
-                <FileText className="w-4 h-4 text-blue-600" />
+                <FileText className="w-4 h-4 text-emerald-600" />
                 <h3 className="font-bold text-sm text-slate-900 truncate">
                   {selectedDocForPreview.filename} (Extracted Text & Tables)
                 </h3>
@@ -290,7 +290,7 @@ export const DocumentPanel: React.FC<DocumentPanelProps> = ({
               </span>
               <button
                 onClick={() => setSelectedDocForPreview(null)}
-                className="px-3 py-1.5 bg-blue-600 text-white rounded-lg font-medium hover:bg-blue-700"
+                className="px-3 py-1.5 bg-emerald-600 text-white rounded-lg font-medium hover:bg-emerald-700"
               >
                 Close Preview
               </button>

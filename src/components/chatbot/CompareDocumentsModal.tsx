@@ -67,7 +67,7 @@ export const CompareDocumentsModal: React.FC<CompareDocumentsModalProps> = ({
         );
       default:
         return (
-          <span className="inline-flex items-center gap-1 text-[11px] font-medium text-blue-700 bg-blue-50 px-2 py-0.5 rounded">
+          <span className="inline-flex items-center gap-1 text-[11px] font-medium text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded">
             Reported
           </span>
         );
@@ -100,7 +100,7 @@ export const CompareDocumentsModal: React.FC<CompareDocumentsModalProps> = ({
         {/* Modal Header */}
         <div className="p-4 border-b border-slate-200 flex items-center justify-between bg-slate-50">
           <div className="flex items-center gap-2">
-            <GitCompare className="w-5 h-5 text-indigo-600" />
+            <GitCompare className="w-5 h-5 text-violet-600" />
             <h3 className="font-bold text-base text-slate-900">
               Multi-Document Clinical Comparison Mode
             </h3>
@@ -122,7 +122,7 @@ export const CompareDocumentsModal: React.FC<CompareDocumentsModalProps> = ({
             <select
               value={doc1Id}
               onChange={(e) => setDoc1Id(e.target.value)}
-              className="w-full text-xs p-2.5 rounded-lg border border-slate-200 bg-slate-50 text-slate-900 focus:outline-none focus:border-indigo-600"
+              className="w-full text-xs p-2.5 rounded-lg border border-slate-200 bg-slate-50 text-slate-900 focus:outline-none focus:border-violet-600"
             >
               {documents.map((d) => (
                 <option key={d.id} value={d.id}>
@@ -139,7 +139,7 @@ export const CompareDocumentsModal: React.FC<CompareDocumentsModalProps> = ({
             <select
               value={doc2Id}
               onChange={(e) => setDoc2Id(e.target.value)}
-              className="w-full text-xs p-2.5 rounded-lg border border-slate-200 bg-slate-50 text-slate-900 focus:outline-none focus:border-indigo-600"
+              className="w-full text-xs p-2.5 rounded-lg border border-slate-200 bg-slate-50 text-slate-900 focus:outline-none focus:border-violet-600"
             >
               {documents.map((d) => (
                 <option key={d.id} value={d.id}>
@@ -158,7 +158,7 @@ export const CompareDocumentsModal: React.FC<CompareDocumentsModalProps> = ({
           <button
             onClick={handleRunComparison}
             disabled={!doc1Id || !doc2Id}
-            className="px-4 py-2 bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl text-xs font-semibold flex items-center gap-1.5 shadow-xs transition-colors disabled:bg-slate-300"
+            className="px-4 py-2 bg-violet-600 hover:bg-violet-700 text-white rounded-xl text-xs font-semibold flex items-center gap-1.5 shadow-xs transition-colors disabled:bg-slate-300"
           >
             <Sparkles className="w-3.5 h-3.5" />
             <span>Generate Comparison</span>
@@ -209,12 +209,12 @@ export const CompareDocumentsModal: React.FC<CompareDocumentsModalProps> = ({
               </div>
 
               {/* Differential Clinical Summary */}
-              <div className="p-3.5 rounded-xl bg-indigo-50/70 border border-indigo-200/80 space-y-1.5 text-xs">
-                <div className="font-bold text-indigo-900 flex items-center gap-1.5">
-                  <Sparkles className="w-3.5 h-3.5 text-indigo-600" />
+              <div className="p-3.5 rounded-xl bg-violet-50/70 border border-violet-200/80 space-y-1.5 text-xs">
+                <div className="font-bold text-violet-900 flex items-center gap-1.5">
+                  <Sparkles className="w-3.5 h-3.5 text-violet-600" />
                   Clinical Differential Summary
                 </div>
-                <p className="text-indigo-950 leading-relaxed">
+                <p className="text-violet-950 leading-relaxed">
                   {comparisonResult.clinicalSummary}
                 </p>
               </div>
@@ -234,7 +234,7 @@ export const CompareDocumentsModal: React.FC<CompareDocumentsModalProps> = ({
           {comparisonResult && (
             <button
               onClick={handleSendToChat}
-              className="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-semibold flex items-center gap-1.5 shadow-xs transition-colors"
+              className="px-4 py-2 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-semibold flex items-center gap-1.5 shadow-xs transition-colors"
             >
               <MessageSquare className="w-3.5 h-3.5" />
               <span>Insert Comparison into Active Chat</span>

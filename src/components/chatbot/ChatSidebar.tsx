@@ -126,7 +126,7 @@ export const ChatSidebar: React.FC<ChatSidebarProps> = ({
                 onClick={() => onSelectConversation(conv.id)}
                 className={`group relative flex items-center justify-between px-3 py-2 rounded-xl text-xs cursor-pointer transition-all ${
                   isActive
-                    ? 'bg-blue-600 text-white font-medium shadow-2xs'
+                    ? 'bg-emerald-600 text-white font-medium shadow-2xs'
                     : 'text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white'
                 }`}
               >
@@ -146,7 +146,7 @@ export const ChatSidebar: React.FC<ChatSidebarProps> = ({
                         type="text"
                         value={editTitle}
                         onChange={(e) => setEditTitle(e.target.value)}
-                        className="w-full px-1.5 py-0.5 text-xs rounded bg-white text-slate-900 border border-blue-400 focus:outline-none"
+                        className="w-full px-1.5 py-0.5 text-xs rounded bg-white text-slate-900 border border-emerald-400 focus:outline-none"
                         autoFocus
                       />
                       <button
@@ -182,7 +182,7 @@ export const ChatSidebar: React.FC<ChatSidebarProps> = ({
                       title={conv.isPinned ? 'Unpin' : 'Pin to top'}
                       className={`p-1 rounded-md transition-colors ${
                         isActive
-                          ? 'text-white/80 hover:text-white hover:bg-blue-700'
+                          ? 'text-white/80 hover:text-white hover:bg-emerald-700'
                           : 'text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700'
                       }`}
                     >
@@ -194,7 +194,7 @@ export const ChatSidebar: React.FC<ChatSidebarProps> = ({
                       title="Rename"
                       className={`p-1 rounded-md transition-colors ${
                         isActive
-                          ? 'text-white/80 hover:text-white hover:bg-blue-700'
+                          ? 'text-white/80 hover:text-white hover:bg-emerald-700'
                           : 'text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700'
                       }`}
                     >
@@ -206,7 +206,7 @@ export const ChatSidebar: React.FC<ChatSidebarProps> = ({
                       title="Delete chat"
                       className={`p-1 rounded-md transition-colors ${
                         isActive
-                          ? 'text-white/80 hover:text-white hover:bg-blue-700'
+                          ? 'text-white/80 hover:text-white hover:bg-emerald-700'
                           : 'text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 hover:bg-slate-200 dark:hover:bg-slate-700'
                       }`}
                     >
@@ -241,7 +241,7 @@ export const ChatSidebar: React.FC<ChatSidebarProps> = ({
         {/* Header / Brand & Close for Mobile */}
         <div className="p-3.5 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
           <div className="flex items-center gap-2">
-            <div className="w-7 h-7 rounded-lg bg-blue-600 text-white flex items-center justify-center shadow-xs">
+            <div className="w-7 h-7 rounded-lg bg-emerald-600 text-white flex items-center justify-center shadow-xs">
               <Sparkles className="w-4 h-4" />
             </div>
             <div>
@@ -266,7 +266,7 @@ export const ChatSidebar: React.FC<ChatSidebarProps> = ({
         <div className="p-3">
           <button
             onClick={onNewChat}
-            className="w-full flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold shadow-xs transition-colors cursor-pointer"
+            className="w-full flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold shadow-xs transition-colors cursor-pointer"
           >
             <Plus className="w-4 h-4" />
             <span>New Medical Consultation</span>
@@ -282,7 +282,7 @@ export const ChatSidebar: React.FC<ChatSidebarProps> = ({
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search consultations..."
-              className="w-full pl-8 pr-3 py-1.5 text-xs rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/80 dark:border-slate-700/80 text-slate-900 dark:text-slate-100 placeholder-slate-400 focus:outline-none focus:border-blue-500"
+              className="w-full pl-8 pr-3 py-1.5 text-xs rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/80 dark:border-slate-700/80 text-slate-900 dark:text-slate-100 placeholder-slate-400 focus:outline-none focus:border-emerald-500"
             />
             {searchQuery && (
               <button

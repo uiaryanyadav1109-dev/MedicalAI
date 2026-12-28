@@ -152,7 +152,7 @@ export const DoctorHeader: React.FC<DoctorHeaderProps> = ({
           {/* Scan Patient QR / Request Access Button */}
           <button
             onClick={() => setIsQrModalOpen(true)}
-            className="px-2.5 sm:px-3 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold flex items-center gap-1.5 shadow-xs transition-colors cursor-pointer"
+            className="px-2.5 sm:px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold flex items-center gap-1.5 shadow-xs transition-colors cursor-pointer"
             title="Scan or enter Patient QR code to request authorized records access"
           >
             <QrCode className="w-3.5 h-3.5" />

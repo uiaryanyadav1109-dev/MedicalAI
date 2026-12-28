@@ -870,7 +870,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
               <div className="text-xs uppercase tracking-wider font-semibold text-slate-500 dark:text-slate-400 mb-1">
                 Assigned Medical Identifier
               </div>
-              <div className="text-2xl font-mono font-extrabold text-blue-600 dark:text-blue-400 tracking-wider">
+              <div className="text-2xl font-mono font-extrabold text-emerald-600 dark:text-emerald-400 tracking-wider">
                 {createdPatientId}
               </div>
               <div className="text-xs text-slate-500 dark:text-slate-500 mt-1">
@@ -887,7 +887,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
               </div>
 
               <div className="p-3.5 rounded-lg bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-800">
-                <Heart className="w-4 h-4 text-blue-500 mb-1.5" />
+                <Heart className="w-4 h-4 text-emerald-500 mb-1.5" />
                 <div className="text-xs font-semibold text-slate-800 dark:text-slate-200">Medical Passport</div>
                 <div className="text-[11px] text-slate-500 dark:text-slate-400">Blood group {bloodGroup} recorded</div>
               </div>
@@ -902,7 +902,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
             {/* Dashboard Redirect CTA */}
             <button
               onClick={() => onNavigate('/dashboard')}
-              className="w-full sm:w-auto px-8 py-3.5 bg-blue-600 hover:bg-blue-700 active:bg-blue-800 text-white font-semibold rounded-xl shadow-xs hover:shadow transition-all flex items-center justify-center gap-2 mx-auto cursor-pointer"
+              className="w-full sm:w-auto px-8 py-3.5 bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 text-white font-semibold rounded-xl shadow-xs hover:shadow transition-all flex items-center justify-center gap-2 mx-auto cursor-pointer"
             >
               <span>Go to Dashboard</span>
               <ArrowRight className="w-4 h-4" />
@@ -929,11 +929,11 @@ export const SignupPage: React.FC<SignupPageProps> = ({
             onClick={() => setSelectedRole('patient')}
             className={`flex-1 py-2.5 px-4 rounded-xl text-xs font-bold transition-all flex items-center justify-center gap-2 cursor-pointer ${
               selectedRole === 'patient'
-                ? 'bg-white dark:bg-[#1769AA] text-[#102A43] dark:text-white shadow-xs'
+                ? 'bg-white dark:bg-[#0F9F80] text-[#172033] dark:text-white shadow-xs'
                 : 'text-slate-500 hover:text-slate-900 dark:hover:text-white'
             }`}
           >
-            <User className="w-4 h-4 text-blue-600 dark:text-white" />
+            <User className="w-4 h-4 text-emerald-600 dark:text-white" />
             <span>Patient Onboarding</span>
           </button>
           <button
@@ -941,7 +941,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
             onClick={() => setSelectedRole('doctor')}
             className={`flex-1 py-2.5 px-4 rounded-xl text-xs font-bold transition-all flex items-center justify-center gap-2 cursor-pointer ${
               selectedRole === 'doctor'
-                ? 'bg-white dark:bg-[#16865C] text-[#102A43] dark:text-white shadow-xs'
+                ? 'bg-white dark:bg-[#16865C] text-[#172033] dark:text-white shadow-xs'
                 : 'text-slate-500 hover:text-slate-900 dark:hover:text-white'
             }`}
           >
@@ -962,7 +962,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
         <div className="mb-6 sm:mb-8 text-center sm:text-left flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-5">
           <div>
             <div className="flex items-center gap-2 justify-center sm:justify-start mb-1">
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300">
+              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300">
                 <ShieldCheck className="w-3.5 h-3.5" />
                 Patient Account Onboarding
               </span>
@@ -979,7 +979,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
             <span>Step <strong className="text-slate-900 dark:text-slate-200">{currentStep}</strong> of 11</span>
             <div className="w-32 bg-slate-200 dark:bg-slate-800 h-1.5 rounded-full overflow-hidden mt-1.5">
               <div
-                className="bg-blue-600 h-full transition-all duration-300 ease-out"
+                className="bg-emerald-600 h-full transition-all duration-300 ease-out"
                 style={{ width: `${(currentStep / 11) * 100}%` }}
               />
             </div>
@@ -987,11 +987,11 @@ export const SignupPage: React.FC<SignupPageProps> = ({
         </div>
 
         {/* Stepper Navigation Bar - strictly contained inside card */}
-        <div className="mb-8 bg-white dark:bg-[#0E1A2D] rounded-2xl p-4 border border-slate-200 dark:border-[#1E2E47] shadow-xs">
+        <div className="mb-8 bg-white dark:bg-[#171F30] rounded-2xl p-4 border border-slate-200 dark:border-[#283548] shadow-xs">
           {/* Phase Badge & Summary matching Doctor Stepper */}
           <div className="flex items-center justify-between pb-3 mb-3 border-b border-slate-100 dark:border-slate-800 text-xs">
             <div className="flex items-center gap-2">
-              <span className="px-2.5 py-0.5 rounded-md font-semibold text-[11px] bg-blue-50 dark:bg-blue-950/60 text-[#1769AA] dark:text-blue-300 border border-blue-200/60 dark:border-blue-900/40">
+              <span className="px-2.5 py-0.5 rounded-md font-semibold text-[11px] bg-emerald-50 dark:bg-emerald-950/60 text-[#0F9F80] dark:text-emerald-300 border border-emerald-200/60 dark:border-emerald-900/40">
                 Phase {currentStep <= 4 ? '1 of 4' : currentStep <= 7 ? '2 of 4' : currentStep <= 9 ? '3 of 4' : '4 of 4'}
               </span>
               <span className="font-semibold text-slate-800 dark:text-slate-200">
@@ -1032,21 +1032,21 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                   disabled={step.id > currentStep}
                   className={`flex flex-col items-center justify-center p-2 rounded-xl text-center transition-all shrink-0 min-w-[70px] sm:min-w-0 sm:w-full cursor-pointer ${
                     isCurrent
-                      ? 'bg-blue-50/80 dark:bg-blue-950/60 border border-blue-300 dark:border-blue-700 text-[#1769AA] dark:text-[#38BDF8] font-bold shadow-2xs'
+                      ? 'bg-emerald-50/80 dark:bg-emerald-950/60 border border-emerald-300 dark:border-emerald-700 text-[#0F9F80] dark:text-[#19C7A0] font-bold shadow-2xs'
                       : isPassed
-                      ? 'bg-transparent hover:bg-slate-50 dark:hover:bg-slate-800/40 text-blue-600 dark:text-blue-400 cursor-pointer'
+                      ? 'bg-transparent hover:bg-slate-50 dark:hover:bg-slate-800/40 text-emerald-600 dark:text-emerald-400 cursor-pointer'
                       : 'bg-transparent text-slate-300 dark:text-slate-600 cursor-not-allowed opacity-50'
                   }`}
                   title={step.label}
                 >
                   <div className="w-7 h-7 rounded-lg flex items-center justify-center mb-1 text-xs">
                     {isPassed ? (
-                      <CheckCircle2 className="w-4 h-4 text-blue-600 dark:text-blue-400" />
+                      <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
                     ) : (
-                      <Icon className={`w-4 h-4 ${isCurrent ? 'text-[#1769AA] dark:text-[#38BDF8]' : isPassed ? 'text-blue-600 dark:text-blue-400' : 'text-slate-300 dark:text-slate-600'}`} />
+                      <Icon className={`w-4 h-4 ${isCurrent ? 'text-[#0F9F80] dark:text-[#19C7A0]' : isPassed ? 'text-emerald-600 dark:text-emerald-400' : 'text-slate-300 dark:text-slate-600'}`} />
                     )}
                   </div>
-                  <span className={`text-[11px] truncate w-full ${isCurrent ? 'font-bold text-[#1769AA] dark:text-[#38BDF8]' : isPassed ? 'font-medium text-slate-700 dark:text-slate-300' : 'text-slate-400 dark:text-slate-500'}`}>
+                  <span className={`text-[11px] truncate w-full ${isCurrent ? 'font-bold text-[#0F9F80] dark:text-[#19C7A0]' : isPassed ? 'font-medium text-slate-700 dark:text-slate-300' : 'text-slate-400 dark:text-slate-500'}`}>
                     {step.title}
                   </span>
                 </button>
@@ -1113,7 +1113,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                       value={firstName}
                       onChange={(e) => setFirstName(e.target.value)}
                       placeholder="e.g. Aryan"
-                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                     />
                     {stepErrors.firstName && (
                       <p className="text-xs text-red-500 mt-1">{stepErrors.firstName}</p>
@@ -1129,7 +1129,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                       value={middleName}
                       onChange={(e) => setMiddleName(e.target.value)}
                       placeholder="e.g. Kumar"
-                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                     />
                   </div>
 
@@ -1142,7 +1142,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                       value={lastName}
                       onChange={(e) => setLastName(e.target.value)}
                       placeholder="e.g. Yadav"
-                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                     />
                     {stepErrors.lastName && (
                       <p className="text-xs text-red-500 mt-1">{stepErrors.lastName}</p>
@@ -1168,7 +1168,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
                         placeholder="you@domain.com"
-                        className="w-full pl-9 pr-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                        className="w-full pl-9 pr-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                       />
                     </div>
                     {stepErrors.email && (
@@ -1190,7 +1190,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                           if (!primaryPhone) setPrimaryPhone(e.target.value);
                         }}
                         placeholder="+91 98765 43210"
-                        className="w-full pl-9 pr-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                        className="w-full pl-9 pr-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                       />
                     </div>
                     {stepErrors.phone && (
@@ -1212,7 +1212,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                         value={password}
                         onChange={(e) => setPassword(e.target.value)}
                         placeholder="Create strong password"
-                        className="w-full pl-9 pr-10 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                        className="w-full pl-9 pr-10 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                       />
                       <button
                         type="button"
@@ -1239,7 +1239,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                         value={confirmPassword}
                         onChange={(e) => setConfirmPassword(e.target.value)}
                         placeholder="Re-enter password"
-                        className="w-full pl-9 pr-10 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                        className="w-full pl-9 pr-10 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                       />
                       <button
                         type="button"
@@ -1380,7 +1380,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                       Date of Birth <span className="text-red-500">*</span>
                     </label>
                     {calculatedAge !== null && (
-                      <span className="text-xs font-bold text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/60 px-2 py-0.5 rounded-full">
+                      <span className="text-xs font-bold text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 px-2 py-0.5 rounded-full">
                         Age: {calculatedAge} years
                       </span>
                     )}
@@ -1390,7 +1390,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                     value={dateOfBirth}
                     max={new Date().toISOString().split('T')[0]}
                     onChange={(e) => setDateOfBirth(e.target.value)}
-                    className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                    className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                   />
                   {stepErrors.dateOfBirth && (
                     <p className="text-xs text-red-500 mt-1">{stepErrors.dateOfBirth}</p>
@@ -1404,7 +1404,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                   <select
                     value={gender}
                     onChange={(e) => setGender(e.target.value)}
-                    className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                    className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                   >
                     {GENDER_OPTIONS.map((opt) => (
                       <option key={opt} value={opt}>
@@ -1429,7 +1429,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                     value={preferredName}
                     onChange={(e) => setPreferredName(e.target.value)}
                     placeholder={firstName || 'e.g. Aryan'}
-                    className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                    className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                   />
                 </div>
 
@@ -1440,7 +1440,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                   <select
                     value={preferredLanguage}
                     onChange={(e) => setPreferredLanguage(e.target.value)}
-                    className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                    className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                   >
                     {SUPPORTED_LANGUAGES.map((lang) => (
                       <option key={lang.code} value={lang.name}>
@@ -1467,7 +1467,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                           handleCountryChange(val);
                         }
                       }}
-                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                     >
                       <optgroup label="Popular Countries">
                         {POPULAR_COUNTRIES.map((cntry) => (
@@ -1496,7 +1496,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                       value={nationality}
                       onChange={(e) => setNationality(e.target.value)}
                       placeholder="e.g. Indian"
-                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                     />
                     <datalist id="nationality-options">
                       {COMMON_NATIONALITIES.map((nat) => (
@@ -1534,7 +1534,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                     value={primaryPhone}
                     onChange={(e) => setPrimaryPhone(e.target.value)}
                     placeholder="+91 98765 43210"
-                    className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                    className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                   />
                   {stepErrors.primaryPhone && (
                     <p className="text-xs text-red-500 mt-1">{stepErrors.primaryPhone}</p>
@@ -1550,7 +1550,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                     value={alternatePhone}
                     onChange={(e) => setAlternatePhone(e.target.value)}
                     placeholder="Optional alternate"
-                    className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                    className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                   />
                 </div>
 
@@ -1561,7 +1561,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                   <select
                     value={preferredContactMethod}
                     onChange={(e) => setPreferredContactMethod(e.target.value as any)}
-                    className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                    className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                   >
                     {CONTACT_METHODS.map((method) => (
                       <option key={method} value={method}>
@@ -1587,7 +1587,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                       value={addressLine1}
                       onChange={(e) => setAddressLine1(e.target.value)}
                       placeholder="Apartment, Street address"
-                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                     />
                   </div>
 
@@ -1600,7 +1600,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                       value={addressLine2}
                       onChange={(e) => setAddressLine2(e.target.value)}
                       placeholder="Suite, Landmark, Building name"
-                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                     />
                   </div>
 
@@ -1615,7 +1615,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                       <select
                         value={addressCountry}
                         onChange={(e) => handleCountryChange(e.target.value)}
-                        className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                        className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                       >
                         <optgroup label="Popular Countries">
                           {POPULAR_COUNTRIES.map((cntry) => (
@@ -1647,7 +1647,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                               setStateName('');
                               setCity('');
                             }}
-                            className="text-[11px] text-blue-600 dark:text-blue-400 hover:underline cursor-pointer shrink-0"
+                            className="text-[11px] text-emerald-600 dark:text-emerald-400 hover:underline cursor-pointer shrink-0"
                           >
                             Clear
                           </button>
@@ -1658,7 +1658,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                           <select
                             value={stateName}
                             onChange={(e) => handleStateChange(e.target.value)}
-                            className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                            className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                           >
                             <option value="">Select {countryFieldConfig.stateLabel}</option>
                             {availableStates.map((st) => (
@@ -1675,7 +1675,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                               value={stateName}
                               onChange={(e) => setStateName(e.target.value)}
                               placeholder={`Enter ${countryFieldConfig.stateLabel}`}
-                              className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                              className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                             />
                             {availableStates.length > 0 && (
                               <button
@@ -1684,7 +1684,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                                   setIsCustomState(false);
                                   setStateName('');
                                 }}
-                                className="absolute right-2 top-2.5 text-[10px] text-blue-600 dark:text-blue-400 hover:underline cursor-pointer"
+                                className="absolute right-2 top-2.5 text-[10px] text-emerald-600 dark:text-emerald-400 hover:underline cursor-pointer"
                               >
                                 List
                               </button>
@@ -1704,7 +1704,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                           <button
                             type="button"
                             onClick={() => setCity('')}
-                            className="text-[11px] text-blue-600 dark:text-blue-400 hover:underline cursor-pointer shrink-0"
+                            className="text-[11px] text-emerald-600 dark:text-emerald-400 hover:underline cursor-pointer shrink-0"
                           >
                             Clear
                           </button>
@@ -1715,7 +1715,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                           <select
                             value={city}
                             onChange={(e) => handleCityChange(e.target.value)}
-                            className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                            className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                           >
                             <option value="">
                               {stateName
@@ -1737,7 +1737,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                               value={city}
                               onChange={(e) => setCity(e.target.value)}
                               placeholder={countryFieldConfig.districtPlaceholder}
-                              className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                              className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                             />
                             {availableDistrictOptions.length > 0 && (
                               <button
@@ -1746,7 +1746,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                                   setIsCustomCity(false);
                                   setCity('');
                                 }}
-                                className="absolute right-2 top-2.5 text-[10px] text-blue-600 dark:text-blue-400 hover:underline cursor-pointer"
+                                className="absolute right-2 top-2.5 text-[10px] text-emerald-600 dark:text-emerald-400 hover:underline cursor-pointer"
                               >
                                 List
                               </button>
@@ -1774,7 +1774,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                         onChange={(e) => setPostalCode(e.target.value)}
                         placeholder={countryFieldConfig.postalCodePlaceholder}
                         maxLength={12}
-                        className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                        className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                       />
                     </div>
                   </div>
@@ -1824,7 +1824,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                           {contact.name ? contact.name : `Emergency Contact ${idx + 1}`}
                         </h4>
                         {contact.isPrimary && (
-                          <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-blue-100 dark:bg-blue-900/50 text-blue-700 dark:text-blue-300">
+                          <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 dark:bg-emerald-900/50 text-emerald-700 dark:text-emerald-300">
                             Primary Contact
                           </span>
                         )}
@@ -1852,7 +1852,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                           value={contact.name}
                           onChange={(e) => updateEmergencyContactField(idx, 'name', e.target.value)}
                           placeholder="e.g. Sunita Yadav"
-                          className="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                          className="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                         />
                         {stepErrors[`c_name_${idx}`] && (
                           <p className="text-[11px] text-red-500 mt-1">{stepErrors[`c_name_${idx}`]}</p>
@@ -1866,7 +1866,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                         <select
                           value={contact.relationship}
                           onChange={(e) => updateEmergencyContactField(idx, 'relationship', e.target.value)}
-                          className="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                          className="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                         >
                           <option value="Parent">Parent</option>
                           <option value="Mother">Mother</option>
@@ -1891,7 +1891,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                           value={contact.phone}
                           onChange={(e) => updateEmergencyContactField(idx, 'phone', e.target.value)}
                           placeholder="+91 98765 00000"
-                          className="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                          className="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                         />
                         {stepErrors[`c_phone_${idx}`] && (
                           <p className="text-[11px] text-red-500 mt-1">{stepErrors[`c_phone_${idx}`]}</p>
@@ -1909,7 +1909,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                           value={contact.email || ''}
                           onChange={(e) => updateEmergencyContactField(idx, 'email', e.target.value)}
                           placeholder="contact@family.net"
-                          className="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                          className="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                         />
                       </div>
 
@@ -1919,7 +1919,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                             type="checkbox"
                             checked={contact.isPrimary}
                             onChange={(e) => updateEmergencyContactField(idx, 'isPrimary', e.target.checked)}
-                            className="w-4 h-4 text-blue-600 rounded border-slate-300 focus:ring-blue-500"
+                            className="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500"
                           />
                           <span>Primary Emergency Contact</span>
                         </label>
@@ -1943,7 +1943,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
               <button
                 type="button"
                 onClick={addEmergencyContact}
-                className="w-full py-2.5 px-4 rounded-xl border border-dashed border-slate-300 dark:border-slate-700 hover:border-blue-500 hover:bg-blue-50/50 dark:hover:bg-blue-950/20 text-blue-600 dark:text-blue-400 font-semibold text-xs flex items-center justify-center gap-2 cursor-pointer transition-colors"
+                className="w-full py-2.5 px-4 rounded-xl border border-dashed border-slate-300 dark:border-slate-700 hover:border-emerald-500 hover:bg-emerald-50/50 dark:hover:bg-emerald-950/20 text-emerald-600 dark:text-emerald-400 font-semibold text-xs flex items-center justify-center gap-2 cursor-pointer transition-colors"
               >
                 <Plus className="w-4 h-4" />
                 <span>+ Add Another Emergency Contact</span>
@@ -1973,7 +1973,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                 <select
                   value={bloodGroup}
                   onChange={(e) => setBloodGroup(e.target.value)}
-                  className="w-full sm:max-w-xs px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600 font-mono font-bold"
+                  className="w-full sm:max-w-xs px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600 font-mono font-bold"
                 >
                   {BLOOD_GROUPS.map((bg) => (
                     <option key={bg} value={bg}>
@@ -1999,7 +1999,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                         onClick={() => toggleCondition(cond)}
                         className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer flex items-center gap-1.5 ${
                           isSelected
-                            ? 'bg-blue-600 text-white shadow-xs'
+                            ? 'bg-emerald-600 text-white shadow-xs'
                             : 'bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300'
                         }`}
                       >
@@ -2023,7 +2023,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                       }
                     }}
                     placeholder="Enter other chronic condition..."
-                    className="flex-1 px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                    className="flex-1 px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                   />
                   <button
                     type="button"
@@ -2095,7 +2095,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                         }}
                         className={`px-4 py-1.5 rounded-lg text-xs font-semibold cursor-pointer transition-all ${
                           hasAllergies === opt
-                            ? 'bg-blue-600 text-white shadow-xs'
+                            ? 'bg-emerald-600 text-white shadow-xs'
                             : 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700'
                         }`}
                       >
@@ -2136,7 +2136,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                               value={alg.allergen}
                               onChange={(e) => updateAllergyItem(idx, 'allergen', e.target.value)}
                               placeholder="e.g. Penicillin, Peanuts"
-                              className="w-full px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-blue-600"
+                              className="w-full px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-emerald-600"
                             />
                           </div>
 
@@ -2147,7 +2147,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                             <select
                               value={alg.category}
                               onChange={(e) => updateAllergyItem(idx, 'category', e.target.value as any)}
-                              className="w-full px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-blue-600"
+                              className="w-full px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-emerald-600"
                             >
                               <option value="Medication">Medication</option>
                               <option value="Food">Food</option>
@@ -2167,7 +2167,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                               value={alg.reaction}
                               onChange={(e) => updateAllergyItem(idx, 'reaction', e.target.value)}
                               placeholder="e.g. Hives, Swelling"
-                              className="w-full px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-blue-600"
+                              className="w-full px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-emerald-600"
                             />
                           </div>
 
@@ -2178,7 +2178,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                             <select
                               value={alg.severity}
                               onChange={(e) => updateAllergyItem(idx, 'severity', e.target.value as any)}
-                              className="w-full px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-blue-600"
+                              className="w-full px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-emerald-600"
                             >
                               <option value="Mild">Mild</option>
                               <option value="Moderate">Moderate</option>
@@ -2192,7 +2192,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                     <button
                       type="button"
                       onClick={addAllergyItem}
-                      className="text-xs font-semibold text-blue-600 hover:text-blue-700 flex items-center gap-1 cursor-pointer pt-1"
+                      className="text-xs font-semibold text-emerald-600 hover:text-emerald-700 flex items-center gap-1 cursor-pointer pt-1"
                     >
                       <Plus className="w-3.5 h-3.5" />
                       <span>+ Add Another Allergy</span>
@@ -2220,7 +2220,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                         }}
                         className={`px-4 py-1.5 rounded-lg text-xs font-semibold cursor-pointer transition-all ${
                           takingMedications === opt
-                            ? 'bg-blue-600 text-white shadow-xs'
+                            ? 'bg-emerald-600 text-white shadow-xs'
                             : 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700'
                         }`}
                       >
@@ -2261,7 +2261,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                               value={med.name}
                               onChange={(e) => updateMedicationItem(idx, 'name', e.target.value)}
                               placeholder="e.g. Metformin, Lisinopril"
-                              className="w-full px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-blue-600"
+                              className="w-full px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-emerald-600"
                             />
                           </div>
 
@@ -2274,7 +2274,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                               value={med.dosage}
                               onChange={(e) => updateMedicationItem(idx, 'dosage', e.target.value)}
                               placeholder="e.g. 500 mg"
-                              className="w-full px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-blue-600"
+                              className="w-full px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-emerald-600"
                             />
                           </div>
 
@@ -2287,7 +2287,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                               value={med.frequency}
                               onChange={(e) => updateMedicationItem(idx, 'frequency', e.target.value)}
                               placeholder="e.g. Once daily after dinner"
-                              className="w-full px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-blue-600"
+                              className="w-full px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-emerald-600"
                             />
                           </div>
 
@@ -2300,7 +2300,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                               value={med.reason || ''}
                               onChange={(e) => updateMedicationItem(idx, 'reason', e.target.value)}
                               placeholder="e.g. Blood sugar control"
-                              className="w-full px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-blue-600"
+                              className="w-full px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-emerald-600"
                             />
                           </div>
                         </div>
@@ -2310,7 +2310,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                     <button
                       type="button"
                       onClick={addMedicationItem}
-                      className="text-xs font-semibold text-blue-600 hover:text-blue-700 flex items-center gap-1 cursor-pointer pt-1"
+                      className="text-xs font-semibold text-emerald-600 hover:text-emerald-700 flex items-center gap-1 cursor-pointer pt-1"
                     >
                       <Plus className="w-3.5 h-3.5" />
                       <span>+ Add Another Medication</span>
@@ -2344,7 +2344,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                   <button
                     type="button"
                     onClick={addSurgeryItem}
-                    className="text-xs font-semibold text-blue-600 hover:text-blue-700 flex items-center gap-1 cursor-pointer"
+                    className="text-xs font-semibold text-emerald-600 hover:text-emerald-700 flex items-center gap-1 cursor-pointer"
                   >
                     <Plus className="w-3.5 h-3.5" />
                     <span>+ Add Surgery</span>
@@ -2381,7 +2381,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                               value={surg.procedure}
                               onChange={(e) => updateSurgeryItem(idx, 'procedure', e.target.value)}
                               placeholder="Procedure (e.g. Appendectomy)"
-                              className="w-full px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-blue-600"
+                              className="w-full px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-emerald-600"
                             />
                           </div>
                           <div>
@@ -2390,7 +2390,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                               value={surg.approximateDate}
                               onChange={(e) => updateSurgeryItem(idx, 'approximateDate', e.target.value)}
                               placeholder="Year / Date (e.g. 2021)"
-                              className="w-full px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-blue-600"
+                              className="w-full px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-emerald-600"
                             />
                           </div>
                           <div>
@@ -2399,7 +2399,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                               value={surg.hospitalOrDoctor || ''}
                               onChange={(e) => updateSurgeryItem(idx, 'hospitalOrDoctor', e.target.value)}
                               placeholder="Hospital / Surgeon"
-                              className="w-full px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-blue-600"
+                              className="w-full px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-emerald-600"
                             />
                           </div>
                         </div>
@@ -2430,7 +2430,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                         }}
                         className={`px-3 py-1.5 rounded-lg text-xs font-medium cursor-pointer transition-all ${
                           isSelected
-                            ? 'bg-blue-600 text-white'
+                            ? 'bg-emerald-600 text-white'
                             : 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200'
                         }`}
                       >
@@ -2454,7 +2454,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                   value={additionalNotes}
                   onChange={(e) => setAdditionalNotes(e.target.value)}
                   placeholder="e.g. Family history of glaucoma, previous adverse reaction to anesthesia, pacemaker implants..."
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                 />
               </div>
             </div>
@@ -2489,7 +2489,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                       value={providerName}
                       onChange={(e) => setProviderName(e.target.value)}
                       placeholder="e.g. Dr. Rajesh Sharma, MD"
-                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                     />
                   </div>
 
@@ -2502,7 +2502,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                       value={clinicHospital}
                       onChange={(e) => setClinicHospital(e.target.value)}
                       placeholder="e.g. Metro Specialty Hospital"
-                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                     />
                   </div>
                 </div>
@@ -2523,7 +2523,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                       value={pharmacyName}
                       onChange={(e) => setPharmacyName(e.target.value)}
                       placeholder="e.g. Apollo Pharmacy"
-                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                     />
                   </div>
 
@@ -2536,7 +2536,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                       value={pharmacyLocation}
                       onChange={(e) => setPharmacyLocation(e.target.value)}
                       placeholder="e.g. Main Street, Sector 4"
-                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                     />
                   </div>
 
@@ -2549,7 +2549,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                       value={pharmacyPhone}
                       onChange={(e) => setPharmacyPhone(e.target.value)}
                       placeholder="+91 22 2849 0000"
-                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                     />
                   </div>
                 </div>
@@ -2566,7 +2566,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                       type="checkbox"
                       checked={noInsurance}
                       onChange={(e) => setNoInsurance(e.target.checked)}
-                      className="w-4 h-4 text-blue-600 rounded border-slate-300 focus:ring-blue-500"
+                      className="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500"
                     />
                     <span>I don't have health insurance</span>
                   </label>
@@ -2583,7 +2583,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                         value={insuranceProvider}
                         onChange={(e) => setInsuranceProvider(e.target.value)}
                         placeholder="e.g. Star Health / Blue Cross"
-                        className="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                        className="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                       />
                     </div>
 
@@ -2596,7 +2596,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                         value={policyNumber}
                         onChange={(e) => setPolicyNumber(e.target.value)}
                         placeholder="e.g. SH-8492019"
-                        className="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                        className="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                       />
                     </div>
 
@@ -2609,7 +2609,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                         value={policyHolderName}
                         onChange={(e) => setPolicyHolderName(e.target.value)}
                         placeholder={firstName ? `${firstName} ${lastName}` : 'Self'}
-                        className="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                        className="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                       />
                     </div>
 
@@ -2620,7 +2620,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                       <select
                         value={relationshipToHolder}
                         onChange={(e) => setRelationshipToHolder(e.target.value)}
-                        className="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
+                        className="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
                       >
                         <option value="Self">Self</option>
                         <option value="Spouse">Spouse</option>
@@ -2664,7 +2664,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                       type="checkbox"
                       checked={emergencyNotifs}
                       onChange={(e) => setEmergencyNotifs(e.target.checked)}
-                      className="w-4 h-4 text-blue-600 rounded border-slate-300 focus:ring-blue-500 mt-0.5"
+                      className="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500 mt-0.5"
                     />
                     <div>
                       <span className="text-xs font-bold text-slate-800 dark:text-slate-200 block">
@@ -2681,7 +2681,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                       type="checkbox"
                       checked={reminderNotifs}
                       onChange={(e) => setReminderNotifs(e.target.checked)}
-                      className="w-4 h-4 text-blue-600 rounded border-slate-300 focus:ring-blue-500 mt-0.5"
+                      className="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500 mt-0.5"
                     />
                     <div>
                       <span className="text-xs font-bold text-slate-800 dark:text-slate-200 block">
@@ -2698,7 +2698,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                       type="checkbox"
                       checked={emailNotifs}
                       onChange={(e) => setEmailNotifs(e.target.checked)}
-                      className="w-4 h-4 text-blue-600 rounded border-slate-300 focus:ring-blue-500 mt-0.5"
+                      className="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500 mt-0.5"
                     />
                     <div>
                       <span className="text-xs font-bold text-slate-800 dark:text-slate-200 block">
@@ -2715,7 +2715,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                       type="checkbox"
                       checked={smsNotifs}
                       onChange={(e) => setSmsNotifs(e.target.checked)}
-                      className="w-4 h-4 text-blue-600 rounded border-slate-300 focus:ring-blue-500 mt-0.5"
+                      className="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500 mt-0.5"
                     />
                     <div>
                       <span className="text-xs font-bold text-slate-800 dark:text-slate-200 block">
@@ -2740,7 +2740,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                       type="checkbox"
                       checked={largerText}
                       onChange={(e) => setLargerText(e.target.checked)}
-                      className="w-4 h-4 text-blue-600 rounded border-slate-300 focus:ring-blue-500"
+                      className="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500"
                     />
                     <span className="text-xs font-semibold text-slate-800 dark:text-slate-200">
                       Enhanced Text Size (High Legibility)
@@ -2752,7 +2752,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                       type="checkbox"
                       checked={reducedMotion}
                       onChange={(e) => setReducedMotion(e.target.checked)}
-                      className="w-4 h-4 text-blue-600 rounded border-slate-300 focus:ring-blue-500"
+                      className="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500"
                     />
                     <span className="text-xs font-semibold text-slate-800 dark:text-slate-200">
                       Reduced Motion (Disable dynamic transitions)
@@ -2764,7 +2764,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                       type="checkbox"
                       checked={highContrast}
                       onChange={(e) => setHighContrast(e.target.checked)}
-                      className="w-4 h-4 text-blue-600 rounded border-slate-300 focus:ring-blue-500"
+                      className="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500"
                     />
                     <span className="text-xs font-semibold text-slate-800 dark:text-slate-200">
                       High Contrast Visual Rendering
@@ -2776,7 +2776,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                       type="checkbox"
                       checked={screenReaderOptimized}
                       onChange={(e) => setScreenReaderOptimized(e.target.checked)}
-                      className="w-4 h-4 text-blue-600 rounded border-slate-300 focus:ring-blue-500"
+                      className="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500"
                     />
                     <span className="text-xs font-semibold text-slate-800 dark:text-slate-200">
                       Screen Reader Accessible Mode
@@ -2810,7 +2810,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                       type="checkbox"
                       checked={agreeTerms}
                       onChange={(e) => setAgreeTerms(e.target.checked)}
-                      className="w-4 h-4 text-blue-600 rounded border-slate-300 focus:ring-blue-500 mt-0.5 shrink-0"
+                      className="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500 mt-0.5 shrink-0"
                     />
                     <div className="text-xs leading-relaxed text-slate-700 dark:text-slate-300">
                       <span>I agree to the </span>
@@ -2820,7 +2820,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                           e.stopPropagation();
                           onNavigate('/terms');
                         }}
-                        className="font-bold text-blue-600 hover:underline"
+                        className="font-bold text-emerald-600 hover:underline"
                       >
                         Terms of Service
                       </button>
@@ -2839,7 +2839,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                       type="checkbox"
                       checked={agreePrivacy}
                       onChange={(e) => setAgreePrivacy(e.target.checked)}
-                      className="w-4 h-4 text-blue-600 rounded border-slate-300 focus:ring-blue-500 mt-0.5 shrink-0"
+                      className="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500 mt-0.5 shrink-0"
                     />
                     <div className="text-xs leading-relaxed text-slate-700 dark:text-slate-300">
                       <span>I acknowledge the </span>
@@ -2849,7 +2849,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                           e.stopPropagation();
                           onNavigate('/privacy');
                         }}
-                        className="font-bold text-blue-600 hover:underline"
+                        className="font-bold text-emerald-600 hover:underline"
                       >
                         Privacy Policy
                       </button>
@@ -2868,7 +2868,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                       type="checkbox"
                       checked={agreeAiDisclaimer}
                       onChange={(e) => setAgreeAiDisclaimer(e.target.checked)}
-                      className="w-4 h-4 text-blue-600 rounded border-slate-300 focus:ring-blue-500 mt-0.5 shrink-0"
+                      className="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500 mt-0.5 shrink-0"
                     />
                     <div className="text-xs leading-relaxed text-slate-700 dark:text-slate-300">
                       <span>I understand that CareNova provides <strong>informational assistance and preliminary triage guidance</strong>, and does not replace professional medical diagnosis, emergency clinical judgment, or physician treatment. <span className="text-red-500 font-bold">* Required</span></span>
@@ -2886,7 +2886,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                       type="checkbox"
                       checked={agreeDataProcessing}
                       onChange={(e) => setAgreeDataProcessing(e.target.checked)}
-                      className="w-4 h-4 text-blue-600 rounded border-slate-300 focus:ring-blue-500 mt-0.5 shrink-0"
+                      className="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500 mt-0.5 shrink-0"
                     />
                     <div className="text-xs leading-relaxed text-slate-700 dark:text-slate-300">
                       <span>I understand how my symptom descriptions, diagnostic reports, and digital card credentials are processed securely within this healthcare portal. <span className="text-red-500 font-bold">* Required</span></span>
@@ -2935,13 +2935,13 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                 <div className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-800/30">
                   <div className="flex items-center justify-between mb-2">
                     <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1.5">
-                      <User className="w-3.5 h-3.5 text-blue-600" />
+                      <User className="w-3.5 h-3.5 text-emerald-600" />
                       <span>Account & Personal Information</span>
                     </h3>
                     <button
                       type="button"
                       onClick={() => jumpToStep(1)}
-                      className="text-xs font-semibold text-blue-600 hover:text-blue-700 flex items-center gap-1 cursor-pointer"
+                      className="text-xs font-semibold text-emerald-600 hover:text-emerald-700 flex items-center gap-1 cursor-pointer"
                     >
                       <Edit2 className="w-3 h-3" />
                       <span>Edit</span>
@@ -2971,13 +2971,13 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                 <div className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-800/30">
                   <div className="flex items-center justify-between mb-2">
                     <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1.5">
-                      <MapPin className="w-3.5 h-3.5 text-blue-600" />
+                      <MapPin className="w-3.5 h-3.5 text-emerald-600" />
                       <span>Contact & Address</span>
                     </h3>
                     <button
                       type="button"
                       onClick={() => jumpToStep(3)}
-                      className="text-xs font-semibold text-blue-600 hover:text-blue-700 flex items-center gap-1 cursor-pointer"
+                      className="text-xs font-semibold text-emerald-600 hover:text-emerald-700 flex items-center gap-1 cursor-pointer"
                     >
                       <Edit2 className="w-3 h-3" />
                       <span>Edit</span>
@@ -3009,7 +3009,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                     <button
                       type="button"
                       onClick={() => jumpToStep(4)}
-                      className="text-xs font-semibold text-blue-600 hover:text-blue-700 flex items-center gap-1 cursor-pointer"
+                      className="text-xs font-semibold text-emerald-600 hover:text-emerald-700 flex items-center gap-1 cursor-pointer"
                     >
                       <Edit2 className="w-3 h-3" />
                       <span>Edit</span>
@@ -3022,7 +3022,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                           <strong>{c.name}</strong> ({c.relationship}) — {c.phone}
                         </span>
                         {c.isPrimary && (
-                          <span className="text-[10px] bg-blue-100 dark:bg-blue-900/60 text-blue-700 dark:text-blue-300 px-1.5 py-0.5 rounded font-bold">
+                          <span className="text-[10px] bg-emerald-100 dark:bg-emerald-900/60 text-emerald-700 dark:text-emerald-300 px-1.5 py-0.5 rounded font-bold">
                             Primary
                           </span>
                         )}
@@ -3041,7 +3041,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                     <button
                       type="button"
                       onClick={() => jumpToStep(5)}
-                      className="text-xs font-semibold text-blue-600 hover:text-blue-700 flex items-center gap-1 cursor-pointer"
+                      className="text-xs font-semibold text-emerald-600 hover:text-emerald-700 flex items-center gap-1 cursor-pointer"
                     >
                       <Edit2 className="w-3 h-3" />
                       <span>Edit</span>
@@ -3071,7 +3071,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                     <button
                       type="button"
                       onClick={() => jumpToStep(6)}
-                      className="text-xs font-semibold text-blue-600 hover:text-blue-700 flex items-center gap-1 cursor-pointer"
+                      className="text-xs font-semibold text-emerald-600 hover:text-emerald-700 flex items-center gap-1 cursor-pointer"
                     >
                       <Edit2 className="w-3 h-3" />
                       <span>Edit</span>
@@ -3101,13 +3101,13 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                 <div className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-800/30">
                   <div className="flex items-center justify-between mb-2">
                     <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1.5">
-                      <Building className="w-3.5 h-3.5 text-blue-500" />
+                      <Building className="w-3.5 h-3.5 text-emerald-500" />
                       <span>Healthcare & Insurance</span>
                     </h3>
                     <button
                       type="button"
                       onClick={() => jumpToStep(8)}
-                      className="text-xs font-semibold text-blue-600 hover:text-blue-700 flex items-center gap-1 cursor-pointer"
+                      className="text-xs font-semibold text-emerald-600 hover:text-emerald-700 flex items-center gap-1 cursor-pointer"
                     >
                       <Edit2 className="w-3 h-3" />
                       <span>Edit</span>
@@ -3141,7 +3141,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                     <button
                       type="button"
                       onClick={() => jumpToStep(9)}
-                      className="text-xs font-semibold text-blue-600 hover:text-blue-700 flex items-center gap-1 cursor-pointer"
+                      className="text-xs font-semibold text-emerald-600 hover:text-emerald-700 flex items-center gap-1 cursor-pointer"
                     >
                       <Edit2 className="w-3 h-3" />
                       <span>Edit</span>
@@ -3181,7 +3181,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
               <button
                 type="button"
                 onClick={() => onNavigate('/signin')}
-                className="text-xs text-slate-500 hover:text-blue-600 transition-colors"
+                className="text-xs text-slate-500 hover:text-emerald-600 transition-colors"
               >
                 Already have an account? Sign in
               </button>
@@ -3191,7 +3191,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
               <button
                 type="button"
                 onClick={handleNext}
-                className="px-6 py-2.5 bg-blue-600 hover:bg-blue-700 active:bg-blue-800 text-white font-semibold text-sm rounded-xl shadow-xs hover:shadow transition-all flex items-center gap-2 cursor-pointer ml-auto"
+                className="px-6 py-2.5 bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 text-white font-semibold text-sm rounded-xl shadow-xs hover:shadow transition-all flex items-center gap-2 cursor-pointer ml-auto"
               >
                 <span>Save & Continue</span>
                 <ArrowRight className="w-4 h-4" />

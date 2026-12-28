@@ -203,8 +203,8 @@ export const PatientSosView: React.FC<PatientSosViewProps> = ({ onNavigate }) =>
       </div>
 
       {statusMessage && (
-        <div className="p-4 bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-800 rounded-2xl text-xs text-blue-900 dark:text-blue-200 flex items-center gap-2 animate-fadeIn">
-          <RefreshCw className="w-4 h-4 text-blue-600 animate-spin shrink-0" />
+        <div className="p-4 bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 rounded-2xl text-xs text-emerald-900 dark:text-emerald-200 flex items-center gap-2 animate-fadeIn">
+          <RefreshCw className="w-4 h-4 text-emerald-600 animate-spin shrink-0" />
           <span>{statusMessage}</span>
         </div>
       )}
@@ -337,16 +337,16 @@ export const PatientSosView: React.FC<PatientSosViewProps> = ({ onNavigate }) =>
 
             {/* Verified Clickable Location Link */}
             {activeEvent.locationLink && (
-              <div className="p-4 bg-blue-50 dark:bg-blue-950/30 rounded-2xl border border-blue-200 dark:border-blue-900/50 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+              <div className="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border border-emerald-200 dark:border-emerald-900/50 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
                 <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center shrink-0">
+                  <div className="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0">
                     <MapPin className="w-5 h-5" />
                   </div>
                   <div>
-                    <span className="text-[10px] font-mono uppercase font-bold text-blue-700 dark:text-blue-300">
+                    <span className="text-[10px] font-mono uppercase font-bold text-emerald-700 dark:text-emerald-300">
                       SECURE SATELLITE DESTINATION LINK
                     </span>
-                    <p className="text-xs font-mono text-blue-900 dark:text-blue-100 truncate max-w-md">
+                    <p className="text-xs font-mono text-emerald-900 dark:text-emerald-100 truncate max-w-md">
                       {activeEvent.locationLink}
                     </p>
                   </div>
@@ -365,7 +365,7 @@ export const PatientSosView: React.FC<PatientSosViewProps> = ({ onNavigate }) =>
                     href={activeEvent.locationLink}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex-1 sm:flex-none px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold rounded-xl transition-colors flex items-center justify-center gap-1.5 shadow-xs"
+                    className="flex-1 sm:flex-none px-4 py-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-xl transition-colors flex items-center justify-center gap-1.5 shadow-xs"
                   >
                     <span>Open Verified Map</span>
                     <ExternalLink className="w-3.5 h-3.5" />
@@ -398,7 +398,7 @@ export const PatientSosView: React.FC<PatientSosViewProps> = ({ onNavigate }) =>
             {/* LOCATE NEAREST HOSPITAL */}
             <button
               onClick={() => setShowHospitalLocator(true)}
-              className="p-4 bg-blue-600 hover:bg-blue-700 text-white rounded-2xl shadow-lg shadow-blue-900/30 flex items-center justify-center gap-2 text-sm font-black tracking-wide transition-all duration-150 active:scale-98 cursor-pointer"
+              className="p-4 bg-emerald-600 hover:bg-emerald-700 text-white rounded-2xl shadow-lg shadow-emerald-900/30 flex items-center justify-center gap-2 text-sm font-black tracking-wide transition-all duration-150 active:scale-98 cursor-pointer"
             >
               <Building2 className="w-5 h-5 text-white" />
               <span>Locate Hospitals</span>
@@ -427,7 +427,7 @@ export const PatientSosView: React.FC<PatientSosViewProps> = ({ onNavigate }) =>
 
               <button
                 onClick={handleCopyDispatchText}
-                className="text-xs text-blue-600 hover:underline flex items-center gap-1 font-semibold"
+                className="text-xs text-emerald-600 hover:underline flex items-center gap-1 font-semibold"
               >
                 {copiedManualText ? <Check className="w-3.5 h-3.5 text-emerald-600" /> : <Copy className="w-3.5 h-3.5" />}
                 <span>{copiedManualText ? 'Copied Full Report' : 'Copy Emergency Report'}</span>
@@ -469,7 +469,7 @@ export const PatientSosView: React.FC<PatientSosViewProps> = ({ onNavigate }) =>
                   <div className="flex flex-wrap items-center gap-2 pt-1">
                     <a
                       href={`tel:${toDialablePhone(c.phone)}`}
-                      className="py-2 px-3 bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold rounded-xl flex items-center justify-center gap-1.5 transition-colors shadow-2xs"
+                      className="py-2 px-3 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold rounded-xl flex items-center justify-center gap-1.5 transition-colors shadow-2xs"
                     >
                       <Phone className="w-3.5 h-3.5" />
                       <span>Direct Call</span>
@@ -562,7 +562,7 @@ export const PatientSosView: React.FC<PatientSosViewProps> = ({ onNavigate }) =>
 
             <button
               onClick={() => setShowHospitalLocator(true)}
-              className="p-4 bg-blue-600 hover:bg-blue-700 text-white rounded-2xl shadow-md flex items-center justify-center gap-2.5 font-bold text-sm transition-all active:scale-98 cursor-pointer"
+              className="p-4 bg-emerald-600 hover:bg-emerald-700 text-white rounded-2xl shadow-md flex items-center justify-center gap-2.5 font-bold text-sm transition-all active:scale-98 cursor-pointer"
             >
               <Building2 className="w-5 h-5 text-white" />
               <span>Locate Nearest Hospitals</span>
@@ -580,7 +580,7 @@ export const PatientSosView: React.FC<PatientSosViewProps> = ({ onNavigate }) =>
               </div>
               <button
                 onClick={() => onNavigate('/dashboard/emergency-contacts')}
-                className="text-xs text-blue-600 hover:underline font-semibold flex items-center gap-1"
+                className="text-xs text-emerald-600 hover:underline font-semibold flex items-center gap-1"
               >
                 <span>Edit Contacts</span>
                 <ArrowRight className="w-3.5 h-3.5" />
@@ -618,7 +618,7 @@ export const PatientSosView: React.FC<PatientSosViewProps> = ({ onNavigate }) =>
 
                     <a
                       href={`tel:${toDialablePhone(c.phone)}`}
-                      className="w-full mt-2 py-2 px-3 bg-blue-600 hover:bg-blue-700 text-white rounded-xl font-bold flex items-center justify-center gap-1.5 text-xs transition-colors shadow-2xs"
+                      className="w-full mt-2 py-2 px-3 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl font-bold flex items-center justify-center gap-1.5 text-xs transition-colors shadow-2xs"
                     >
                       <Phone className="w-3.5 h-3.5" />
                       <span>Direct Call</span>
@@ -643,7 +643,7 @@ export const PatientSosView: React.FC<PatientSosViewProps> = ({ onNavigate }) =>
           <div className="bg-slate-50 dark:bg-slate-900/50 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 shadow-xs space-y-4">
             <div className="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-2">
               <div className="flex items-center gap-2">
-                <Compass className="w-5 h-5 text-indigo-600 dark:text-indigo-400" />
+                <Compass className="w-5 h-5 text-violet-600 dark:text-violet-400" />
                 <h3 className="font-bold text-slate-900 dark:text-white text-sm">
                   Emergency Diagnostic & Testing Protocols
                 </h3>
@@ -738,7 +738,7 @@ export const PatientSosView: React.FC<PatientSosViewProps> = ({ onNavigate }) =>
                         href={ev.locationLink}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-blue-600 hover:underline text-[11px] font-semibold flex items-center gap-1 shrink-0"
+                        className="text-emerald-600 hover:underline text-[11px] font-semibold flex items-center gap-1 shrink-0"
                       >
                         <span>View Coordinates Map</span>
                         <ExternalLink className="w-3 h-3" />

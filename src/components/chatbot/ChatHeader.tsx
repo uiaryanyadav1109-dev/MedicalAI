@@ -120,7 +120,7 @@ export const ChatHeader: React.FC<ChatHeaderProps> = ({
               type="text"
               value={tempTitle}
               onChange={(e) => setTempTitle(e.target.value)}
-              className="px-2 py-1 text-xs sm:text-sm font-semibold rounded-lg border border-blue-500 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:outline-none w-full"
+              className="px-2 py-1 text-xs sm:text-sm font-semibold rounded-lg border border-emerald-500 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:outline-none w-full"
               autoFocus
               onKeyDown={(e) => {
                 if (e.key === 'Enter') handleSaveTitle();
@@ -189,7 +189,7 @@ export const ChatHeader: React.FC<ChatHeaderProps> = ({
           <button
             onClick={onNewChat}
             disabled={isGenerating}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold shadow-2xs transition-colors cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold shadow-2xs transition-colors cursor-pointer"
             title="Start New Medical Consultation"
           >
             <Plus className="w-3.5 h-3.5" />
@@ -201,10 +201,10 @@ export const ChatHeader: React.FC<ChatHeaderProps> = ({
         {documents.length >= 2 && (
           <button
             onClick={onOpenCompare}
-            className="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-indigo-50 dark:bg-indigo-950/60 hover:bg-indigo-100 dark:hover:bg-indigo-900/60 text-indigo-700 dark:text-indigo-300 text-xs font-semibold border border-indigo-200 dark:border-indigo-800 transition-colors shadow-2xs"
+            className="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-violet-50 dark:bg-violet-950/60 hover:bg-violet-100 dark:hover:bg-violet-900/60 text-violet-700 dark:text-violet-300 text-xs font-semibold border border-violet-200 dark:border-violet-800 transition-colors shadow-2xs"
             title="Compare two medical reports side-by-side"
           >
-            <GitCompare className="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400" />
+            <GitCompare className="w-3.5 h-3.5 text-violet-600 dark:text-violet-400" />
             <span>Compare</span>
           </button>
         )}
@@ -215,10 +215,10 @@ export const ChatHeader: React.FC<ChatHeaderProps> = ({
           className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200/80 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-medium border border-slate-200 dark:border-slate-700 transition-colors shadow-2xs relative"
           title="View Attached Clinical Documents"
         >
-          <FileText className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" />
+          <FileText className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
           <span className="hidden md:inline">Docs</span>
           {documents.length > 0 && (
-            <span className="px-1.5 py-0.2 rounded-full bg-blue-600 text-white font-bold text-[10px]">
+            <span className="px-1.5 py-0.2 rounded-full bg-emerald-600 text-white font-bold text-[10px]">
               {documents.length}
             </span>
           )}
@@ -256,7 +256,7 @@ export const ChatHeader: React.FC<ChatHeaderProps> = ({
                   type="checkbox"
                   checked={voiceSettings.autoPlayResponses}
                   onChange={(e) => handleUpdateVoiceSetting({ autoPlayResponses: e.target.checked })}
-                  className="w-4 h-4 text-blue-600 rounded cursor-pointer"
+                  className="w-4 h-4 text-emerald-600 rounded cursor-pointer"
                 />
               </div>
 
@@ -282,7 +282,7 @@ export const ChatHeader: React.FC<ChatHeaderProps> = ({
                   onClick={handleExportJson}
                   className="w-full flex items-center gap-2 px-2 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 text-left font-medium"
                 >
-                  <Download className="w-3.5 h-3.5 text-blue-600" />
+                  <Download className="w-3.5 h-3.5 text-emerald-600" />
                   <span>Export Consultation (.JSON)</span>
                 </button>
 

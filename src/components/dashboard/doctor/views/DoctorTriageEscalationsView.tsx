@@ -273,13 +273,13 @@ export const DoctorTriageEscalationsView: React.FC<DoctorTriageEscalationsViewPr
             onClick={() => setActiveTab('notifications')}
             className={`pb-3 px-3 border-b-2 flex items-center gap-2 transition-colors ${
               activeTab === 'notifications'
-                ? 'border-indigo-600 text-indigo-700 dark:text-indigo-400 font-bold'
+                ? 'border-violet-600 text-violet-700 dark:text-violet-400 font-bold'
                 : 'border-transparent text-slate-500 hover:text-slate-800 dark:hover:text-slate-300'
             }`}
           >
             <Bell className="w-4 h-4" />
             <span>Masked Staff Alerts</span>
-            <span className="px-1.5 py-0.2 rounded-full text-[10px] bg-indigo-500/20 text-indigo-300 font-mono">
+            <span className="px-1.5 py-0.2 rounded-full text-[10px] bg-violet-500/20 text-violet-300 font-mono">
               Zero PHI Preview
             </span>
           </button>
@@ -510,7 +510,7 @@ export const DoctorTriageEscalationsView: React.FC<DoctorTriageEscalationsViewPr
                     }}
                     className="w-full py-2.5 px-4 bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold text-xs rounded-xl border border-slate-700 transition-colors flex items-center justify-center gap-2"
                   >
-                    <Stethoscope className="w-4 h-4 text-cyan-400" />
+                    <Stethoscope className="w-4 h-4 text-teal-400" />
                     <span>Open Patient Clinical Dossier</span>
                   </button>
 

@@ -31,7 +31,7 @@ export const FinalCtaSection: React.FC<FinalCtaSectionProps> = ({
   return (
     <section className="py-20 lg:py-24 bg-gradient-to-b from-white to-slate-100 dark:from-slate-900 dark:to-slate-950 border-b border-slate-200 dark:border-slate-800 transition-colors">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-blue-50 dark:bg-blue-950/60 border border-blue-200/80 dark:border-blue-900/60 text-blue-800 dark:text-blue-300 text-xs font-semibold mb-6">
+        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200/80 dark:border-emerald-900/60 text-emerald-800 dark:text-emerald-300 text-xs font-semibold mb-6">
           <ShieldCheck className="w-3.5 h-3.5" />
           <span>Patient-Centered · Clinician-Aligned · Free Educational Sandbox</span>
         </div>
@@ -47,7 +47,7 @@ export const FinalCtaSection: React.FC<FinalCtaSectionProps> = ({
         <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
           <button
             onClick={handleGetStarted}
-            className="w-full sm:w-auto px-7 py-3.5 text-base font-semibold text-white bg-blue-600 hover:bg-blue-700 active:bg-blue-800 rounded-xl shadow-xs hover:shadow transition-all flex items-center justify-center gap-2 group whitespace-nowrap cursor-pointer"
+            className="w-full sm:w-auto px-7 py-3.5 text-base font-semibold text-white bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 rounded-xl shadow-xs hover:shadow transition-all flex items-center justify-center gap-2 group whitespace-nowrap cursor-pointer"
           >
             <span>Get Started</span>
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />

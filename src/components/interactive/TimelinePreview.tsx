@@ -14,7 +14,7 @@ export const TimelinePreview: React.FC = () => {
   const getCategoryIcon = (cat: TimelineEntry['category']) => {
     switch (cat) {
       case 'consultation':
-        return <Clock className="w-4 h-4 text-blue-600" />;
+        return <Clock className="w-4 h-4 text-emerald-600" />;
       case 'vitals':
         return <HeartPulse className="w-4 h-4 text-rose-600" />;
       case 'lab':
@@ -31,7 +31,7 @@ export const TimelinePreview: React.FC = () => {
       {/* Top Bar */}
       <div className="bg-slate-50 border-b border-slate-200 px-4 py-3 flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-2">
-          <Calendar className="w-4 h-4 text-blue-600" />
+          <Calendar className="w-4 h-4 text-emerald-600" />
           <span className="font-semibold text-xs text-slate-800">Longitudinal Health Story</span>
           <span className="text-slate-300">·</span>
           <span className="text-[11px] font-mono text-slate-500">March 2026 Cohort</span>
@@ -89,7 +89,7 @@ export const TimelinePreview: React.FC = () => {
             return (
               <div key={entry.id} className="relative group">
                 {/* Dot */}
-                <div className="absolute -left-6 sm:-left-8 top-1.5 w-6 h-6 sm:w-8 sm:h-8 rounded-full bg-white border-2 border-slate-300 flex items-center justify-center group-hover:border-blue-500 transition-colors shadow-xs">
+                <div className="absolute -left-6 sm:-left-8 top-1.5 w-6 h-6 sm:w-8 sm:h-8 rounded-full bg-white border-2 border-slate-300 flex items-center justify-center group-hover:border-emerald-500 transition-colors shadow-xs">
                   {getCategoryIcon(entry.category)}
                 </div>
 
@@ -97,7 +97,7 @@ export const TimelinePreview: React.FC = () => {
                   onClick={() => setExpandedId(isExpanded ? null : entry.id)}
                   className={`p-4 rounded-lg border transition-all cursor-pointer ${
                     isExpanded
-                      ? 'border-blue-400 bg-blue-50/20 shadow-xs'
+                      ? 'border-emerald-400 bg-emerald-50/20 shadow-xs'
                       : 'border-slate-200 bg-white hover:border-slate-300 hover:bg-slate-50/50'
                   }`}
                 >

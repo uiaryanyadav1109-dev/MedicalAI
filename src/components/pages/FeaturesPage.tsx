@@ -17,7 +17,7 @@ export const FeaturesPage: React.FC<FeaturesPageProps> = ({ onNavigate, onOpenAs
     <div className="py-12 sm:py-16 bg-slate-50 dark:bg-slate-950 min-h-screen transition-colors">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
         <div className="max-w-3xl space-y-4">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-900/40 text-medical-blue dark:text-teal-400 text-xs font-semibold uppercase tracking-wider">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-900/40 text-emerald-600 dark:text-teal-400 text-xs font-semibold uppercase tracking-wider">
             <Activity className="w-3.5 h-3.5" />
             <span>Features &amp; Capabilities Directory</span>
           </div>
@@ -34,10 +34,10 @@ export const FeaturesPage: React.FC<FeaturesPageProps> = ({ onNavigate, onOpenAs
           {CORE_FEATURES.map((feat) => (
             <div
               key={feat.id}
-              className="bg-white dark:bg-[#0E1A2D] p-6 sm:p-7 rounded-2xl border border-slate-200 dark:border-[#1E2E47] shadow-xs flex flex-col justify-between transition-colors hover:border-slate-300 dark:hover:border-slate-700"
+              className="bg-white dark:bg-[#171F30] p-6 sm:p-7 rounded-2xl border border-slate-200 dark:border-[#283548] shadow-xs flex flex-col justify-between transition-colors hover:border-slate-300 dark:hover:border-slate-700"
             >
               <div>
-                <span className="text-[10px] font-mono uppercase tracking-wider text-medical-blue dark:text-teal-400 font-semibold bg-blue-50 dark:bg-blue-950/60 px-2.5 py-1 rounded-md border border-blue-200 dark:border-blue-900/40">
+                <span className="text-[10px] font-mono uppercase tracking-wider text-emerald-600 dark:text-teal-400 font-semibold bg-emerald-50 dark:bg-emerald-950/60 px-2.5 py-1 rounded-md border border-emerald-200 dark:border-emerald-900/40">
                   {feat.category}
                 </span>
                 <h3 className="text-lg font-heading font-bold text-slate-900 dark:text-white mt-3 mb-1">{feat.title}</h3>
@@ -60,7 +60,7 @@ export const FeaturesPage: React.FC<FeaturesPageProps> = ({ onNavigate, onOpenAs
         <div className="space-y-14 pt-8">
           <div>
             <div className="mb-4">
-              <span className="text-xs font-mono text-medical-blue dark:text-teal-400 uppercase font-semibold">Live Sandbox Module</span>
+              <span className="text-xs font-mono text-emerald-600 dark:text-teal-400 uppercase font-semibold">Live Sandbox Module</span>
               <h2 className="text-2xl font-heading font-bold text-slate-900 dark:text-white">1. AI Clinical Assistant Simulation</h2>
             </div>
             <ConsultationPreview />
@@ -68,7 +68,7 @@ export const FeaturesPage: React.FC<FeaturesPageProps> = ({ onNavigate, onOpenAs
 
           <div>
             <div className="mb-4">
-              <span className="text-xs font-mono text-medical-blue dark:text-teal-400 uppercase font-semibold">Live Sandbox Module</span>
+              <span className="text-xs font-mono text-emerald-600 dark:text-teal-400 uppercase font-semibold">Live Sandbox Module</span>
               <h2 className="text-2xl font-heading font-bold text-slate-900 dark:text-white">2. Medical Report Analyzer (CBC Panel)</h2>
             </div>
             <ReportAnalyzerPreview />
@@ -76,7 +76,7 @@ export const FeaturesPage: React.FC<FeaturesPageProps> = ({ onNavigate, onOpenAs
 
           <div>
             <div className="mb-4">
-              <span className="text-xs font-mono text-medical-blue dark:text-teal-400 uppercase font-semibold">Live Sandbox Module</span>
+              <span className="text-xs font-mono text-emerald-600 dark:text-teal-400 uppercase font-semibold">Live Sandbox Module</span>
               <h2 className="text-2xl font-heading font-bold text-slate-900 dark:text-white">3. Longitudinal Vitals Telemetry</h2>
             </div>
             <VitalsChartPreview />
@@ -84,7 +84,7 @@ export const FeaturesPage: React.FC<FeaturesPageProps> = ({ onNavigate, onOpenAs
 
           <div>
             <div className="mb-4">
-              <span className="text-xs font-mono text-medical-blue dark:text-teal-400 uppercase font-semibold">Live Sandbox Module</span>
+              <span className="text-xs font-mono text-emerald-600 dark:text-teal-400 uppercase font-semibold">Live Sandbox Module</span>
               <h2 className="text-2xl font-heading font-bold text-slate-900 dark:text-white">4. 1-Page Clinician Handoff Synthesizer</h2>
             </div>
             <DoctorHandoffPreview />
@@ -92,7 +92,7 @@ export const FeaturesPage: React.FC<FeaturesPageProps> = ({ onNavigate, onOpenAs
         </div>
 
         {/* CTA */}
-        <div className="bg-medical-blue dark:bg-[#102A43] text-white rounded-3xl p-8 sm:p-10 shadow-xl border border-blue-400/20 text-center space-y-4 max-w-3xl mx-auto">
+        <div className="bg-emerald-600 dark:bg-[#172033] text-white rounded-3xl p-8 sm:p-10 shadow-xl border border-emerald-400/20 text-center space-y-4 max-w-3xl mx-auto">
           <h2 className="text-2xl font-heading font-bold">Experience the Preliminary Triage Sandbox</h2>
           <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">
             Test the adaptive context questioning and doctor preparation brief right now in simulated mode.

@@ -77,7 +77,7 @@ export const ForPatientsPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAsse
         {/* Two-Column Hero with Authentic Photography */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-6">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-900/40 text-medical-blue dark:text-teal-400 text-xs font-semibold uppercase tracking-wider">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-900/40 text-emerald-600 dark:text-teal-400 text-xs font-semibold uppercase tracking-wider">
               <Heart className="w-3.5 h-3.5 fill-current" />
               <span>Patient Experience &amp; Empowerment</span>
             </div>
@@ -91,14 +91,14 @@ export const ForPatientsPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAsse
             <div className="flex flex-wrap gap-4 pt-2">
               <button
                 onClick={handleGetStarted}
-                className="px-6 py-3.5 bg-[#1769AA] hover:bg-[#102A43] active:bg-[#0B1320] text-white font-bold text-sm rounded-xl shadow-md shadow-blue-600/20 hover:shadow-lg transition-all flex items-center gap-2 cursor-pointer"
+                className="px-6 py-3.5 bg-[#0F9F80] hover:bg-[#172033] active:bg-[#101827] text-white font-bold text-sm rounded-xl shadow-md shadow-emerald-600/20 hover:shadow-lg transition-all flex items-center gap-2 cursor-pointer"
               >
                 <span>Get Started as Patient</span>
                 <ArrowRight className="w-4 h-4" />
               </button>
               <button
                 onClick={onOpenAssessment}
-                className="px-6 py-3.5 bg-white dark:bg-[#0E1A2D] hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 font-semibold text-sm rounded-xl shadow-xs transition-colors cursor-pointer"
+                className="px-6 py-3.5 bg-white dark:bg-[#171F30] hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 font-semibold text-sm rounded-xl shadow-xs transition-colors cursor-pointer"
               >
                 <span>Try Preliminary Triage Demo</span>
               </button>
@@ -131,7 +131,7 @@ export const ForPatientsPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAsse
         {/* 6 Key Benefits for Patients */}
         <div className="space-y-6">
           <div className="text-center max-w-2xl mx-auto space-y-2">
-            <span className="text-xs font-mono uppercase text-medical-blue dark:text-teal-400 font-semibold tracking-wider">
+            <span className="text-xs font-mono uppercase text-emerald-600 dark:text-teal-400 font-semibold tracking-wider">
               Designed For Patient Clarity
             </span>
             <h2 className="text-2xl sm:text-3xl font-heading font-bold text-slate-900 dark:text-white">
@@ -145,9 +145,9 @@ export const ForPatientsPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAsse
               return (
                 <div
                   key={idx}
-                  className="p-6 bg-white dark:bg-[#0E1A2D] rounded-2xl border border-slate-200 dark:border-[#1E2E47] shadow-xs space-y-3 transition-colors hover:border-slate-300 dark:hover:border-slate-700"
+                  className="p-6 bg-white dark:bg-[#171F30] rounded-2xl border border-slate-200 dark:border-[#283548] shadow-xs space-y-3 transition-colors hover:border-slate-300 dark:hover:border-slate-700"
                 >
-                  <div className="w-10 h-10 rounded-xl bg-blue-50 dark:bg-blue-950/60 text-medical-blue dark:text-teal-400 flex items-center justify-center">
+                  <div className="w-10 h-10 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-teal-400 flex items-center justify-center">
                     <Icon className="w-5 h-5" />
                   </div>
                   <h3 className="text-base font-heading font-bold text-slate-900 dark:text-white">{feat.title}</h3>
@@ -164,7 +164,7 @@ export const ForPatientsPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAsse
         <div className="space-y-14 pt-4">
           <div>
             <div className="mb-4">
-              <span className="text-xs font-mono uppercase text-medical-blue dark:text-teal-400 font-semibold">Interactive Module</span>
+              <span className="text-xs font-mono uppercase text-emerald-600 dark:text-teal-400 font-semibold">Interactive Module</span>
               <h3 className="text-2xl font-heading font-bold text-slate-900 dark:text-white">Conversational Symptom Clarification</h3>
             </div>
             <ConsultationPreview />
@@ -172,7 +172,7 @@ export const ForPatientsPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAsse
 
           <div>
             <div className="mb-4">
-              <span className="text-xs font-mono uppercase text-medical-blue dark:text-teal-400 font-semibold">Diagnostic Intelligence</span>
+              <span className="text-xs font-mono uppercase text-emerald-600 dark:text-teal-400 font-semibold">Diagnostic Intelligence</span>
               <h3 className="text-2xl font-heading font-bold text-slate-900 dark:text-white">Diagnostic Report Translation</h3>
             </div>
             <ReportAnalyzerPreview />
@@ -180,7 +180,7 @@ export const ForPatientsPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAsse
 
           <div>
             <div className="mb-4">
-              <span className="text-xs font-mono uppercase text-medical-blue dark:text-teal-400 font-semibold">Longitudinal Records</span>
+              <span className="text-xs font-mono uppercase text-emerald-600 dark:text-teal-400 font-semibold">Longitudinal Records</span>
               <h3 className="text-2xl font-heading font-bold text-slate-900 dark:text-white">Your Historical Care Timeline</h3>
             </div>
             <TimelinePreview />
@@ -188,7 +188,7 @@ export const ForPatientsPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAsse
         </div>
 
         {/* Bottom Call to Action Card */}
-        <div className="bg-medical-blue dark:bg-[#102A43] text-white rounded-3xl p-8 sm:p-12 shadow-xl border border-blue-400/20 text-center space-y-5 max-w-4xl mx-auto">
+        <div className="bg-emerald-600 dark:bg-[#172033] text-white rounded-3xl p-8 sm:p-12 shadow-xl border border-emerald-400/20 text-center space-y-5 max-w-4xl mx-auto">
           <div className="w-12 h-12 rounded-2xl bg-white/10 text-teal-300 flex items-center justify-center mx-auto">
             <Stethoscope className="w-6 h-6" />
           </div>

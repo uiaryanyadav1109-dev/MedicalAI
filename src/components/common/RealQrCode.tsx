@@ -108,8 +108,8 @@ export const RealQrCode: React.FC<RealQrCodeProps> = ({
             />
             {/* Subtle center security badge */}
             <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-              <div className="w-8 h-8 rounded-lg bg-white/95 border border-slate-200 shadow-xs flex items-center justify-center text-blue-700">
-                <ShieldCheck className="w-5 h-5 text-blue-600" />
+              <div className="w-8 h-8 rounded-lg bg-white/95 border border-slate-200 shadow-xs flex items-center justify-center text-emerald-700">
+                <ShieldCheck className="w-5 h-5 text-emerald-600" />
               </div>
             </div>
           </div>
@@ -146,7 +146,7 @@ export const RealQrCode: React.FC<RealQrCodeProps> = ({
           <button
             type="button"
             onClick={handleCopyLink}
-            className="px-3 py-1.5 bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs font-semibold rounded-lg transition-colors flex items-center gap-1.5"
+            className="px-3 py-1.5 bg-emerald-50 hover:bg-emerald-100 text-emerald-700 text-xs font-semibold rounded-lg transition-colors flex items-center gap-1.5"
             title="Copy authorized access URL to clipboard"
           >
             {copied ? (
@@ -156,7 +156,7 @@ export const RealQrCode: React.FC<RealQrCodeProps> = ({
               </>
             ) : (
               <>
-                <Copy className="w-3.5 h-3.5 text-blue-600" />
+                <Copy className="w-3.5 h-3.5 text-emerald-600" />
                 <span>Copy Link</span>
               </>
             )}

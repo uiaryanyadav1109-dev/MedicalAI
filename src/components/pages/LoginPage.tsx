@@ -146,15 +146,15 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate, onOpenAssessme
   const intendedRoute = typeof window !== 'undefined' ? sessionStorage.getItem('medical_ai_intended_route') : null;
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F5F9FC] dark:bg-[#0B1320] text-[#243447] dark:text-slate-100 font-sans transition-colors">
+    <div className="min-h-screen flex flex-col bg-[#F7F6F2] dark:bg-[#101827] text-[#243447] dark:text-slate-100 font-sans transition-colors">
       {/* 1. Header with back & sign up link */}
       <AuthHeader currentMode="login" onNavigate={onNavigate} />
 
       {/* 2. Centered Authentication Form Card */}
       <main className="flex-1 flex items-center justify-center p-6 sm:p-10 lg:p-14">
-        <div className="w-full max-w-md space-y-6 bg-white dark:bg-[#0E1A2D] p-6 sm:p-10 rounded-3xl border border-slate-200 dark:border-[#1E2E47] shadow-sm">
+        <div className="w-full max-w-md space-y-6 bg-white dark:bg-[#171F30] p-6 sm:p-10 rounded-3xl border border-slate-200 dark:border-[#283548] shadow-sm">
             {intendedRoute && (
-              <div className="p-3.5 bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-900/60 rounded-2xl text-xs text-[#1769AA] dark:text-[#38BDF8] flex items-center gap-2.5">
+              <div className="p-3.5 bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-900/60 rounded-2xl text-xs text-[#0F9F80] dark:text-[#19C7A0] flex items-center gap-2.5">
                 <Lock className="w-4 h-4 shrink-0" />
                 <span>Sign in below to access your confidential data access and consent controls.</span>
               </div>
@@ -162,7 +162,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate, onOpenAssessme
 
             {/* Header Copy */}
             <div className="space-y-1 text-center sm:text-left">
-              <h1 className="text-2xl sm:text-3xl font-extrabold text-[#102A43] dark:text-white tracking-tight">
+              <h1 className="text-2xl sm:text-3xl font-extrabold text-[#172033] dark:text-white tracking-tight">
                 Welcome back
               </h1>
               <p className="text-xs sm:text-sm text-[#64748B] dark:text-slate-400">
@@ -171,7 +171,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate, onOpenAssessme
             </div>
 
             {/* Role Switcher (Patient vs Clinician) */}
-            <div className="p-1 bg-slate-200/80 dark:bg-[#111D30] rounded-2xl flex items-center text-xs font-semibold border border-[#DCE6EF] dark:border-[#1E2E47]">
+            <div className="p-1 bg-slate-200/80 dark:bg-[#171F30] rounded-2xl flex items-center text-xs font-semibold border border-[#E5E4DE] dark:border-[#283548]">
               <button
                 type="button"
                 onClick={() => {
@@ -180,11 +180,11 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate, onOpenAssessme
                 }}
                 className={`flex-1 py-2.5 rounded-xl flex items-center justify-center gap-2 transition-all cursor-pointer ${
                   portalType === 'patient'
-                    ? 'bg-white dark:bg-[#1769AA] text-[#102A43] dark:text-white shadow-xs font-bold'
-                    : 'text-[#64748B] dark:text-slate-400 hover:text-[#102A43] dark:hover:text-white'
+                    ? 'bg-white dark:bg-[#0F9F80] text-[#172033] dark:text-white shadow-xs font-bold'
+                    : 'text-[#64748B] dark:text-slate-400 hover:text-[#172033] dark:hover:text-white'
                 }`}
               >
-                <User className="w-4 h-4 text-[#1769AA] dark:text-white" />
+                <User className="w-4 h-4 text-[#0F9F80] dark:text-white" />
                 <span>Patient Portal</span>
               </button>
               <button
@@ -195,8 +195,8 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate, onOpenAssessme
                 }}
                 className={`flex-1 py-2.5 rounded-xl flex items-center justify-center gap-2 transition-all cursor-pointer ${
                   portalType === 'clinician'
-                    ? 'bg-white dark:bg-[#16865C] text-[#102A43] dark:text-white shadow-xs font-bold'
-                    : 'text-[#64748B] dark:text-slate-400 hover:text-[#102A43] dark:hover:text-white'
+                    ? 'bg-white dark:bg-[#16865C] text-[#172033] dark:text-white shadow-xs font-bold'
+                    : 'text-[#64748B] dark:text-slate-400 hover:text-[#172033] dark:hover:text-white'
                 }`}
               >
                 <Stethoscope className="w-4 h-4 text-[#16865C] dark:text-white" />
@@ -240,10 +240,10 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate, onOpenAssessme
                       if (errors.email) setErrors((prev) => ({ ...prev, email: undefined }));
                     }}
                     placeholder={portalType === 'patient' ? 'name@example.com' : 'physician@hospital.org'}
-                    className={`w-full pl-10 pr-3.5 py-3 bg-white dark:bg-[#111D30] border rounded-xl text-xs sm:text-sm text-[#243447] dark:text-white placeholder:text-slate-400 focus:outline-none transition-all ${
+                    className={`w-full pl-10 pr-3.5 py-3 bg-white dark:bg-[#171F30] border rounded-xl text-xs sm:text-sm text-[#243447] dark:text-white placeholder:text-slate-400 focus:outline-none transition-all ${
                       errors.email
                         ? 'border-rose-400 focus:ring-2 focus:ring-rose-500/20'
-                        : 'border-[#DCE6EF] dark:border-[#1E2E47] focus:border-[#1769AA] focus:ring-2 focus:ring-blue-600/20'
+                        : 'border-[#E5E4DE] dark:border-[#283548] focus:border-[#0F9F80] focus:ring-2 focus:ring-emerald-600/20'
                     }`}
                     aria-invalid={!!errors.email}
                     aria-describedby={errors.email ? 'email-error' : undefined}
@@ -268,7 +268,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate, onOpenAssessme
                   <button
                     type="button"
                     onClick={() => onNavigate('/forgot-password')}
-                    className="text-[11px] font-semibold text-[#1769AA] dark:text-[#38BDF8] hover:underline focus:outline-none cursor-pointer"
+                    className="text-[11px] font-semibold text-[#0F9F80] dark:text-[#19C7A0] hover:underline focus:outline-none cursor-pointer"
                   >
                     Forgot password?
                   </button>
@@ -286,10 +286,10 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate, onOpenAssessme
                       if (errors.password) setErrors((prev) => ({ ...prev, password: undefined }));
                     }}
                     placeholder="••••••••••••"
-                    className={`w-full pl-10 pr-10 py-3 bg-white dark:bg-[#111D30] border rounded-xl text-xs sm:text-sm text-[#243447] dark:text-white placeholder:text-slate-400 focus:outline-none transition-all ${
+                    className={`w-full pl-10 pr-10 py-3 bg-white dark:bg-[#171F30] border rounded-xl text-xs sm:text-sm text-[#243447] dark:text-white placeholder:text-slate-400 focus:outline-none transition-all ${
                       errors.password
                         ? 'border-rose-400 focus:ring-2 focus:ring-rose-500/20'
-                        : 'border-[#DCE6EF] dark:border-[#1E2E47] focus:border-[#1769AA] focus:ring-2 focus:ring-blue-600/20'
+                        : 'border-[#E5E4DE] dark:border-[#283548] focus:border-[#0F9F80] focus:ring-2 focus:ring-emerald-600/20'
                     }`}
                     aria-invalid={!!errors.password}
                     aria-describedby={errors.password ? 'password-error' : undefined}
@@ -311,7 +311,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate, onOpenAssessme
 
                 {/* Password strength & requirements checklist for Doctor / Clinician Portal */}
                 {password && portalType === 'clinician' && (
-                  <div className="mt-3 p-3.5 bg-slate-50 dark:bg-[#15233C] rounded-xl border border-slate-200 dark:border-slate-800 text-xs">
+                  <div className="mt-3 p-3.5 bg-slate-50 dark:bg-[#202B3C] rounded-xl border border-slate-200 dark:border-slate-800 text-xs">
                     <div className="flex items-center justify-between mb-2">
                       <span className="font-semibold text-slate-700 dark:text-slate-300">
                         Password Strength:
@@ -363,7 +363,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate, onOpenAssessme
               <button
                 type="submit"
                 disabled={isLoading}
-                className="w-full py-3 px-4 bg-[#1769AA] hover:bg-[#102A43] active:bg-[#0B1320] disabled:bg-[#1769AA]/60 text-white text-xs sm:text-sm font-bold rounded-xl shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer focus:outline-none focus:ring-2 focus:ring-blue-600/50"
+                className="w-full py-3 px-4 bg-[#0F9F80] hover:bg-[#172033] active:bg-[#101827] disabled:bg-[#0F9F80]/60 text-white text-xs sm:text-sm font-bold rounded-xl shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer focus:outline-none focus:ring-2 focus:ring-emerald-600/50"
               >
                 {isLoading ? (
                   <>
@@ -379,10 +379,10 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate, onOpenAssessme
             {/* Divider */}
             <div className="relative my-4">
               <div className="absolute inset-0 flex items-center">
-                <div className="w-full border-t border-[#DCE6EF] dark:border-[#1E2E47]" />
+                <div className="w-full border-t border-[#E5E4DE] dark:border-[#283548]" />
               </div>
               <div className="relative flex justify-center text-[10px] uppercase tracking-wider font-mono">
-                <span className="bg-[#F5F9FC] dark:bg-[#0B1320] px-3 text-[#64748B] dark:text-slate-400 font-semibold">
+                <span className="bg-[#F7F6F2] dark:bg-[#101827] px-3 text-[#64748B] dark:text-slate-400 font-semibold">
                   or continue with
                 </span>
               </div>
@@ -402,7 +402,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate, onOpenAssessme
               <button
                 type="button"
                 onClick={() => onNavigate('/signup')}
-                className="font-bold text-[#1769AA] dark:text-[#38BDF8] hover:underline cursor-pointer"
+                className="font-bold text-[#0F9F80] dark:text-[#19C7A0] hover:underline cursor-pointer"
               >
                 Create account
               </button>

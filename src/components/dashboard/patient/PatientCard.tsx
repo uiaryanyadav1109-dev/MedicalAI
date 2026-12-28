@@ -232,7 +232,7 @@ export const PatientCard: React.FC<PatientCardProps> = ({
         if (!isBack) {
           // ================= RENDER FRONT =================
           // Header Bar
-          ctx.fillStyle = '#2563eb';
+          ctx.fillStyle = '#0F9F80';
           ctx.beginPath();
           ctx.roundRect(80, 80, 80, 80, 16);
           ctx.fill();
@@ -615,11 +615,11 @@ export const PatientCard: React.FC<PatientCardProps> = ({
             {/* Top Header Row */}
             <div className="relative z-10 flex items-center justify-between border-b border-slate-800 pb-2 sm:pb-3">
               <div className="flex items-center gap-2.5">
-                <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-blue-600 text-white flex items-center justify-center font-bold shadow-xs">
+                <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-emerald-600 text-white flex items-center justify-center font-bold shadow-xs">
                   <ShieldCheck className="w-4 h-4 sm:w-5 sm:h-5 text-white" />
                 </div>
                 <div>
-                  <div className="text-[10px] sm:text-xs font-mono tracking-widest uppercase text-blue-400 font-bold leading-none">
+                  <div className="text-[10px] sm:text-xs font-mono tracking-widest uppercase text-emerald-400 font-bold leading-none">
                     CareNova
                   </div>
                   <div className="text-xs sm:text-sm font-extrabold tracking-tight text-white mt-0.5">
@@ -648,10 +648,10 @@ export const PatientCard: React.FC<PatientCardProps> = ({
                     e.stopPropagation();
                     setIsFlipped(true);
                   }}
-                  className="flex items-center gap-1 px-2.5 py-1 bg-slate-800 hover:bg-slate-700 active:scale-95 text-slate-200 hover:text-white text-[9px] sm:text-[10px] font-mono rounded-full border border-slate-700 hover:border-blue-500 transition-all cursor-pointer shadow-xs"
+                  className="flex items-center gap-1 px-2.5 py-1 bg-slate-800 hover:bg-slate-700 active:scale-95 text-slate-200 hover:text-white text-[9px] sm:text-[10px] font-mono rounded-full border border-slate-700 hover:border-emerald-500 transition-all cursor-pointer shadow-xs"
                   title="Flip card to view clinical protocols"
                 >
-                  <RotateCw className="w-3 h-3 text-blue-400" />
+                  <RotateCw className="w-3 h-3 text-emerald-400" />
                   <span>FLIP</span>
                 </button>
               </div>
@@ -661,7 +661,7 @@ export const PatientCard: React.FC<PatientCardProps> = ({
             <div className="relative z-10 grid grid-cols-12 gap-3 sm:gap-4 items-center flex-1 my-1 sm:my-2">
               {/* Column 1: Patient Profile Photo (3 Cols) */}
               <div className="col-span-3 flex flex-col items-center justify-center">
-                <div className="relative group w-16 h-16 sm:w-24 sm:h-24 md:w-28 md:h-28 rounded-xl sm:rounded-2xl border-2 border-blue-400/60 p-0.5 bg-slate-800 shadow-md overflow-hidden">
+                <div className="relative group w-16 h-16 sm:w-24 sm:h-24 md:w-28 md:h-28 rounded-xl sm:rounded-2xl border-2 border-emerald-400/60 p-0.5 bg-slate-800 shadow-md overflow-hidden">
                   {user?.profileImageUrl ? (
                     <img
                       src={user.profileImageUrl}
@@ -669,7 +669,7 @@ export const PatientCard: React.FC<PatientCardProps> = ({
                       className="w-full h-full object-cover rounded-lg sm:rounded-xl"
                     />
                   ) : (
-                    <div className="w-full h-full rounded-lg sm:rounded-xl bg-gradient-to-br from-blue-700 to-indigo-900 flex items-center justify-center text-white font-bold text-lg sm:text-2xl font-mono">
+                    <div className="w-full h-full rounded-lg sm:rounded-xl bg-gradient-to-br from-emerald-700 to-violet-900 flex items-center justify-center text-white font-bold text-lg sm:text-2xl font-mono">
                       {patientName
                         .split(' ')
                         .map((n) => n[0])
@@ -687,7 +687,7 @@ export const PatientCard: React.FC<PatientCardProps> = ({
                     className="absolute inset-0 bg-slate-900/70 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col items-center justify-center text-white text-[9px] font-medium gap-1"
                     title="Update Profile Photograph"
                   >
-                    <Camera className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-blue-300" />
+                    <Camera className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-emerald-300" />
                     <span className="hidden sm:inline">Change</span>
                   </button>
                 </div>
@@ -712,7 +712,7 @@ export const PatientCard: React.FC<PatientCardProps> = ({
                     <div className="text-[8px] sm:text-[9px] font-mono text-slate-400 uppercase">
                       PATIENT ID
                     </div>
-                    <div className="text-[10px] sm:text-xs font-mono font-bold text-blue-300 bg-blue-950/60 px-1.5 py-0.5 rounded border border-blue-800/60 inline-block truncate max-w-full">
+                    <div className="text-[10px] sm:text-xs font-mono font-bold text-emerald-300 bg-emerald-950/60 px-1.5 py-0.5 rounded border border-emerald-800/60 inline-block truncate max-w-full">
                       {patientIdCode}
                     </div>
                   </div>
@@ -755,7 +755,7 @@ export const PatientCard: React.FC<PatientCardProps> = ({
                     e.stopPropagation();
                     setIsQrModalOpen(true);
                   }}
-                  className="p-1 sm:p-1.5 bg-white rounded-xl shadow-md cursor-pointer hover:ring-2 hover:ring-blue-400 transition-all flex flex-col items-center"
+                  className="p-1 sm:p-1.5 bg-white rounded-xl shadow-md cursor-pointer hover:ring-2 hover:ring-emerald-400 transition-all flex flex-col items-center"
                   title="Click to view full-size scannable QR Code"
                 >
                   <div className="w-16 h-16 sm:w-20 sm:h-20 md:w-24 md:h-24 flex items-center justify-center">
@@ -783,7 +783,7 @@ export const PatientCard: React.FC<PatientCardProps> = ({
                   MRN:{patientIdCode}
                 </span>
                 <span>•</span>
-                <span className="text-blue-400">ENCRYPTED HEALTH TOKEN</span>
+                <span className="text-emerald-400">ENCRYPTED HEALTH TOKEN</span>
               </div>
 
               <div className="flex items-center gap-1.5 text-slate-400">
@@ -804,7 +804,7 @@ export const PatientCard: React.FC<PatientCardProps> = ({
                 <span className="text-[8px] sm:text-[9px] font-mono tracking-widest text-slate-500">
                   ||||| |||| ||||||| ||||| |||||| |||||||| |||||
                 </span>
-                <span className="text-[8px] sm:text-[9px] font-mono text-blue-400 font-bold">
+                <span className="text-[8px] sm:text-[9px] font-mono text-emerald-400 font-bold">
                   AUTHENTICATION STRIPE · TRACK 1/2 ENCRYPTED
                 </span>
               </div>
@@ -813,7 +813,7 @@ export const PatientCard: React.FC<PatientCardProps> = ({
             {/* Back Header */}
             <div className="flex items-center justify-between border-b border-slate-800 pb-1.5">
               <div className="flex items-center gap-2">
-                <Info className="w-4 h-4 text-blue-400" />
+                <Info className="w-4 h-4 text-emerald-400" />
                 <span className="font-extrabold text-xs sm:text-sm tracking-tight text-white uppercase">
                   PATIENT ID CARD • INSTRUCTIONS & PROTOCOLS
                 </span>
@@ -828,10 +828,10 @@ export const PatientCard: React.FC<PatientCardProps> = ({
                     e.stopPropagation();
                     setIsFlipped(false);
                   }}
-                  className="flex items-center gap-1 px-2.5 py-1 bg-slate-800 hover:bg-slate-700 active:scale-95 text-slate-200 hover:text-white text-[9px] sm:text-[10px] font-mono rounded-full border border-slate-700 hover:border-blue-500 transition-all cursor-pointer shadow-xs"
+                  className="flex items-center gap-1 px-2.5 py-1 bg-slate-800 hover:bg-slate-700 active:scale-95 text-slate-200 hover:text-white text-[9px] sm:text-[10px] font-mono rounded-full border border-slate-700 hover:border-emerald-500 transition-all cursor-pointer shadow-xs"
                   title="Flip back to card front"
                 >
-                  <RotateCw className="w-3 h-3 text-blue-400" />
+                  <RotateCw className="w-3 h-3 text-emerald-400" />
                   <span>FRONT</span>
                 </button>
               </div>
@@ -841,20 +841,20 @@ export const PatientCard: React.FC<PatientCardProps> = ({
             <div className="grid grid-cols-2 gap-3 sm:gap-4 my-auto text-[9px] sm:text-[10px] leading-relaxed">
               {/* Left Column: How to Use & QR Instructions */}
               <div className="space-y-1">
-                <div className="text-[9px] sm:text-[10px] font-bold text-blue-300 uppercase font-mono tracking-wider">
+                <div className="text-[9px] sm:text-[10px] font-bold text-emerald-300 uppercase font-mono tracking-wider">
                   HOW TO USE & QR INSTRUCTIONS
                 </div>
                 <ul className="space-y-1 text-slate-300">
                   <li className="flex items-start gap-1">
-                    <span className="text-blue-400 font-bold">•</span>
+                    <span className="text-emerald-400 font-bold">•</span>
                     <span>Present this card at all registered hospital triage desks & clinics.</span>
                   </li>
                   <li className="flex items-start gap-1">
-                    <span className="text-blue-400 font-bold">•</span>
+                    <span className="text-emerald-400 font-bold">•</span>
                     <span>Scan front QR code with any mobile camera to view verified emergency baseline.</span>
                   </li>
                   <li className="flex items-start gap-1">
-                    <span className="text-blue-400 font-bold">•</span>
+                    <span className="text-emerald-400 font-bold">•</span>
                     <span>QR verification is protected by secure token and audited access logging.</span>
                   </li>
                 </ul>
@@ -886,7 +886,7 @@ export const PatientCard: React.FC<PatientCardProps> = ({
             <div className="pt-1.5 border-t border-slate-800 space-y-1">
               <div className="flex items-center justify-between text-[8px] sm:text-[9px] text-slate-400">
                 <span>Protected Health Information (PHI) under HIPAA & Clinical Governance.</span>
-                <span className="font-mono text-blue-400">SEC-MAI-{patientIdCode}-V2</span>
+                <span className="font-mono text-emerald-400">SEC-MAI-{patientIdCode}-V2</span>
               </div>
               <div className="truncate text-[8px] sm:text-[9px] font-mono text-slate-500">
                 &lt;MAI&lt;&lt;{patientName.replace(/\s+/g, '&lt;')}&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;{patientIdCode}-SEC&lt;&lt;&lt;&lt;&lt;
@@ -902,7 +902,7 @@ export const PatientCard: React.FC<PatientCardProps> = ({
           {/* Flip Card Action Button */}
           <button
             onClick={() => setIsFlipped(!isFlipped)}
-            className="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 active:scale-95 text-white text-xs font-semibold flex items-center gap-2 shadow-xs transition-all cursor-pointer"
+            className="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white text-xs font-semibold flex items-center gap-2 shadow-xs transition-all cursor-pointer"
             title="Flip between Front and Back of the Card"
           >
             <RotateCw className="w-4 h-4" />
@@ -918,7 +918,7 @@ export const PatientCard: React.FC<PatientCardProps> = ({
               className="p-2 sm:px-3 sm:py-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-medium flex items-center gap-1.5 transition-colors cursor-pointer disabled:opacity-50"
               title="Download 16:9 High-Resolution ID Card"
             >
-              <Download className={`w-3.5 h-3.5 ${isDownloading ? 'animate-bounce text-blue-600' : ''}`} />
+              <Download className={`w-3.5 h-3.5 ${isDownloading ? 'animate-bounce text-emerald-600' : ''}`} />
               <span className="hidden sm:inline">{isDownloading ? 'Generating...' : 'Download Card'}</span>
             </button>
 
@@ -948,10 +948,10 @@ export const PatientCard: React.FC<PatientCardProps> = ({
             {onNavigate && (
               <button
                 onClick={() => onNavigate('/dashboard/identity-verification')}
-                className="p-2 sm:px-3 sm:py-2 rounded-xl bg-sky-50 hover:bg-sky-100 dark:bg-sky-950/40 text-sky-700 dark:text-sky-300 text-xs font-medium flex items-center gap-1.5 transition-colors cursor-pointer"
+                className="p-2 sm:px-3 sm:py-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 text-xs font-medium flex items-center gap-1.5 transition-colors cursor-pointer"
                 title="Optional Government Identity Verification"
               >
-                <ShieldCheck className="w-3.5 h-3.5 text-sky-600" />
+                <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
                 <span className="hidden sm:inline">Identity Status</span>
               </button>
             )}
@@ -973,7 +973,7 @@ export const PatientCard: React.FC<PatientCardProps> = ({
               className="p-2 sm:px-3 sm:py-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-medium flex items-center gap-1.5 transition-colors cursor-pointer disabled:opacity-50"
               title="Regenerate 24-hour Emergency Share Token"
             >
-              <RefreshCw className={`w-3.5 h-3.5 ${isRegenerating ? 'animate-spin text-blue-600' : ''}`} />
+              <RefreshCw className={`w-3.5 h-3.5 ${isRegenerating ? 'animate-spin text-emerald-600' : ''}`} />
               <span className="hidden sm:inline">Refresh Token</span>
             </button>
           </div>
@@ -1001,7 +1001,7 @@ export const PatientCard: React.FC<PatientCardProps> = ({
           >
             <div className="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-3">
               <div className="flex items-center gap-2">
-                <FileDown className="w-5 h-5 text-blue-600" />
+                <FileDown className="w-5 h-5 text-emerald-600" />
                 <h3 className="font-bold text-slate-900 dark:text-white text-sm">
                   Download Digital Patient ID Card
                 </h3>
@@ -1021,23 +1021,23 @@ export const PatientCard: React.FC<PatientCardProps> = ({
             <div className="space-y-2 pt-1">
               <button
                 onClick={() => handleDownloadCard('front')}
-                className="w-full py-3 px-4 bg-slate-100 dark:bg-slate-800 hover:bg-blue-50 dark:hover:bg-blue-950/40 text-slate-800 dark:text-white hover:text-blue-600 dark:hover:text-blue-300 rounded-2xl text-xs font-bold border border-slate-200 dark:border-slate-700 flex items-center justify-between transition-colors cursor-pointer"
+                className="w-full py-3 px-4 bg-slate-100 dark:bg-slate-800 hover:bg-emerald-50 dark:hover:bg-emerald-950/40 text-slate-800 dark:text-white hover:text-emerald-600 dark:hover:text-emerald-300 rounded-2xl text-xs font-bold border border-slate-200 dark:border-slate-700 flex items-center justify-between transition-colors cursor-pointer"
               >
                 <span>Download Front Side (16:9 HD PNG)</span>
-                <Download className="w-4 h-4 text-blue-600" />
+                <Download className="w-4 h-4 text-emerald-600" />
               </button>
 
               <button
                 onClick={() => handleDownloadCard('back')}
-                className="w-full py-3 px-4 bg-slate-100 dark:bg-slate-800 hover:bg-blue-50 dark:hover:bg-blue-950/40 text-slate-800 dark:text-white hover:text-blue-600 dark:hover:text-blue-300 rounded-2xl text-xs font-bold border border-slate-200 dark:border-slate-700 flex items-center justify-between transition-colors cursor-pointer"
+                className="w-full py-3 px-4 bg-slate-100 dark:bg-slate-800 hover:bg-emerald-50 dark:hover:bg-emerald-950/40 text-slate-800 dark:text-white hover:text-emerald-600 dark:hover:text-emerald-300 rounded-2xl text-xs font-bold border border-slate-200 dark:border-slate-700 flex items-center justify-between transition-colors cursor-pointer"
               >
                 <span>Download Back Side (Protocols HD PNG)</span>
-                <Download className="w-4 h-4 text-blue-600" />
+                <Download className="w-4 h-4 text-emerald-600" />
               </button>
 
               <button
                 onClick={() => handleDownloadCard('both')}
-                className="w-full py-3 px-4 bg-blue-600 hover:bg-blue-700 text-white rounded-2xl text-xs font-bold shadow-md flex items-center justify-between transition-colors cursor-pointer"
+                className="w-full py-3 px-4 bg-emerald-600 hover:bg-emerald-700 text-white rounded-2xl text-xs font-bold shadow-md flex items-center justify-between transition-colors cursor-pointer"
               >
                 <span>Download Both Sides (Zip / Files)</span>
                 <Download className="w-4 h-4 text-white" />
@@ -1077,7 +1077,7 @@ export const PatientCard: React.FC<PatientCardProps> = ({
             )}
 
             <div className="flex flex-col items-center gap-4 py-2">
-              <div className="w-24 h-24 rounded-2xl border-2 border-blue-500 p-0.5 bg-slate-800 overflow-hidden shadow-md">
+              <div className="w-24 h-24 rounded-2xl border-2 border-emerald-500 p-0.5 bg-slate-800 overflow-hidden shadow-md">
                 {user?.profileImageUrl ? (
                   <img
                     src={user.profileImageUrl}
@@ -1085,7 +1085,7 @@ export const PatientCard: React.FC<PatientCardProps> = ({
                     className="w-full h-full object-cover rounded-xl"
                   />
                 ) : (
-                  <div className="w-full h-full rounded-xl bg-blue-700 text-white flex items-center justify-center font-bold text-xl font-mono">
+                  <div className="w-full h-full rounded-xl bg-emerald-700 text-white flex items-center justify-center font-bold text-xl font-mono">
                     {patientName.slice(0, 2).toUpperCase()}
                   </div>
                 )}
@@ -1094,7 +1094,7 @@ export const PatientCard: React.FC<PatientCardProps> = ({
               <div className="flex gap-2 w-full">
                 <button
                   onClick={() => fileInputRef.current?.click()}
-                  className="flex-1 py-2 px-3 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-semibold flex items-center justify-center gap-1.5 shadow-xs cursor-pointer"
+                  className="flex-1 py-2 px-3 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-semibold flex items-center justify-center gap-1.5 shadow-xs cursor-pointer"
                 >
                   <Camera className="w-3.5 h-3.5" />
                   <span>Upload Photo</span>
@@ -1165,7 +1165,7 @@ export const PatientCard: React.FC<PatientCardProps> = ({
             <div className="p-3 bg-slate-50 dark:bg-slate-800/60 rounded-xl border border-slate-200 dark:border-slate-700 text-left space-y-1.5">
               <div className="flex items-center justify-between text-[11px] font-semibold text-slate-700 dark:text-slate-300">
                 <span className="flex items-center gap-1.5">
-                  <Globe className="w-3.5 h-3.5 text-blue-500" />
+                  <Globe className="w-3.5 h-3.5 text-emerald-500" />
                   <span>Scannable Network URL:</span>
                 </span>
                 <button
@@ -1175,7 +1175,7 @@ export const PatientCard: React.FC<PatientCardProps> = ({
                     setIsCopiedQrUrl(true);
                     setTimeout(() => setIsCopiedQrUrl(false), 2500);
                   }}
-                  className="text-blue-600 hover:text-blue-700 dark:text-blue-400 flex items-center gap-1 cursor-pointer font-medium"
+                  className="text-emerald-600 hover:text-emerald-700 dark:text-emerald-400 flex items-center gap-1 cursor-pointer font-medium"
                 >
                   {isCopiedQrUrl ? (
                     <>
@@ -1230,7 +1230,7 @@ export const PatientCard: React.FC<PatientCardProps> = ({
                           setIsOriginEditorOpen(false);
                         }
                       }}
-                      className="px-2.5 py-1.5 bg-blue-600 hover:bg-blue-700 text-white rounded-lg text-[10px] font-semibold cursor-pointer"
+                      className="px-2.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-lg text-[10px] font-semibold cursor-pointer"
                     >
                       Apply
                     </button>
@@ -1258,7 +1258,7 @@ export const PatientCard: React.FC<PatientCardProps> = ({
                   window.open(shareUrl, '_blank');
                   setIsQrModalOpen(false);
                 }}
-                className="flex-1 py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-semibold flex items-center justify-center gap-1.5 cursor-pointer shadow-xs"
+                className="flex-1 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-semibold flex items-center justify-center gap-1.5 cursor-pointer shadow-xs"
               >
                 <ExternalLink className="w-3.5 h-3.5" />
                 <span>Open Link</span>

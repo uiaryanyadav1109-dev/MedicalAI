@@ -137,9 +137,9 @@ export const EmergencySosCountdownModal: React.FC<EmergencySosCountdownModalProp
                 <button
                   type="button"
                   onClick={() => setShowHospitalLocator(true)}
-                  className="py-3 px-3 rounded-xl bg-blue-600/30 hover:bg-blue-600/50 border border-blue-500/60 text-blue-200 font-bold text-xs flex items-center justify-center gap-2 transition-colors"
+                  className="py-3 px-3 rounded-xl bg-emerald-600/30 hover:bg-emerald-600/50 border border-emerald-500/60 text-emerald-200 font-bold text-xs flex items-center justify-center gap-2 transition-colors"
                 >
-                  <Building2 className="w-4 h-4 text-blue-400" />
+                  <Building2 className="w-4 h-4 text-emerald-400" />
                   <span>Locate Hospital</span>
                 </button>
               </div>
@@ -176,7 +176,7 @@ export const EmergencySosCountdownModal: React.FC<EmergencySosCountdownModalProp
                 <button
                   type="button"
                   onClick={() => setShowHospitalLocator(true)}
-                  className="flex-1 py-3 px-4 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs flex items-center justify-center gap-2"
+                  className="flex-1 py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs flex items-center justify-center gap-2"
                 >
                   <Building2 className="w-4 h-4" />
                   <span>Find ER Hospitals</span>
@@ -226,7 +226,7 @@ export const EmergencySosCountdownModal: React.FC<EmergencySosCountdownModalProp
               <button
                 type="button"
                 onClick={() => setShowHospitalLocator(true)}
-                className="w-full py-3 px-4 mb-4 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm flex items-center justify-center gap-2 shadow-lg shadow-blue-900/40 transition-colors"
+                className="w-full py-3 px-4 mb-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm flex items-center justify-center gap-2 shadow-lg shadow-emerald-900/40 transition-colors"
               >
                 <Building2 className="w-4 h-4" />
                 <span>Locate Nearest Hospitals & Trauma Centers</span>

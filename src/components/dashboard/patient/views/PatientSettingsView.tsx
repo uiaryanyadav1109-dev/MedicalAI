@@ -424,8 +424,8 @@ Exported from verified patient health portal.`;
       {/* Top Banner */}
       <div className="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-xs flex flex-col md:flex-row items-start md:items-center justify-between gap-5 transition-colors">
         <div>
-          <div className="flex items-center gap-2 text-xs font-mono font-semibold uppercase text-blue-700 dark:text-blue-400">
-            <span className="w-2.5 h-2.5 rounded-full bg-blue-500 animate-pulse" />
+          <div className="flex items-center gap-2 text-xs font-mono font-semibold uppercase text-emerald-700 dark:text-emerald-400">
+            <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse" />
             <span>Account Center · Patient Governance</span>
           </div>
           <h2 className="text-xl sm:text-2xl font-black text-slate-900 dark:text-white tracking-tight mt-1.5">
@@ -443,7 +443,7 @@ Exported from verified patient health portal.`;
             onClick={() => setActiveTab('account')}
             className={`px-3.5 py-2 text-xs font-bold rounded-xl transition-all cursor-pointer whitespace-nowrap flex items-center gap-1.5 ${
               activeTab === 'account'
-                ? 'bg-white dark:bg-slate-900 text-blue-700 dark:text-blue-300 shadow-xs'
+                ? 'bg-white dark:bg-slate-900 text-emerald-700 dark:text-emerald-300 shadow-xs'
                 : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
             }`}
           >
@@ -495,7 +495,7 @@ Exported from verified patient health portal.`;
             onClick={() => setActiveTab('verification')}
             className={`px-3.5 py-2 text-xs font-bold rounded-xl transition-all cursor-pointer whitespace-nowrap flex items-center gap-1.5 ${
               activeTab === 'verification'
-                ? 'bg-white dark:bg-slate-900 text-indigo-700 dark:text-indigo-300 shadow-xs'
+                ? 'bg-white dark:bg-slate-900 text-violet-700 dark:text-violet-300 shadow-xs'
                 : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
             }`}
           >
@@ -539,7 +539,7 @@ Exported from verified patient health portal.`;
             <div className="border-b border-slate-100 dark:border-slate-800 pb-4 flex items-center justify-between">
               <div>
                 <h3 className="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                  <UserIcon className="w-4 h-4 text-blue-600" />
+                  <UserIcon className="w-4 h-4 text-emerald-600" />
                   <span>Personal Profile & Identity</span>
                 </h3>
                 <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
@@ -547,7 +547,7 @@ Exported from verified patient health portal.`;
                 </p>
               </div>
 
-              <span className="text-[11px] font-mono px-2.5 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950 text-blue-800 dark:text-blue-300 font-bold border border-blue-200 dark:border-blue-800">
+              <span className="text-[11px] font-mono px-2.5 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 font-bold border border-emerald-200 dark:border-emerald-800">
                 MRN: {user?.mrn || user?.patientId || 'MAI-80429'}
               </span>
             </div>
@@ -652,7 +652,7 @@ Exported from verified patient health portal.`;
             <div className="pt-2 flex justify-end">
               <button
                 type="submit"
-                className="px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs rounded-xl shadow-xs transition-colors cursor-pointer"
+                className="px-5 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs rounded-xl shadow-xs transition-colors cursor-pointer"
               >
                 Save Profile Changes
               </button>
@@ -677,7 +677,7 @@ Exported from verified patient health portal.`;
                 onClick={() => setTheme('light')}
                 className={`p-4 rounded-2xl border text-left flex items-center gap-3 transition-all cursor-pointer ${
                   theme === 'light'
-                    ? 'border-blue-600 bg-blue-50/60 dark:bg-blue-950/40 text-blue-950 dark:text-blue-100 font-bold'
+                    ? 'border-emerald-600 bg-emerald-50/60 dark:bg-emerald-950/40 text-emerald-950 dark:text-emerald-100 font-bold'
                     : 'border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400'
                 }`}
               >
@@ -693,11 +693,11 @@ Exported from verified patient health portal.`;
                 onClick={() => setTheme('dark')}
                 className={`p-4 rounded-2xl border text-left flex items-center gap-3 transition-all cursor-pointer ${
                   theme === 'dark'
-                    ? 'border-blue-600 bg-blue-50/60 dark:bg-blue-950/40 text-blue-950 dark:text-blue-100 font-bold'
+                    ? 'border-emerald-600 bg-emerald-50/60 dark:bg-emerald-950/40 text-emerald-950 dark:text-emerald-100 font-bold'
                     : 'border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400'
                 }`}
               >
-                <Moon className="w-5 h-5 text-indigo-400" />
+                <Moon className="w-5 h-5 text-violet-400" />
                 <div>
                   <span className="text-xs block">Dark Mode</span>
                   <span className="text-[10px] text-slate-400 block">Low-glare high contrast</span>
@@ -709,7 +709,7 @@ Exported from verified patient health portal.`;
                 onClick={() => setTheme('system')}
                 className={`p-4 rounded-2xl border text-left flex items-center gap-3 transition-all cursor-pointer ${
                   theme === 'system'
-                    ? 'border-blue-600 bg-blue-50/60 dark:bg-blue-950/40 text-blue-950 dark:text-blue-100 font-bold'
+                    ? 'border-emerald-600 bg-emerald-50/60 dark:bg-emerald-950/40 text-emerald-950 dark:text-emerald-100 font-bold'
                     : 'border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400'
                 }`}
               >
@@ -744,7 +744,7 @@ Exported from verified patient health portal.`;
                   type="checkbox"
                   checked={highContrast}
                   onChange={(e) => setHighContrast(e.target.checked)}
-                  className="w-4 h-4 rounded text-blue-600"
+                  className="w-4 h-4 rounded text-emerald-600"
                 />
               </label>
 
@@ -757,7 +757,7 @@ Exported from verified patient health portal.`;
                   type="checkbox"
                   checked={largerText}
                   onChange={(e) => setLargerText(e.target.checked)}
-                  className="w-4 h-4 rounded text-blue-600"
+                  className="w-4 h-4 rounded text-emerald-600"
                 />
               </label>
 
@@ -770,7 +770,7 @@ Exported from verified patient health portal.`;
                   type="checkbox"
                   checked={reducedMotion}
                   onChange={(e) => setReducedMotion(e.target.checked)}
-                  className="w-4 h-4 rounded text-blue-600"
+                  className="w-4 h-4 rounded text-emerald-600"
                 />
               </label>
 
@@ -783,7 +783,7 @@ Exported from verified patient health portal.`;
                   type="checkbox"
                   checked={soundFeedback}
                   onChange={(e) => setSoundFeedback(e.target.checked)}
-                  className="w-4 h-4 rounded text-blue-600"
+                  className="w-4 h-4 rounded text-emerald-600"
                 />
               </label>
             </div>
@@ -815,7 +815,7 @@ Exported from verified patient health portal.`;
                   setPasswordFeedback(null);
                   setShowPasswordModal(true);
                 }}
-                className="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs rounded-xl shadow-xs transition-colors cursor-pointer"
+                className="px-4 py-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs rounded-xl shadow-xs transition-colors cursor-pointer"
               >
                 Change Password
               </button>
@@ -878,7 +878,7 @@ Exported from verified patient health portal.`;
           <div className="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-xs space-y-4 transition-colors">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div>
-                <div className="flex items-center gap-2 text-xs font-mono font-semibold uppercase text-sky-600 dark:text-sky-400">
+                <div className="flex items-center gap-2 text-xs font-mono font-semibold uppercase text-emerald-600 dark:text-emerald-400">
                   <ShieldCheck className="w-4 h-4" />
                   <span>Optional Identity Assurance</span>
                 </div>
@@ -904,7 +904,7 @@ Exported from verified patient health portal.`;
                 <button
                   type="button"
                   onClick={() => onNavigate('/dashboard/identity-verification')}
-                  className="px-4 py-2 bg-sky-600 hover:bg-sky-700 text-white font-bold text-xs rounded-xl shadow-xs transition-colors cursor-pointer flex items-center gap-1.5"
+                  className="px-4 py-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs rounded-xl shadow-xs transition-colors cursor-pointer flex items-center gap-1.5"
                 >
                   <span>Manage Verification</span>
                   <ChevronRight className="w-3.5 h-3.5" />
@@ -918,7 +918,7 @@ Exported from verified patient health portal.`;
             <div className="border-b border-slate-100 dark:border-slate-800 pb-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div>
                 <h3 className="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                  <Laptop className="w-4 h-4 text-blue-600" />
+                  <Laptop className="w-4 h-4 text-emerald-600" />
                   <span>Active Sessions & Session Timeout</span>
                 </h3>
                 <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
@@ -1003,7 +1003,7 @@ Exported from verified patient health portal.`;
               </div>
               <div className="p-3 bg-slate-50/60 dark:bg-slate-800/40 flex items-center justify-between">
                 <div>
-                  <span className="font-bold text-blue-700 dark:text-blue-400 mr-2">[TOKEN_ISSUED]</span>
+                  <span className="font-bold text-emerald-700 dark:text-emerald-400 mr-2">[TOKEN_ISSUED]</span>
                   <span className="text-slate-700 dark:text-slate-300">Pre-encounter Doctor Handoff brief token synthesized</span>
                 </div>
                 <span className="text-[10px] text-slate-400">Mar 24, 09:00 AM</span>
@@ -1053,7 +1053,7 @@ Exported from verified patient health portal.`;
                   <button
                     type="button"
                     onClick={handleRequestPushPermission}
-                    className="px-3 py-1 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs rounded-lg transition-colors cursor-pointer"
+                    className="px-3 py-1 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs rounded-lg transition-colors cursor-pointer"
                   >
                     Enable
                   </button>
@@ -1079,7 +1079,7 @@ Exported from verified patient health portal.`;
                     type="checkbox"
                     checked={medicationReminders}
                     onChange={(e) => setMedicationReminders(e.target.checked)}
-                    className="w-4 h-4 rounded text-blue-600"
+                    className="w-4 h-4 rounded text-emerald-600"
                   />
                 </label>
 
@@ -1094,7 +1094,7 @@ Exported from verified patient health portal.`;
                     type="checkbox"
                     checked={appointmentReminders}
                     onChange={(e) => setAppointmentReminders(e.target.checked)}
-                    className="w-4 h-4 rounded text-blue-600"
+                    className="w-4 h-4 rounded text-emerald-600"
                   />
                 </label>
 
@@ -1109,7 +1109,7 @@ Exported from verified patient health portal.`;
                     type="checkbox"
                     checked={labReportAlerts}
                     onChange={(e) => setLabReportAlerts(e.target.checked)}
-                    className="w-4 h-4 rounded text-blue-600"
+                    className="w-4 h-4 rounded text-emerald-600"
                   />
                 </label>
 
@@ -1124,7 +1124,7 @@ Exported from verified patient health portal.`;
                     type="checkbox"
                     checked={emergencySosStatus}
                     onChange={(e) => setEmergencySosStatus(e.target.checked)}
-                    className="w-4 h-4 rounded text-blue-600"
+                    className="w-4 h-4 rounded text-emerald-600"
                   />
                 </label>
 
@@ -1139,7 +1139,7 @@ Exported from verified patient health portal.`;
                     type="checkbox"
                     checked={securityAlerts}
                     onChange={(e) => setSecurityAlerts(e.target.checked)}
-                    className="w-4 h-4 rounded text-blue-600"
+                    className="w-4 h-4 rounded text-emerald-600"
                   />
                 </label>
 
@@ -1154,7 +1154,7 @@ Exported from verified patient health portal.`;
                     type="checkbox"
                     checked={emailDigests}
                     onChange={(e) => setEmailDigests(e.target.checked)}
-                    className="w-4 h-4 rounded text-blue-600"
+                    className="w-4 h-4 rounded text-emerald-600"
                   />
                 </label>
               </div>
@@ -1275,7 +1275,7 @@ Exported from verified patient health portal.`;
                   type="checkbox"
                   checked={generalPortalConsent}
                   onChange={(e) => setGeneralPortalConsent(e.target.checked)}
-                  className="w-4 h-4 rounded text-blue-600"
+                  className="w-4 h-4 rounded text-emerald-600"
                 />
               </label>
 
@@ -1290,7 +1290,7 @@ Exported from verified patient health portal.`;
                   type="checkbox"
                   checked={aiTriageConsent}
                   onChange={(e) => setAiTriageConsent(e.target.checked)}
-                  className="w-4 h-4 rounded text-blue-600"
+                  className="w-4 h-4 rounded text-emerald-600"
                 />
               </label>
 
@@ -1305,7 +1305,7 @@ Exported from verified patient health portal.`;
                   type="checkbox"
                   checked={emergencyResponderConsent}
                   onChange={(e) => setEmergencyResponderConsent(e.target.checked)}
-                  className="w-4 h-4 rounded text-blue-600"
+                  className="w-4 h-4 rounded text-emerald-600"
                 />
               </label>
             </div>
@@ -1367,7 +1367,7 @@ Exported from verified patient health portal.`;
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 dark:border-slate-800 pb-5">
               <div>
                 <h3 className="text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                  <TestTube className="w-5 h-5 text-blue-600 dark:text-blue-400" />
+                  <TestTube className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
                   <span>Clinical Health, Medication Management & Security Verification Suite</span>
                 </h3>
                 <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 max-w-2xl leading-relaxed">
@@ -1379,7 +1379,7 @@ Exported from verified patient health portal.`;
                 type="button"
                 onClick={handleRunTests}
                 disabled={isRunningTests}
-                className="px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs sm:text-sm rounded-xl shadow-xs transition-colors flex items-center gap-2 shrink-0 cursor-pointer disabled:opacity-60"
+                className="px-5 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm rounded-xl shadow-xs transition-colors flex items-center gap-2 shrink-0 cursor-pointer disabled:opacity-60"
               >
                 <Play className="w-4 h-4" />
                 <span>{isRunningTests ? 'Executing Test Suite...' : 'Run All Verification Tests'}</span>
@@ -1389,11 +1389,11 @@ Exported from verified patient health portal.`;
             {testResults ? (
               <div className="space-y-5 pt-2">
                 <div className="grid grid-cols-3 gap-3">
-                  <div className="p-4 rounded-2xl bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-900 text-center">
-                    <span className="text-3xl font-black font-mono text-blue-900 dark:text-blue-200 block">
+                  <div className="p-4 rounded-2xl bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-900 text-center">
+                    <span className="text-3xl font-black font-mono text-emerald-900 dark:text-emerald-200 block">
                       {testResults.total}
                     </span>
-                    <span className="text-xs font-bold text-blue-700 dark:text-blue-300">Total Assertions</span>
+                    <span className="text-xs font-bold text-emerald-700 dark:text-emerald-300">Total Assertions</span>
                   </div>
                   <div className="p-4 rounded-2xl bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800 text-center">
                     <span className="text-3xl font-black font-mono text-emerald-900 dark:text-emerald-200 block">
@@ -1450,7 +1450,7 @@ Exported from verified patient health portal.`;
                 <button
                   type="button"
                   onClick={handleRunTests}
-                  className="px-4 py-2 bg-blue-600 text-white rounded-xl font-bold cursor-pointer hover:bg-blue-700"
+                  className="px-4 py-2 bg-emerald-600 text-white rounded-xl font-bold cursor-pointer hover:bg-emerald-700"
                 >
                   Run All Verification Tests
                 </button>
@@ -1579,7 +1579,7 @@ Exported from verified patient health portal.`;
                 </button>
                 <button
                   type="submit"
-                  className="px-5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold"
+                  className="px-5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold"
                 >
                   Update Password
                 </button>

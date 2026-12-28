@@ -18,14 +18,14 @@ export const SecurityPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssessm
             onNavigate('/');
             window.scrollTo({ top: 0, behavior: 'smooth' });
           }}
-          className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-medical-blue dark:hover:text-teal-400 transition-colors cursor-pointer"
+          className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-emerald-600 dark:hover:text-teal-400 transition-colors cursor-pointer"
         >
           <ArrowLeft className="w-3.5 h-3.5" />
           <span>Back to Home</span>
         </button>
 
         <div className="max-w-3xl space-y-3">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-900/40 text-medical-blue dark:text-teal-400 text-xs font-semibold uppercase tracking-wider">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-900/40 text-emerald-600 dark:text-teal-400 text-xs font-semibold uppercase tracking-wider">
             <Lock className="w-3.5 h-3.5" />
             <span>Infrastructure &amp; Cryptography Architecture</span>
           </div>
@@ -52,10 +52,10 @@ export const SecurityPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssessm
         <PrivacySecuritySection />
 
         {/* Security Principles Table */}
-        <div className="bg-white dark:bg-[#0E1A2D] rounded-3xl border border-slate-200 dark:border-[#1E2E47] p-6 sm:p-8 space-y-6 shadow-xs transition-colors">
+        <div className="bg-white dark:bg-[#171F30] rounded-3xl border border-slate-200 dark:border-[#283548] p-6 sm:p-8 space-y-6 shadow-xs transition-colors">
           <h3 className="text-lg font-heading font-bold text-slate-900 dark:text-white">Architectural Guarantees &amp; Non-Negotiables</h3>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs text-slate-600 dark:text-slate-300">
-            <div className="p-5 bg-slate-50 dark:bg-[#15233C] rounded-2xl border border-slate-200 dark:border-slate-800 space-y-2">
+            <div className="p-5 bg-slate-50 dark:bg-[#202B3C] rounded-2xl border border-slate-200 dark:border-slate-800 space-y-2">
               <span className="font-bold text-slate-900 dark:text-white flex items-center gap-2">
                 <ShieldCheck className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0" />
                 <span>Zero Commercial Data Resale</span>
@@ -64,7 +64,7 @@ export const SecurityPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssessm
                 Health information is never packaged into advertising audiences, sold to data brokers, or monetized for commercial intelligence.
               </p>
             </div>
-            <div className="p-5 bg-slate-50 dark:bg-[#15233C] rounded-2xl border border-slate-200 dark:border-slate-800 space-y-2">
+            <div className="p-5 bg-slate-50 dark:bg-[#202B3C] rounded-2xl border border-slate-200 dark:border-slate-800 space-y-2">
               <span className="font-bold text-slate-900 dark:text-white flex items-center gap-2">
                 <ShieldCheck className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0" />
                 <span>Explicit Revocation Authority</span>

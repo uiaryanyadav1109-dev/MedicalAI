@@ -54,7 +54,7 @@ export const FaqSection: React.FC<FaqSectionProps> = ({ compact = false, onNavig
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
                 placeholder="Search health questions, safety policies, or report features..."
-                className="w-full pl-10 pr-4 py-2.5 bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 rounded-xl text-xs sm:text-sm text-slate-900 dark:text-slate-100 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent shadow-2xs transition-colors"
+                className="w-full pl-10 pr-4 py-2.5 bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 rounded-xl text-xs sm:text-sm text-slate-900 dark:text-slate-100 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent shadow-2xs transition-colors"
               />
             </div>
 
@@ -72,7 +72,7 @@ export const FaqSection: React.FC<FaqSectionProps> = ({ compact = false, onNavig
                   onClick={() => setSelectedCategory(cat.id)}
                   className={`px-3 py-1.5 rounded-lg font-medium transition-colors ${
                     selectedCategory === cat.id
-                      ? 'bg-blue-600 text-white shadow-xs'
+                      ? 'bg-emerald-600 text-white shadow-xs'
                       : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800'
                   }`}
                 >
@@ -101,7 +101,7 @@ export const FaqSection: React.FC<FaqSectionProps> = ({ compact = false, onNavig
                     <span className="text-sm font-bold text-slate-900 dark:text-slate-100">{faq.question}</span>
                     <ChevronDown
                       className={`w-4 h-4 text-slate-500 dark:text-slate-400 shrink-0 transition-transform duration-200 ${
-                        isOpen ? 'rotate-180 text-blue-600 dark:text-blue-400' : ''
+                        isOpen ? 'rotate-180 text-emerald-600 dark:text-emerald-400' : ''
                       }`}
                     />
                   </button>
@@ -121,9 +121,9 @@ export const FaqSection: React.FC<FaqSectionProps> = ({ compact = false, onNavig
           )}
         </div>
 
-        <div className="mt-8 p-4 bg-blue-50/60 dark:bg-blue-950/40 rounded-xl border border-blue-200/80 dark:border-blue-900/60 text-xs text-blue-950 dark:text-blue-200 flex items-center justify-between gap-3 flex-wrap">
+        <div className="mt-8 p-4 bg-emerald-50/60 dark:bg-emerald-950/40 rounded-xl border border-emerald-200/80 dark:border-emerald-900/60 text-xs text-emerald-950 dark:text-emerald-200 flex items-center justify-between gap-3 flex-wrap">
           <div className="flex items-center gap-3">
-            <ShieldCheck className="w-4 h-4 text-blue-700 dark:text-blue-400 shrink-0" />
+            <ShieldCheck className="w-4 h-4 text-emerald-700 dark:text-emerald-400 shrink-0" />
             <span>
               Have more questions? Review our full FAQ, Security Architecture, or Medical Disclaimer.
             </span>
@@ -131,7 +131,7 @@ export const FaqSection: React.FC<FaqSectionProps> = ({ compact = false, onNavig
           {compact && onNavigate && (
             <button
               onClick={() => onNavigate('/faq')}
-              className="font-bold text-blue-700 dark:text-blue-300 hover:underline cursor-pointer"
+              className="font-bold text-emerald-700 dark:text-emerald-300 hover:underline cursor-pointer"
             >
               View All FAQs →
             </button>

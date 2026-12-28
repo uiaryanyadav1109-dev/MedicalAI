@@ -137,14 +137,14 @@ export const PatientHeader: React.FC<PatientHeaderProps> = ({
               aria-label="Notifications"
             >
               <Bell className="w-4 h-4" />
-              <span className="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-medical-blue animate-pulse" />
+              <span className="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-emerald-600 animate-pulse" />
             </button>
 
             {showNotifications && (
-              <div className="absolute right-0 mt-2 w-72 sm:w-80 bg-white dark:bg-[#0E1A2D] rounded-2xl shadow-xl border border-slate-200 dark:border-slate-800 p-3 space-y-2 z-50 text-xs">
+              <div className="absolute right-0 mt-2 w-72 sm:w-80 bg-white dark:bg-[#171F30] rounded-2xl shadow-xl border border-slate-200 dark:border-slate-800 p-3 space-y-2 z-50 text-xs">
                 <div className="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-2">
                   <span className="font-heading font-bold text-slate-900 dark:text-white">Clinical Notifications</span>
-                  <span className="text-[10px] text-medical-blue dark:text-teal-400 font-semibold">2 New</span>
+                  <span className="text-[10px] text-emerald-600 dark:text-teal-400 font-semibold">2 New</span>
                 </div>
                 <div className="space-y-1.5">
                   {notifications.map((n) => (
@@ -171,7 +171,7 @@ export const PatientHeader: React.FC<PatientHeaderProps> = ({
               size="sm"
             />
             <div className="hidden sm:block">
-              <span className="text-xs font-bold text-slate-800 dark:text-slate-200 group-hover:text-medical-blue dark:group-hover:text-teal-400 block transition-colors leading-tight truncate max-w-[110px]">
+              <span className="text-xs font-bold text-slate-800 dark:text-slate-200 group-hover:text-emerald-600 dark:group-hover:text-teal-400 block transition-colors leading-tight truncate max-w-[110px]">
                 {user?.name || 'Aryan Yadav'}
               </span>
               <span className="text-[10px] text-slate-400 dark:text-slate-500 block font-mono">
@@ -189,7 +189,7 @@ export const PatientHeader: React.FC<PatientHeaderProps> = ({
           role="dialog"
           aria-modal="true"
         >
-          <div className="bg-white dark:bg-[#0E1A2D] rounded-2xl max-w-lg w-full p-6 shadow-2xl border-2 border-rose-300 dark:border-rose-900/60 space-y-4">
+          <div className="bg-white dark:bg-[#171F30] rounded-2xl max-w-lg w-full p-6 shadow-2xl border-2 border-rose-300 dark:border-rose-900/60 space-y-4">
             <div className="flex items-start justify-between border-b border-slate-100 dark:border-slate-800 pb-3">
               <div className="flex items-center gap-2.5">
                 <div className="w-9 h-9 rounded-xl bg-rose-100 dark:bg-rose-950/50 text-rose-700 dark:text-rose-400 flex items-center justify-center">
@@ -226,7 +226,7 @@ export const PatientHeader: React.FC<PatientHeaderProps> = ({
             <div className="pt-2 flex justify-end">
               <button
                 onClick={() => setShowEmergencyModal(false)}
-                className="px-4 py-2 bg-slate-900 dark:bg-medical-blue hover:bg-slate-800 dark:hover:bg-blue-700 text-white text-xs font-semibold rounded-lg transition-colors"
+                className="px-4 py-2 bg-slate-900 dark:bg-emerald-600 hover:bg-slate-800 dark:hover:bg-emerald-700 text-white text-xs font-semibold rounded-lg transition-colors"
               >
                 I Understand
               </button>

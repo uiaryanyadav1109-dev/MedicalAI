@@ -34,7 +34,7 @@ export const SafetyLimitsSection: React.FC = () => {
     <section className="py-20 lg:py-28 bg-slate-900 text-white border-b border-slate-800" id="safety-limits">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="text-xs font-semibold tracking-wider text-blue-400 uppercase mb-3 font-mono">
+          <div className="text-xs font-semibold tracking-wider text-emerald-400 uppercase mb-3 font-mono">
             Clinical Governance & Alignment
           </div>
           <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-white leading-tight">
@@ -55,16 +55,16 @@ export const SafetyLimitsSection: React.FC = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
             {/* Stage 1 */}
             <div className="bg-slate-900 p-5 rounded-xl border border-slate-800 text-center space-y-2">
-              <span className="text-xs font-mono text-blue-400">Stage 01</span>
+              <span className="text-xs font-mono text-emerald-400">Stage 01</span>
               <div className="text-sm font-bold text-white">Synthesized AI Response</div>
               <p className="text-xs text-slate-400">Raw contextual response formulated from patient intake dialogue.</p>
             </div>
 
             {/* Stage 2 */}
-            <div className="bg-blue-950/60 p-5 rounded-xl border border-blue-800 text-center space-y-2 relative">
-              <span className="text-xs font-mono text-blue-300 font-semibold">Stage 02</span>
+            <div className="bg-emerald-950/60 p-5 rounded-xl border border-emerald-800 text-center space-y-2 relative">
+              <span className="text-xs font-mono text-emerald-300 font-semibold">Stage 02</span>
               <div className="text-sm font-bold text-white flex items-center justify-center gap-1.5">
-                <ShieldCheck className="w-4 h-4 text-blue-400" />
+                <ShieldCheck className="w-4 h-4 text-emerald-400" />
                 <span>Deterministic Safety Engine</span>
               </div>
               <p className="text-xs text-slate-300">
@@ -101,7 +101,7 @@ export const SafetyLimitsSection: React.FC = () => {
               className="bg-slate-950/60 p-5 rounded-xl border border-slate-800 space-y-2"
             >
               <div className="flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-blue-400" />
+                <span className="w-2 h-2 rounded-full bg-emerald-400" />
                 <h3 className="text-sm font-semibold text-white">{sf.title}</h3>
               </div>
               <p className="text-xs text-slate-400 leading-relaxed">{sf.desc}</p>

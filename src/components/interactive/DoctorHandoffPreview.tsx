@@ -16,7 +16,7 @@ export const DoctorHandoffPreview: React.FC = () => {
       {/* Header */}
       <div className="bg-slate-50 border-b border-slate-200 px-4 py-3 flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-2">
-          <Stethoscope className="w-4 h-4 text-blue-600" />
+          <Stethoscope className="w-4 h-4 text-emerald-600" />
           <span className="font-semibold text-xs text-slate-800">1-Page Doctor Handoff Synthesizer</span>
           <span className="text-slate-300">·</span>
           <span className="text-[11px] font-mono text-slate-500">Structured Clinical Summary</span>
@@ -49,9 +49,9 @@ export const DoctorHandoffPreview: React.FC = () => {
 
       <div className="p-5 sm:p-6">
         {/* Verification Status Banner */}
-        <div className="mb-5 p-3 rounded-lg border bg-blue-50/50 border-blue-100 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs">
-          <div className="flex items-center gap-2 text-blue-900">
-            <Lock className="w-4 h-4 text-blue-600 shrink-0" />
+        <div className="mb-5 p-3 rounded-lg border bg-emerald-50/50 border-emerald-100 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs">
+          <div className="flex items-center gap-2 text-emerald-900">
+            <Lock className="w-4 h-4 text-emerald-600 shrink-0" />
             <span>
               <strong>Consent Protocol:</strong> Patient reviews and explicitly authorizes every section prior to clinician transmission.
             </span>
@@ -143,8 +143,8 @@ export const DoctorHandoffPreview: React.FC = () => {
             </div>
           </div>
 
-          <div className="bg-blue-50/40 p-3.5 rounded border border-blue-200/80">
-            <span className="font-mono text-[10px] uppercase text-blue-800 font-semibold block mb-1">
+          <div className="bg-emerald-50/40 p-3.5 rounded border border-emerald-200/80">
+            <span className="font-mono text-[10px] uppercase text-emerald-800 font-semibold block mb-1">
               Prioritized Questions for Clinician (Patient-Approved)
             </span>
             <ol className="list-decimal list-inside space-y-1 text-slate-700">
@@ -170,7 +170,7 @@ export const DoctorHandoffPreview: React.FC = () => {
             </button>
             <button
               onClick={() => alert('In connected deployments, this exports an encrypted PDF or transmits directly to verified provider portals.')}
-              className="px-3.5 py-1.5 bg-blue-600 hover:bg-blue-700 text-white rounded-md text-xs font-semibold shadow-xs transition-colors flex items-center gap-1.5"
+              className="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-md text-xs font-semibold shadow-xs transition-colors flex items-center gap-1.5"
             >
               <FileCheck className="w-3.5 h-3.5" />
               <span>Export Clinical Brief</span>

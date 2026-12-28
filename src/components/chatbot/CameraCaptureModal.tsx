@@ -264,7 +264,7 @@ export const CameraCaptureModal: React.FC<CameraCaptureModalProps> = ({
         {/* Sleek Medical Header */}
         <div className="shrink-0 flex items-center justify-between px-4 sm:px-5 py-3 border-b border-slate-800/80 bg-slate-900/90 backdrop-blur-md text-white z-20">
           <div className="flex items-center gap-3">
-            <div className="relative p-2 rounded-xl bg-gradient-to-br from-blue-600/20 to-cyan-500/20 border border-blue-500/30 text-blue-400">
+            <div className="relative p-2 rounded-xl bg-gradient-to-br from-emerald-600/20 to-teal-500/20 border border-emerald-500/30 text-emerald-400">
               <Camera className="w-4 h-4 sm:w-5 sm:h-5" />
               {!capturedImageUrl && !error && (
                 <span className="absolute -top-0.5 -right-0.5 w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
@@ -294,7 +294,7 @@ export const CameraCaptureModal: React.FC<CameraCaptureModalProps> = ({
                   onClick={() => setShowGrid(!showGrid)}
                   className={`p-1.5 sm:p-2 rounded-xl transition-colors ${
                     showGrid
-                      ? 'bg-blue-600/20 text-blue-400 border border-blue-500/40'
+                      ? 'bg-emerald-600/20 text-emerald-400 border border-emerald-500/40'
                       : 'text-slate-400 hover:text-white hover:bg-slate-800/80'
                   }`}
                   title="Toggle Framing Grid"
@@ -359,7 +359,7 @@ export const CameraCaptureModal: React.FC<CameraCaptureModalProps> = ({
               onClick={() => setCaptureMode('document')}
               className={`flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium transition-all ${
                 captureMode === 'document'
-                  ? 'bg-blue-600 text-white shadow-md shadow-blue-600/30 ring-1 ring-blue-400/50'
+                  ? 'bg-emerald-600 text-white shadow-md shadow-emerald-600/30 ring-1 ring-emerald-400/50'
                   : 'text-slate-400 hover:text-slate-200 hover:bg-slate-900'
               }`}
             >
@@ -371,7 +371,7 @@ export const CameraCaptureModal: React.FC<CameraCaptureModalProps> = ({
               onClick={() => setCaptureMode('symptom')}
               className={`flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium transition-all ${
                 captureMode === 'symptom'
-                  ? 'bg-blue-600 text-white shadow-md shadow-blue-600/30 ring-1 ring-blue-400/50'
+                  ? 'bg-emerald-600 text-white shadow-md shadow-emerald-600/30 ring-1 ring-emerald-400/50'
                   : 'text-slate-400 hover:text-slate-200 hover:bg-slate-900'
               }`}
             >
@@ -383,7 +383,7 @@ export const CameraCaptureModal: React.FC<CameraCaptureModalProps> = ({
               onClick={() => setCaptureMode('general')}
               className={`flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium transition-all ${
                 captureMode === 'general'
-                  ? 'bg-blue-600 text-white shadow-md shadow-blue-600/30 ring-1 ring-blue-400/50'
+                  ? 'bg-emerald-600 text-white shadow-md shadow-emerald-600/30 ring-1 ring-emerald-400/50'
                   : 'text-slate-400 hover:text-slate-200 hover:bg-slate-900'
               }`}
             >
@@ -420,7 +420,7 @@ export const CameraCaptureModal: React.FC<CameraCaptureModalProps> = ({
               <button
                 type="button"
                 onClick={() => nativeCameraInputRef.current?.click()}
-                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-blue-600 to-cyan-600 hover:from-blue-500 hover:to-cyan-500 text-white text-xs font-semibold shadow-lg shadow-blue-600/30 transition-all active:scale-95"
+                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white text-xs font-semibold shadow-lg shadow-emerald-600/30 transition-all active:scale-95"
               >
                 <Upload className="w-4 h-4" />
                 <span>Upload Medical Photo / File</span>
@@ -432,9 +432,9 @@ export const CameraCaptureModal: React.FC<CameraCaptureModalProps> = ({
           {isLoading && !error && (
             <div className="p-8 text-center space-y-3 text-slate-400">
               <div className="relative w-10 h-10 mx-auto">
-                <div className="w-10 h-10 border-2 border-blue-500/20 border-t-blue-500 rounded-full animate-spin" />
+                <div className="w-10 h-10 border-2 border-emerald-500/20 border-t-blue-500 rounded-full animate-spin" />
                 <div className="absolute inset-0 flex items-center justify-center">
-                  <Camera className="w-4 h-4 text-blue-400" />
+                  <Camera className="w-4 h-4 text-emerald-400" />
                 </div>
               </div>
               <p className="text-xs font-medium text-slate-300">Initializing clinical optical feed...</p>
@@ -486,16 +486,16 @@ export const CameraCaptureModal: React.FC<CameraCaptureModalProps> = ({
                 {/* Mode-specific HUD Framing Reticle */}
                 {captureMode === 'document' && (
                   <div className="absolute inset-5 sm:inset-8 pointer-events-none flex flex-col justify-between z-10">
-                    <div className="relative w-full h-full border border-cyan-400/30 rounded-2xl p-2.5 flex flex-col justify-between shadow-[0_0_25px_rgba(6,182,212,0.12)]">
+                    <div className="relative w-full h-full border border-teal-400/30 rounded-2xl p-2.5 flex flex-col justify-between shadow-[0_0_25px_rgba(6,182,212,0.12)]">
                       {/* High-tech Glowing Corners */}
                       <div className="flex justify-between">
-                        <div className="w-6 h-6 border-t-2 border-l-2 border-cyan-400 rounded-tl-lg shadow-[0_0_8px_rgba(6,182,212,0.8)]" />
-                        <div className="w-6 h-6 border-t-2 border-r-2 border-cyan-400 rounded-tr-lg shadow-[0_0_8px_rgba(6,182,212,0.8)]" />
+                        <div className="w-6 h-6 border-t-2 border-l-2 border-teal-400 rounded-tl-lg shadow-[0_0_8px_rgba(6,182,212,0.8)]" />
+                        <div className="w-6 h-6 border-t-2 border-r-2 border-teal-400 rounded-tr-lg shadow-[0_0_8px_rgba(6,182,212,0.8)]" />
                       </div>
 
                       <div className="flex justify-between">
-                        <div className="w-6 h-6 border-b-2 border-l-2 border-cyan-400 rounded-bl-lg shadow-[0_0_8px_rgba(6,182,212,0.8)]" />
-                        <div className="w-6 h-6 border-b-2 border-r-2 border-cyan-400 rounded-br-lg shadow-[0_0_8px_rgba(6,182,212,0.8)]" />
+                        <div className="w-6 h-6 border-b-2 border-l-2 border-teal-400 rounded-bl-lg shadow-[0_0_8px_rgba(6,182,212,0.8)]" />
+                        <div className="w-6 h-6 border-b-2 border-r-2 border-teal-400 rounded-br-lg shadow-[0_0_8px_rgba(6,182,212,0.8)]" />
                       </div>
                     </div>
                   </div>
@@ -503,11 +503,11 @@ export const CameraCaptureModal: React.FC<CameraCaptureModalProps> = ({
 
                 {captureMode === 'symptom' && (
                   <div className="absolute inset-0 pointer-events-none flex items-center justify-center z-10">
-                    <div className="relative w-48 h-48 sm:w-56 sm:h-56 rounded-full border-2 border-dashed border-blue-400/60 flex items-center justify-center shadow-[0_0_30px_rgba(59,130,246,0.15)] animate-pulse">
+                    <div className="relative w-48 h-48 sm:w-56 sm:h-56 rounded-full border-2 border-dashed border-emerald-400/60 flex items-center justify-center shadow-[0_0_30px_rgba(59,130,246,0.15)] animate-pulse">
                       {/* Center Crosshair */}
-                      <div className="w-6 h-0.5 bg-blue-400/70" />
-                      <div className="h-6 w-0.5 bg-blue-400/70 absolute" />
-                      <div className="w-2.5 h-2.5 rounded-full border border-blue-300 absolute" />
+                      <div className="w-6 h-0.5 bg-emerald-400/70" />
+                      <div className="h-6 w-0.5 bg-emerald-400/70 absolute" />
+                      <div className="w-2.5 h-2.5 rounded-full border border-emerald-300 absolute" />
                     </div>
                   </div>
                 )}
@@ -528,7 +528,7 @@ export const CameraCaptureModal: React.FC<CameraCaptureModalProps> = ({
                 {/* Bottom Guidance Pill - Pinned at bottom to never block center of camera */}
                 <div className="absolute bottom-3 inset-x-0 flex justify-center pointer-events-none z-10 px-4">
                   <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-950/80 backdrop-blur-md border border-white/10 text-[11px] text-slate-200 shadow-xl">
-                    <Sparkles className="w-3.5 h-3.5 text-cyan-400 shrink-0" />
+                    <Sparkles className="w-3.5 h-3.5 text-teal-400 shrink-0" />
                     <span className="font-medium text-center">
                       {captureMode === 'document'
                         ? 'Fit Rx, report, or document within edges'
@@ -560,7 +560,7 @@ export const CameraCaptureModal: React.FC<CameraCaptureModalProps> = ({
               <button
                 type="button"
                 onClick={handleConfirmPhoto}
-                className="w-full sm:flex-1 py-2.5 px-5 rounded-xl bg-gradient-to-r from-blue-600 via-blue-500 to-cyan-500 hover:from-blue-500 hover:to-cyan-400 text-white text-xs sm:text-sm font-semibold flex items-center justify-center gap-2 shadow-lg shadow-blue-600/30 transition-all active:scale-98"
+                className="w-full sm:flex-1 py-2.5 px-5 rounded-xl bg-gradient-to-r from-emerald-600 via-emerald-500 to-teal-500 hover:from-emerald-500 hover:to-teal-400 text-white text-xs sm:text-sm font-semibold flex items-center justify-center gap-2 shadow-lg shadow-emerald-600/30 transition-all active:scale-98"
               >
                 <Check className="w-4 h-4" />
                 <span>Attach to Consultation</span>
@@ -577,7 +577,7 @@ export const CameraCaptureModal: React.FC<CameraCaptureModalProps> = ({
                   className="flex items-center gap-1.5 text-xs text-slate-400 hover:text-slate-200 transition-colors py-2 px-2.5 rounded-xl hover:bg-slate-900"
                   title="Upload from device files"
                 >
-                  <Upload className="w-4 h-4 text-blue-400" />
+                  <Upload className="w-4 h-4 text-emerald-400" />
                   <span className="hidden sm:inline font-medium">Gallery</span>
                 </button>
               </div>
@@ -588,11 +588,11 @@ export const CameraCaptureModal: React.FC<CameraCaptureModalProps> = ({
                   <button
                     type="button"
                     onClick={handleCaptureSnapshot}
-                    className="group relative w-14 h-14 sm:w-16 sm:h-16 rounded-full border-4 border-white/30 p-1 flex items-center justify-center hover:border-cyan-400/80 active:scale-90 transition-all shadow-xl shadow-cyan-500/10"
+                    className="group relative w-14 h-14 sm:w-16 sm:h-16 rounded-full border-4 border-white/30 p-1 flex items-center justify-center hover:border-teal-400/80 active:scale-90 transition-all shadow-xl shadow-teal-500/10"
                     title="Take Photo"
                     aria-label="Take Photo"
                   >
-                    <div className="w-full h-full rounded-full bg-gradient-to-tr from-blue-600 to-cyan-500 group-hover:from-blue-500 group-hover:to-cyan-400 shadow-md transition-colors flex items-center justify-center">
+                    <div className="w-full h-full rounded-full bg-gradient-to-tr from-emerald-600 to-teal-500 group-hover:from-emerald-500 group-hover:to-teal-400 shadow-md transition-colors flex items-center justify-center">
                       <div className="w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-white/90 shadow-sm" />
                     </div>
                   </button>

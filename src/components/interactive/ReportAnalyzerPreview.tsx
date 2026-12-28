@@ -12,7 +12,7 @@ export const ReportAnalyzerPreview: React.FC = () => {
       {/* Header bar */}
       <div className="bg-slate-50 border-b border-slate-200 px-4 py-3 flex flex-wrap items-center justify-between gap-2">
         <div className="flex items-center gap-2">
-          <FileText className="w-4 h-4 text-blue-600" />
+          <FileText className="w-4 h-4 text-emerald-600" />
           <span className="font-semibold text-xs text-slate-800">{DEMO_CBC_REPORT.reportTitle}</span>
           <span className="text-slate-300">·</span>
           <span className="text-[11px] text-slate-500 font-mono">Demo ID: {DEMO_CBC_REPORT.patientDemoId}</span>
@@ -40,7 +40,7 @@ export const ReportAnalyzerPreview: React.FC = () => {
                   onClick={() => setSelectedAnalyte(item)}
                   className={`w-full text-left p-3 rounded-lg border transition-all flex items-center justify-between ${
                     isSelected
-                      ? 'border-blue-500 bg-blue-50/40 shadow-xs'
+                      ? 'border-emerald-500 bg-emerald-50/40 shadow-xs'
                       : 'border-slate-200 hover:border-slate-300 hover:bg-slate-50/60'
                   }`}
                 >
@@ -68,7 +68,7 @@ export const ReportAnalyzerPreview: React.FC = () => {
                       </div>
                     </div>
                     <ArrowUpRight
-                      className={`w-4 h-4 ${isSelected ? 'text-blue-600' : 'text-slate-300'}`}
+                      className={`w-4 h-4 ${isSelected ? 'text-emerald-600' : 'text-slate-300'}`}
                     />
                   </div>
                 </button>
@@ -119,7 +119,7 @@ export const ReportAnalyzerPreview: React.FC = () => {
                 <div className="space-y-3 text-xs leading-relaxed text-slate-700">
                   <div className="p-3 bg-white rounded-lg border border-slate-200">
                     <div className="font-semibold text-slate-900 mb-1 flex items-center gap-1.5">
-                      <Sparkles className="w-3.5 h-3.5 text-blue-600" />
+                      <Sparkles className="w-3.5 h-3.5 text-emerald-600" />
                       Plain Language Translation
                     </div>
                     <p>{selectedAnalyte.explanation}</p>
@@ -136,7 +136,7 @@ export const ReportAnalyzerPreview: React.FC = () => {
                 <div className="space-y-3 text-xs text-slate-700">
                   <div className="p-3 bg-white rounded-lg border border-slate-200 space-y-2">
                     <div className="font-semibold text-slate-900 flex items-center gap-1.5">
-                      <HelpCircle className="w-3.5 h-3.5 text-blue-600" />
+                      <HelpCircle className="w-3.5 h-3.5 text-emerald-600" />
                       Suggested Discussion Points for Your Doctor:
                     </div>
                     <ul className="list-disc list-inside space-y-1 text-slate-600">

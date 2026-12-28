@@ -22,7 +22,7 @@ export const QrSharePreview: React.FC = () => {
       {/* Top Bar */}
       <div className="bg-slate-50 border-b border-slate-200 px-4 py-3 flex items-center justify-between text-xs">
         <div className="flex items-center gap-2">
-          <QrCode className="w-4 h-4 text-blue-600" />
+          <QrCode className="w-4 h-4 text-emerald-600" />
           <span className="font-semibold text-slate-800">Ephemeral Token Sharing</span>
           <span className="text-slate-300">·</span>
           <span className="text-[11px] font-mono text-slate-500">Zero-Payload Architecture</span>
@@ -44,15 +44,15 @@ export const QrSharePreview: React.FC = () => {
               {/* Corner markers */}
               <rect x="5" y="5" width="25" height="25" fill="#0F172A" rx="2" />
               <rect x="9" y="9" width="17" height="17" fill="white" rx="1" />
-              <rect x="13" y="13" width="9" height="9" fill="#2563EB" rx="1" />
+              <rect x="13" y="13" width="9" height="9" fill="#0F9F80" rx="1" />
 
               <rect x="70" y="5" width="25" height="25" fill="#0F172A" rx="2" />
               <rect x="74" y="9" width="17" height="17" fill="white" rx="1" />
-              <rect x="78" y="13" width="9" height="9" fill="#2563EB" rx="1" />
+              <rect x="78" y="13" width="9" height="9" fill="#0F9F80" rx="1" />
 
               <rect x="5" y="70" width="25" height="25" fill="#0F172A" rx="2" />
               <rect x="9" y="74" width="17" height="17" fill="white" rx="1" />
-              <rect x="13" y="78" width="9" height="9" fill="#2563EB" rx="1" />
+              <rect x="13" y="78" width="9" height="9" fill="#0F9F80" rx="1" />
 
               {/* Data modules */}
               <rect x="35" y="10" width="6" height="6" fill="#334155" />
@@ -68,7 +68,7 @@ export const QrSharePreview: React.FC = () => {
               <rect x="75" y="35" width="6" height="6" fill="#334155" />
 
               <rect x="10" y="50" width="6" height="6" fill="#334155" />
-              <rect x="45" y="45" width="10" height="10" fill="#2563EB" rx="2" />
+              <rect x="45" y="45" width="10" height="10" fill="#0F9F80" rx="2" />
               <rect x="85" y="50" width="6" height="6" fill="#334155" />
 
               <rect x="35" y="65" width="6" height="6" fill="#334155" />
@@ -113,7 +113,7 @@ export const QrSharePreview: React.FC = () => {
                   onClick={() => setExpiry(t)}
                   className={`flex-1 py-1.5 text-xs font-medium rounded border transition-colors ${
                     expiry === t && !revoked
-                      ? 'border-blue-500 bg-blue-50 text-blue-700 font-semibold'
+                      ? 'border-emerald-500 bg-emerald-50 text-emerald-700 font-semibold'
                       : 'border-slate-200 text-slate-600 hover:bg-slate-50 disabled:opacity-50'
                   }`}
                 >
@@ -140,7 +140,7 @@ export const QrSharePreview: React.FC = () => {
               onClick={handleRevoke}
               className={`flex-1 py-2 px-3 text-xs font-semibold rounded-md transition-colors flex items-center justify-center gap-1.5 ${
                 revoked
-                  ? 'bg-blue-600 hover:bg-blue-700 text-white'
+                  ? 'bg-emerald-600 hover:bg-emerald-700 text-white'
                   : 'bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200'
               }`}
             >

@@ -249,7 +249,7 @@ export const EmergencySosModal: React.FC<EmergencySosModalProps> = ({
               <button
                 type="button"
                 onClick={() => setShowHospitalLocator(true)}
-                className="px-3 py-1.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold rounded-xl flex items-center gap-1.5 shadow-xs transition-colors"
+                className="px-3 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-xl flex items-center gap-1.5 shadow-xs transition-colors"
               >
                 <Building2 className="w-3.5 h-3.5" />
                 <span>Locate Nearest Hospital</span>
@@ -258,14 +258,14 @@ export const EmergencySosModal: React.FC<EmergencySosModalProps> = ({
           </div>
 
           {feedbackNotice && (
-            <div className="mb-4 p-3 bg-blue-50 border border-blue-200 rounded-xl text-xs text-blue-900 flex items-center justify-between gap-2 animate-fadeIn">
+            <div className="mb-4 p-3 bg-emerald-50 border border-emerald-200 rounded-xl text-xs text-emerald-900 flex items-center justify-between gap-2 animate-fadeIn">
               <div className="flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-blue-600 shrink-0" />
+                <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
                 <span>{feedbackNotice}</span>
               </div>
               <button
                 onClick={() => setFeedbackNotice(null)}
-                className="text-blue-600 hover:text-blue-800"
+                className="text-emerald-600 hover:text-emerald-800"
               >
                 <X className="w-3.5 h-3.5" />
               </button>
@@ -301,7 +301,7 @@ export const EmergencySosModal: React.FC<EmergencySosModalProps> = ({
                         onClose();
                         onNavigateToContacts();
                       }}
-                      className="text-blue-600 hover:underline text-[11px] font-semibold"
+                      className="text-emerald-600 hover:underline text-[11px] font-semibold"
                     >
                       Manage Contacts
                     </button>
@@ -334,7 +334,7 @@ export const EmergencySosModal: React.FC<EmergencySosModalProps> = ({
               {/* Permission & Privacy Assurance */}
               <div className="text-[11px] text-slate-600 bg-slate-50 p-3.5 rounded-xl border border-slate-200 space-y-1">
                 <div className="font-bold text-slate-800 flex items-center gap-1.5">
-                  <Navigation className="w-3.5 h-3.5 text-blue-600" />
+                  <Navigation className="w-3.5 h-3.5 text-emerald-600" />
                   <span>Safe Geolocation Permission Architecture:</span>
                 </div>
                 <p className="leading-relaxed">
@@ -394,7 +394,7 @@ export const EmergencySosModal: React.FC<EmergencySosModalProps> = ({
                 <button
                   type="button"
                   onClick={() => handleActivateSos({ forceSimulated: true })}
-                  className="text-xs text-blue-600 hover:underline font-semibold"
+                  className="text-xs text-emerald-600 hover:underline font-semibold"
                 >
                   Skip Waiting · Use Verified Emergency Address
                 </button>
@@ -502,7 +502,7 @@ export const EmergencySosModal: React.FC<EmergencySosModalProps> = ({
                       href={activeEvent.locationLink}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="w-full py-2.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold rounded-xl transition-colors flex items-center justify-center gap-2 shadow-xs group"
+                      className="w-full py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-xl transition-colors flex items-center justify-center gap-2 shadow-xs group"
                     >
                       <MapPin className="w-4 h-4" />
                       <span>Open Verified Clickable Map Link</span>
@@ -529,7 +529,7 @@ export const EmergencySosModal: React.FC<EmergencySosModalProps> = ({
                     onClick={() => setShowManualInput(!showManualInput)}
                     className="px-2.5 py-1.5 bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 rounded-lg font-semibold flex items-center gap-1.5"
                   >
-                    <Edit3 className="w-3.5 h-3.5 text-blue-600" />
+                    <Edit3 className="w-3.5 h-3.5 text-emerald-600" />
                     <span>Enter Cross-Streets</span>
                   </button>
 
@@ -556,11 +556,11 @@ export const EmergencySosModal: React.FC<EmergencySosModalProps> = ({
                         value={manualAddressInput}
                         onChange={(e) => setManualAddressInput(e.target.value)}
                         placeholder="e.g. 505 Parnassus Ave, Emergency Entrance"
-                        className="flex-1 px-3 py-1.5 text-xs border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                        className="flex-1 px-3 py-1.5 text-xs border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500"
                       />
                       <button
                         type="submit"
-                        className="px-3 py-1.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold rounded-lg"
+                        className="px-3 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-lg"
                       >
                         Update
                       </button>

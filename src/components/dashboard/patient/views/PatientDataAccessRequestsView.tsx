@@ -166,7 +166,7 @@ export const PatientDataAccessRequestsView: React.FC<PatientDataAccessRequestsVi
           </button>
           <button
             onClick={() => loadRequests()}
-            className="p-2 bg-blue-50 dark:bg-blue-950/40 text-blue-600 dark:text-blue-400 rounded-xl hover:bg-blue-100 dark:hover:bg-blue-900/40 transition-colors cursor-pointer"
+            className="p-2 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-600 dark:text-emerald-400 rounded-xl hover:bg-emerald-100 dark:hover:bg-emerald-900/40 transition-colors cursor-pointer"
             title="Refresh requests"
           >
             <RefreshCw className="w-4 h-4" />
@@ -198,7 +198,7 @@ export const PatientDataAccessRequestsView: React.FC<PatientDataAccessRequestsVi
           onClick={() => setActiveTab('pending')}
           className={`px-4 py-2 rounded-xl text-xs font-bold transition-colors flex items-center gap-2 cursor-pointer ${
             activeTab === 'pending'
-              ? 'bg-blue-600 text-white shadow-xs'
+              ? 'bg-emerald-600 text-white shadow-xs'
               : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
           }`}
         >
@@ -214,7 +214,7 @@ export const PatientDataAccessRequestsView: React.FC<PatientDataAccessRequestsVi
           onClick={() => setActiveTab('active')}
           className={`px-4 py-2 rounded-xl text-xs font-bold transition-colors flex items-center gap-2 cursor-pointer ${
             activeTab === 'active'
-              ? 'bg-blue-600 text-white shadow-xs'
+              ? 'bg-emerald-600 text-white shadow-xs'
               : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
           }`}
         >
@@ -230,7 +230,7 @@ export const PatientDataAccessRequestsView: React.FC<PatientDataAccessRequestsVi
           onClick={() => setActiveTab('history')}
           className={`px-4 py-2 rounded-xl text-xs font-bold transition-colors flex items-center gap-2 cursor-pointer ${
             activeTab === 'history'
-              ? 'bg-blue-600 text-white shadow-xs'
+              ? 'bg-emerald-600 text-white shadow-xs'
               : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
           }`}
         >
@@ -242,7 +242,7 @@ export const PatientDataAccessRequestsView: React.FC<PatientDataAccessRequestsVi
       {/* Content */}
       {isLoading ? (
         <div className="p-12 text-center text-slate-400 bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800">
-          <RefreshCw className="w-6 h-6 animate-spin mx-auto text-blue-500 mb-2" />
+          <RefreshCw className="w-6 h-6 animate-spin mx-auto text-emerald-500 mb-2" />
           <p className="text-xs">Loading secure access records...</p>
         </div>
       ) : activeTab === 'pending' ? (
@@ -262,17 +262,17 @@ export const PatientDataAccessRequestsView: React.FC<PatientDataAccessRequestsVi
             {pendingRequests.map((req) => (
               <div
                 key={req.id}
-                className="bg-white dark:bg-slate-900 rounded-3xl border-2 border-blue-500/30 p-6 shadow-sm space-y-4 transition-all hover:border-blue-500/60"
+                className="bg-white dark:bg-slate-900 rounded-3xl border-2 border-emerald-500/30 p-6 shadow-sm space-y-4 transition-all hover:border-emerald-500/60"
               >
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-100 dark:border-slate-800 pb-4">
                   <div className="flex items-center gap-3">
-                    <div className="w-10 h-10 rounded-2xl bg-blue-100 dark:bg-blue-950 text-blue-600 dark:text-blue-400 flex items-center justify-center font-bold">
+                    <div className="w-10 h-10 rounded-2xl bg-emerald-100 dark:bg-emerald-950 text-emerald-600 dark:text-emerald-400 flex items-center justify-center font-bold">
                       {req.requesterRole === 'doctor' ? <Stethoscope className="w-5 h-5" /> : <User className="w-5 h-5" />}
                     </div>
                     <div>
                       <div className="flex items-center gap-2">
                         <span className="text-sm font-bold text-slate-900 dark:text-white">{req.requesterName}</span>
-                        <span className="px-2 py-0.5 rounded-md text-[10px] font-mono uppercase font-bold bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 border border-blue-200 dark:border-blue-800">
+                        <span className="px-2 py-0.5 rounded-md text-[10px] font-mono uppercase font-bold bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800">
                           {req.requesterRole}
                         </span>
                       </div>
@@ -522,7 +522,7 @@ export const PatientDataAccessRequestsView: React.FC<PatientDataAccessRequestsVi
                       onChange={() =>
                         setCustomScopes((prev) => (prev ? { ...prev, [key]: !prev[key] } : null))
                       }
-                      className="rounded text-blue-600 focus:ring-0"
+                      className="rounded text-emerald-600 focus:ring-0"
                     />
                     <span className="text-slate-700 dark:text-slate-300 font-medium">{label}</span>
                   </label>
@@ -547,7 +547,7 @@ export const PatientDataAccessRequestsView: React.FC<PatientDataAccessRequestsVi
                     onClick={() => setSelectedDuration(Number(minutes))}
                     className={`py-2 px-3 rounded-xl text-xs font-semibold border transition-all cursor-pointer ${
                       selectedDuration === minutes
-                        ? 'bg-blue-600 text-white border-blue-600'
+                        ? 'bg-emerald-600 text-white border-emerald-600'
                         : 'bg-slate-50 dark:bg-slate-950 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-800 hover:border-slate-300'
                     }`}
                   >

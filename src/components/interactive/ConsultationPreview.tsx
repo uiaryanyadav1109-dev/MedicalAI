@@ -85,7 +85,7 @@ export const ConsultationPreview: React.FC<ConsultationPreviewProps> = ({ onNavi
       {/* Top Banner */}
       <div className="bg-slate-50 dark:bg-slate-800/60 border-b border-slate-200 dark:border-slate-800 px-6 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-slate-600 dark:text-slate-400">
         <div className="flex items-center gap-2.5">
-          <div className="w-2.5 h-2.5 rounded-full bg-blue-500 animate-pulse" />
+          <div className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse" />
           <span className="font-bold text-slate-900 dark:text-white uppercase tracking-wider text-[11px] font-mono">
             Clinical Intake Engine
           </span>
@@ -112,7 +112,7 @@ export const ConsultationPreview: React.FC<ConsultationPreviewProps> = ({ onNavi
                   onClick={() => setActiveScenario(sc)}
                   className={`p-3.5 rounded-2xl border text-left transition-all cursor-pointer ${
                     isSelected
-                      ? 'border-blue-600 dark:border-blue-500 bg-blue-50/50 dark:bg-blue-950/30 ring-2 ring-blue-500/20 shadow-xs'
+                      ? 'border-emerald-600 dark:border-emerald-500 bg-emerald-50/50 dark:bg-emerald-950/30 ring-2 ring-emerald-500/20 shadow-xs'
                       : 'border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-800/40 hover:bg-slate-100 dark:hover:bg-slate-800'
                   }`}
                 >
@@ -139,7 +139,7 @@ export const ConsultationPreview: React.FC<ConsultationPreviewProps> = ({ onNavi
           <div className="lg:col-span-5 bg-slate-50 dark:bg-slate-800/30 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 flex flex-col justify-between space-y-4">
             <div className="space-y-3">
               <div className="flex items-center gap-2 text-xs font-bold text-slate-700 dark:text-slate-300">
-                <Layers className="w-4 h-4 text-blue-600 dark:text-blue-400" />
+                <Layers className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
                 <span>1. Patient Free-Text Narrative</span>
               </div>
               <div className="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-sm text-slate-800 dark:text-slate-200 italic leading-relaxed">
@@ -150,12 +150,12 @@ export const ConsultationPreview: React.FC<ConsultationPreviewProps> = ({ onNavi
               </p>
             </div>
 
-            <div className="p-3.5 rounded-xl bg-blue-500/10 border border-blue-500/20 text-xs text-blue-900 dark:text-blue-200 space-y-1">
+            <div className="p-3.5 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-xs text-emerald-900 dark:text-emerald-200 space-y-1">
               <div className="flex items-center gap-1.5 font-bold">
-                <ShieldCheck className="w-4 h-4 text-blue-600 dark:text-blue-400" />
+                <ShieldCheck className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
                 <span>Clinical Guardrails & Triage Safety</span>
               </div>
-              <p className="text-[11px] leading-relaxed text-blue-700 dark:text-blue-300">
+              <p className="text-[11px] leading-relaxed text-emerald-700 dark:text-emerald-300">
                 AI extracts operational tokens for clinician review and emergency tiering. No definitive diagnoses are issued.
               </p>
             </div>
@@ -228,7 +228,7 @@ export const ConsultationPreview: React.FC<ConsultationPreviewProps> = ({ onNavi
               {onNavigate && (
                 <button
                   onClick={() => onNavigate('/login')}
-                  className="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-xl transition-colors flex items-center justify-center gap-1.5 cursor-pointer shrink-0"
+                  className="px-4 py-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-xl transition-colors flex items-center justify-center gap-1.5 cursor-pointer shrink-0"
                 >
                   <span>Experience Inside Dashboard</span>
                   <ArrowRight className="w-3.5 h-3.5" />

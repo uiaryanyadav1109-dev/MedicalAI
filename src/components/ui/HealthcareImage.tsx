@@ -32,7 +32,7 @@ export const HealthcareImage: React.FC<HealthcareImageProps> = ({
       <div
         className={`bg-slate-100 border border-slate-200 rounded-xl flex flex-col items-center justify-center p-6 text-slate-500 text-center ${aspectClass} ${className}`}
       >
-        <div className="w-10 h-10 rounded-full bg-blue-50 text-blue-600 flex items-center justify-center mb-2">
+        <div className="w-10 h-10 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center mb-2">
           <Activity className="w-5 h-5" />
         </div>
         <span className="text-xs font-semibold text-slate-700">{image.alt}</span>

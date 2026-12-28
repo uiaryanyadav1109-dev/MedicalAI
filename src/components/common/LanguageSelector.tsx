@@ -42,11 +42,11 @@ export const LanguageSelector: React.FC<LanguageSelectorProps> = ({
         aria-expanded={isOpen}
         aria-label={t('common.languageSelector')}
         title={t('common.languageSelector')}
-        className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/80 hover:border-slate-300 dark:hover:border-slate-700 transition-all focus:outline-none focus:ring-2 focus:ring-blue-500/50 shadow-sm text-xs font-medium ${
-          isOpen ? 'ring-2 ring-blue-500/50 border-blue-500' : ''
+        className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/80 hover:border-slate-300 dark:hover:border-slate-700 transition-all focus:outline-none focus:ring-2 focus:ring-emerald-500/50 shadow-sm text-xs font-medium ${
+          isOpen ? 'ring-2 ring-emerald-500/50 border-emerald-500' : ''
         }`}
       >
-        <Globe className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400 shrink-0" />
+        <Globe className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0" />
         {variant !== 'minimal' && (
           <span className="font-semibold tracking-wide">
             {variant === 'full' ? currentLang.nativeName : currentLang.nativeName}
@@ -74,7 +74,7 @@ export const LanguageSelector: React.FC<LanguageSelectorProps> = ({
                 onClick={() => handleSelect(item.code)}
                 className={`w-full flex items-center justify-between px-3 py-2.5 transition-colors text-left ${
                   isSelected
-                    ? 'bg-blue-50 dark:bg-blue-950/50 text-blue-700 dark:text-blue-300 font-semibold'
+                    ? 'bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 font-semibold'
                     : 'text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800'
                 }`}
               >
@@ -87,7 +87,7 @@ export const LanguageSelector: React.FC<LanguageSelectorProps> = ({
                   </span>
                 </div>
                 {isSelected && (
-                  <Check className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400 shrink-0" />
+                  <Check className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0" />
                 )}
               </button>
             );

@@ -16,7 +16,7 @@ export const MedicalDisclaimerPage: React.FC<SubPageProps> = ({ onNavigate, onOp
             onNavigate('/');
             window.scrollTo({ top: 0, behavior: 'smooth' });
           }}
-          className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-medical-blue dark:hover:text-teal-400 transition-colors cursor-pointer"
+          className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-emerald-600 dark:hover:text-teal-400 transition-colors cursor-pointer"
         >
           <ArrowLeft className="w-3.5 h-3.5" />
           <span>Back to Home</span>
@@ -54,7 +54,7 @@ export const MedicalDisclaimerPage: React.FC<SubPageProps> = ({ onNavigate, onOp
         </div>
 
         {/* Detailed Sections */}
-        <div className="bg-white dark:bg-[#0E1A2D] rounded-3xl border border-slate-200 dark:border-[#1E2E47] p-6 sm:p-8 space-y-8 text-xs text-slate-700 dark:text-slate-300 leading-relaxed shadow-xs transition-colors">
+        <div className="bg-white dark:bg-[#171F30] rounded-3xl border border-slate-200 dark:border-[#283548] p-6 sm:p-8 space-y-8 text-xs text-slate-700 dark:text-slate-300 leading-relaxed shadow-xs transition-colors">
           <div>
             <h3 className="text-base font-heading font-bold text-slate-900 dark:text-white mb-2">1. No Doctor-Patient Relationship</h3>
             <p>

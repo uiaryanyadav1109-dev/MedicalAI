@@ -169,7 +169,7 @@ function renderMarkdownContent(rawText: string) {
     if (line.startsWith('### ')) {
       elements.push(
         <h4 key={`h3-${i}`} className="text-sm font-bold text-slate-900 dark:text-white mt-4 mb-2 flex items-center gap-1.5">
-          <span className="w-1.5 h-3.5 bg-blue-600 rounded-full inline-block" />
+          <span className="w-1.5 h-3.5 bg-emerald-600 rounded-full inline-block" />
           {formatInlineText(line.replace('### ', ''))}
         </h4>
       );
@@ -267,7 +267,7 @@ function formatInlineText(text: string): React.ReactNode {
     }
     if (part.startsWith('`') && part.endsWith('`')) {
       return (
-        <code key={idx} className="bg-slate-100 dark:bg-slate-800 text-blue-700 dark:text-blue-300 px-1.5 py-0.5 rounded font-mono text-[11px] border border-slate-200/60 dark:border-slate-700/60">
+        <code key={idx} className="bg-slate-100 dark:bg-slate-800 text-emerald-700 dark:text-emerald-300 px-1.5 py-0.5 rounded font-mono text-[11px] border border-slate-200/60 dark:border-slate-700/60">
           {part.slice(1, -1)}
         </code>
       );
@@ -280,7 +280,7 @@ function formatInlineText(text: string): React.ReactNode {
           href={linkMatch[2]}
           target="_blank"
           rel="noopener noreferrer"
-          className="text-blue-600 dark:text-blue-400 hover:underline font-medium"
+          className="text-emerald-600 dark:text-emerald-400 hover:underline font-medium"
         >
           {linkMatch[1]}
         </a>
@@ -373,7 +373,7 @@ export const ChatMessageItem: React.FC<ChatMessageItemProps> = ({
               <User className="w-4 h-4" />
             </div>
           ) : (
-            <div className="w-8 h-8 rounded-xl bg-gradient-to-br from-blue-600 via-indigo-600 to-sky-600 text-white flex items-center justify-center shadow-xs">
+            <div className="w-8 h-8 rounded-xl bg-gradient-to-br from-emerald-600 via-violet-600 to-emerald-600 text-white flex items-center justify-center shadow-xs">
               <Sparkles className="w-4 h-4 text-white" />
             </div>
           )}
@@ -394,7 +394,7 @@ export const ChatMessageItem: React.FC<ChatMessageItemProps> = ({
                 })}
               </span>
               {message.modelUsed && !isUser && (
-                <span className="inline-flex text-[10px] px-1.5 py-0.5 rounded-md bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 font-mono border border-blue-200/50 dark:border-blue-800/50">
+                <span className="inline-flex text-[10px] px-1.5 py-0.5 rounded-md bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 font-mono border border-emerald-200/50 dark:border-emerald-800/50">
                   {message.modelUsed}
                 </span>
               )}
@@ -498,9 +498,9 @@ export const ChatMessageItem: React.FC<ChatMessageItemProps> = ({
               {message.attachments.map((att) => (
                 <div
                   key={att.id}
-                  className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-blue-50/80 dark:bg-blue-950/40 border border-blue-200/60 dark:border-blue-800/60 text-xs text-blue-900 dark:text-blue-200 shadow-2xs"
+                  className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-emerald-50/80 dark:bg-emerald-950/40 border border-emerald-200/60 dark:border-emerald-800/60 text-xs text-emerald-900 dark:text-emerald-200 shadow-2xs"
                 >
-                  <FileText className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" />
+                  <FileText className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
                   <span className="font-medium truncate max-w-[200px]">{att.name}</span>
                   <span className="text-[10px] text-slate-400 dark:text-slate-500">
                     ({Math.round(att.size / 1024)} KB)
@@ -538,7 +538,7 @@ export const ChatMessageItem: React.FC<ChatMessageItemProps> = ({
               <textarea
                 value={editedText}
                 onChange={(e) => setEditedText(e.target.value)}
-                className="w-full text-xs sm:text-sm p-3 rounded-xl border border-blue-400 dark:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-500/20 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100"
+                className="w-full text-xs sm:text-sm p-3 rounded-xl border border-emerald-400 dark:border-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-500/20 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100"
                 rows={3}
               />
               <div className="flex justify-end gap-2">
@@ -550,7 +550,7 @@ export const ChatMessageItem: React.FC<ChatMessageItemProps> = ({
                 </button>
                 <button
                   onClick={handleSaveEdit}
-                  className="px-3 py-1 text-xs bg-blue-600 hover:bg-blue-700 text-white rounded-lg font-medium shadow-2xs"
+                  className="px-3 py-1 text-xs bg-emerald-600 hover:bg-emerald-700 text-white rounded-lg font-medium shadow-2xs"
                 >
                   Save & Resubmit
                 </button>
@@ -560,7 +560,7 @@ export const ChatMessageItem: React.FC<ChatMessageItemProps> = ({
             <div
               className={`text-left ${
                 isUser
-                  ? 'inline-block bg-blue-600 text-white px-4 py-2.5 rounded-2xl rounded-tr-xs shadow-2xs max-w-2xl text-xs sm:text-sm leading-relaxed'
+                  ? 'inline-block bg-emerald-600 text-white px-4 py-2.5 rounded-2xl rounded-tr-xs shadow-2xs max-w-2xl text-xs sm:text-sm leading-relaxed'
                   : 'text-slate-800 dark:text-slate-200'
               }`}
             >
@@ -570,7 +570,7 @@ export const ChatMessageItem: React.FC<ChatMessageItemProps> = ({
                 <div className="prose dark:prose-invert max-w-none">
                   {renderMarkdownContent(message.content)}
                   {message.isStreaming && (
-                    <span className="inline-block w-2 h-4 bg-blue-600 dark:bg-blue-400 animate-pulse ml-1 align-middle rounded-2xs" />
+                    <span className="inline-block w-2 h-4 bg-emerald-600 dark:bg-emerald-400 animate-pulse ml-1 align-middle rounded-2xs" />
                   )}
                 </div>
               )}

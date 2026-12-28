@@ -77,17 +77,17 @@ export const CareNovaLogo: React.FC<MedicalLogoProps> = ({
 
   const titleColor =
     surface === 'dark'
-      ? 'text-[#F4F7FC]'
+      ? 'text-[#F7F6F2]'
       : surface === 'light'
-      ? 'text-[#071326]'
-      : 'text-[#071326] dark:text-[#F4F7FC]';
+      ? 'text-[#172033]'
+      : 'text-[#172033] dark:text-[#F7F6F2]';
 
   const subtitleColor =
     surface === 'dark'
       ? 'text-slate-400'
       : surface === 'light'
-      ? 'text-slate-600'
-      : 'text-slate-500 dark:text-slate-400';
+      ? 'text-[#697386]'
+      : 'text-[#697386] dark:text-slate-400';
 
   const isStacked = layout === 'stacked';
 
@@ -99,7 +99,7 @@ export const CareNovaLogo: React.FC<MedicalLogoProps> = ({
     >
       {/* CareNova Icon Mark: Medical Cross + Subtle Heartbeat + Connected Intelligence */}
       <div
-        className={`relative ${cfg.iconSize} rounded-xl bg-[#071326] border border-[#24D6B0]/30 shadow-sm transition-transform duration-200 ${
+        className={`relative ${cfg.iconSize} rounded-xl bg-[#101827] border border-[#19C7A0]/35 shadow-sm transition-transform duration-200 ${
           animate ? 'group-hover:scale-105' : ''
         } shrink-0 flex items-center justify-center overflow-hidden`}
       >
@@ -110,18 +110,18 @@ export const CareNovaLogo: React.FC<MedicalLogoProps> = ({
           className="w-full h-full"
           aria-hidden="true"
         >
-          <rect x="13" y="5" width="6" height="22" rx="2.5" fill="#F4F7FC" fillOpacity="0.16" />
-          <rect x="5" y="13" width="22" height="6" rx="2.5" fill="#F4F7FC" fillOpacity="0.16" />
+          <rect x="13" y="5" width="6" height="22" rx="2.5" fill="#F7F6F2" fillOpacity="0.16" />
+          <rect x="5" y="13" width="22" height="6" rx="2.5" fill="#F7F6F2" fillOpacity="0.16" />
           <path
             d="M4.5 16H10L12.8 10.5L16.2 21.5L19.5 8.5L22.5 19.5L24.5 16H27.5"
-            stroke="#24D6B0"
+            stroke="#19C7A0"
             strokeWidth="2.4"
             strokeLinecap="round"
             strokeLinejoin="round"
           />
-          <circle cx="19.5" cy="8.5" r="2.1" fill="#8065F5" />
-          <circle cx="19.5" cy="8.5" r="0.9" fill="#F4F7FC" />
-          <circle cx="27.5" cy="16" r="1.6" fill="#24D6B0" />
+          <circle cx="19.5" cy="8.5" r="2.1" fill="#A78BFA" />
+          <circle cx="19.5" cy="8.5" r="0.9" fill="#F7F6F2" />
+          <circle cx="27.5" cy="16" r="1.6" fill="#19C7A0" />
         </svg>
       </div>
 
@@ -130,19 +130,19 @@ export const CareNovaLogo: React.FC<MedicalLogoProps> = ({
         <div className={`flex flex-col leading-none ${isStacked ? 'items-center' : 'text-left'}`}>
           <div className="flex items-center gap-1.5">
             <span className={`${cfg.titleText} font-extrabold tracking-tight font-heading ${titleColor}`}>
-              Care<span className="text-[#0EA58A] dark:text-[#24D6B0]">Nova</span>
+              Care<span className="text-[#0F9F80] dark:text-[#19C7A0]">Nova</span>
             </span>
 
             {variant === 'doctor' && (
               <span
-                className={`px-1.5 py-0.5 rounded-md bg-[#24D6B0]/15 text-[#0EA58A] dark:text-[#24D6B0] font-mono font-semibold ${cfg.badgeText} border border-[#24D6B0]/30 uppercase tracking-wider`}
+                className={`px-1.5 py-0.5 rounded-md bg-[#19C7A0]/15 text-[#0F9F80] dark:text-[#19C7A0] font-mono font-semibold ${cfg.badgeText} border border-[#19C7A0]/30 uppercase tracking-wider`}
               >
                 MD
               </span>
             )}
             {variant === 'patient' && (
               <span
-                className={`px-1.5 py-0.5 rounded-md bg-[#8065F5]/15 text-[#6D4AFF] dark:text-[#A794FF] font-mono font-semibold ${cfg.badgeText} border border-[#8065F5]/30 uppercase tracking-wider`}
+                className={`px-1.5 py-0.5 rounded-md bg-[#A78BFA]/15 text-[#7C5CFA] dark:text-[#A78BFA] font-mono font-semibold ${cfg.badgeText} border border-[#A78BFA]/30 uppercase tracking-wider`}
               >
                 PORTAL
               </span>

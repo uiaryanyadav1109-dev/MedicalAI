@@ -427,9 +427,9 @@ export const DoctorProfileView: React.FC<{ onNavigate: (route: RoutePath) => voi
           <div className="text-xs">
             <span className="text-[10px] uppercase font-mono text-slate-500 block">Current Security Context</span>
             <div className="flex items-center gap-1.5 font-bold text-slate-900 dark:text-slate-100">
-              <ShieldAlert className="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400" />
+              <ShieldAlert className="w-3.5 h-3.5 text-violet-600 dark:text-violet-400" />
               <span>{activeName}</span>
-              <span className="px-1.5 py-0.5 rounded text-[10px] font-mono uppercase bg-indigo-100 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300">
+              <span className="px-1.5 py-0.5 rounded text-[10px] font-mono uppercase bg-violet-100 dark:bg-violet-950/80 text-violet-700 dark:text-violet-300">
                 {activeRole}
               </span>
             </div>
@@ -933,7 +933,7 @@ export const DoctorProfileView: React.FC<{ onNavigate: (route: RoutePath) => voi
                     {!isVerified && (
                       <button
                         onClick={() => handleVerifyAuthoritative(doc.id)}
-                        className="px-3 py-1.5 rounded-lg bg-indigo-50 dark:bg-indigo-950/60 hover:bg-indigo-100 dark:hover:bg-indigo-900/60 text-indigo-700 dark:text-indigo-300 text-xs font-semibold flex items-center gap-1.5 transition-colors"
+                        className="px-3 py-1.5 rounded-lg bg-violet-50 dark:bg-violet-950/60 hover:bg-violet-100 dark:hover:bg-violet-900/60 text-violet-700 dark:text-violet-300 text-xs font-semibold flex items-center gap-1.5 transition-colors"
                       >
                         <RefreshCw className="w-3 h-3" />
                         <span>Query State Registry</span>
@@ -1067,7 +1067,7 @@ export const DoctorProfileView: React.FC<{ onNavigate: (route: RoutePath) => voi
                       <td className="p-3 text-right">
                         <button
                           onClick={() => setReassigningCase(c)}
-                          className="px-2.5 py-1 rounded-lg bg-indigo-50 dark:bg-indigo-950/60 hover:bg-indigo-100 dark:hover:bg-indigo-900/60 text-indigo-700 dark:text-indigo-300 font-semibold text-xs inline-flex items-center gap-1"
+                          className="px-2.5 py-1 rounded-lg bg-violet-50 dark:bg-violet-950/60 hover:bg-violet-100 dark:hover:bg-violet-900/60 text-violet-700 dark:text-violet-300 font-semibold text-xs inline-flex items-center gap-1"
                         >
                           <ArrowRightLeft className="w-3 h-3" />
                           <span>Reassign</span>
@@ -1490,7 +1490,7 @@ export const DoctorProfileView: React.FC<{ onNavigate: (route: RoutePath) => voi
           <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 max-w-md w-full shadow-xl space-y-4 text-xs">
             <div className="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-3">
               <div className="flex items-center gap-2">
-                <ShieldCheck className="w-4 h-4 text-indigo-600" />
+                <ShieldCheck className="w-4 h-4 text-violet-600" />
                 <h3 className="font-bold text-sm text-slate-900 dark:text-slate-100">
                   Hospital Admin Credential Review
                 </h3>
@@ -1522,7 +1522,7 @@ export const DoctorProfileView: React.FC<{ onNavigate: (route: RoutePath) => voi
               />
             </div>
 
-            <div className="p-2.5 bg-indigo-50 dark:bg-indigo-950/40 rounded-lg border border-indigo-200 dark:border-indigo-800 text-[11px] text-indigo-900 dark:text-indigo-200">
+            <div className="p-2.5 bg-violet-50 dark:bg-violet-950/40 rounded-lg border border-violet-200 dark:border-violet-800 text-[11px] text-violet-900 dark:text-violet-200">
               Note: Active Role is <strong>{activeRole}</strong>. If reviewing your own credential or if non-admin, the action will be blocked by the server anti-conflict security guard.
             </div>
 
@@ -1555,7 +1555,7 @@ export const DoctorProfileView: React.FC<{ onNavigate: (route: RoutePath) => voi
           <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 max-w-md w-full shadow-xl space-y-4 text-xs">
             <div className="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-3">
               <div className="flex items-center gap-2">
-                <ArrowRightLeft className="w-4 h-4 text-indigo-600" />
+                <ArrowRightLeft className="w-4 h-4 text-violet-600" />
                 <h3 className="font-bold text-sm text-slate-900 dark:text-slate-100">
                   Reassign Patient Care Handover
                 </h3>
@@ -1613,7 +1613,7 @@ export const DoctorProfileView: React.FC<{ onNavigate: (route: RoutePath) => voi
                 </button>
                 <button
                   type="submit"
-                  className="px-4 py-2 bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg font-semibold flex items-center gap-1.5"
+                  className="px-4 py-2 bg-violet-600 hover:bg-violet-700 text-white rounded-lg font-semibold flex items-center gap-1.5"
                 >
                   <ArrowRightLeft className="w-3.5 h-3.5" />
                   <span>Execute Handover</span>

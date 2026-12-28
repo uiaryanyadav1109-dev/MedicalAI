@@ -505,7 +505,7 @@ export const DoctorAnalyticsView: React.FC<{ onNavigate: (route: RoutePath) => v
                 />
                 <div
                   style={{ width: `${metrics?.activeCasesByUrgency.percentages.prompt_evaluation ?? 0}%` }}
-                  className="bg-blue-500 h-full"
+                  className="bg-emerald-500 h-full"
                   title="Prompt Evaluation"
                 />
                 <div
@@ -760,7 +760,7 @@ export const DoctorAnalyticsView: React.FC<{ onNavigate: (route: RoutePath) => v
                   </div>
                   <div className="w-full h-2.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
                     <div
-                      className="bg-blue-500 h-full transition-all"
+                      className="bg-emerald-500 h-full transition-all"
                       style={{
                         width: `${
                           (metrics?.waitingTimeDistribution.totalWaiting ?? 0) > 0

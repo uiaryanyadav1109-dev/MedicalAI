@@ -202,9 +202,9 @@ export const ChatInput: React.FC<ChatInputProps> = ({
             {attachments.map((file, idx) => (
               <div
                 key={idx}
-                className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-blue-50 dark:bg-blue-950/60 border border-blue-200/80 dark:border-blue-800 text-xs text-blue-900 dark:text-blue-200 shadow-2xs"
+                className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200/80 dark:border-emerald-800 text-xs text-emerald-900 dark:text-emerald-200 shadow-2xs"
               >
-                <FileText className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" />
+                <FileText className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
                 <span className="font-medium truncate max-w-[160px]">{file.name}</span>
                 <span className="text-[10px] text-slate-400 dark:text-slate-500">
                   ({Math.round(file.size / 1024)} KB)
@@ -212,7 +212,7 @@ export const ChatInput: React.FC<ChatInputProps> = ({
                 <button
                   type="button"
                   onClick={() => removeAttachment(idx)}
-                  className="p-0.5 rounded-full hover:bg-blue-200/60 dark:hover:bg-blue-900 text-blue-700 dark:text-blue-300 ml-0.5"
+                  className="p-0.5 rounded-full hover:bg-emerald-200/60 dark:hover:bg-emerald-900 text-emerald-700 dark:text-emerald-300 ml-0.5"
                 >
                   <X className="w-3 h-3" />
                 </button>
@@ -276,8 +276,8 @@ export const ChatInput: React.FC<ChatInputProps> = ({
           }}
           className={`relative rounded-2xl border transition-all ${
             isDragging
-              ? 'border-blue-500 ring-2 ring-blue-500/20 bg-blue-50/50 dark:bg-blue-950/30'
-              : 'border-slate-200 dark:border-slate-700/80 bg-white dark:bg-slate-800/90 shadow-2xs focus-within:border-blue-500 focus-within:ring-2 focus-within:ring-blue-500/20'
+              ? 'border-emerald-500 ring-2 ring-emerald-500/20 bg-emerald-50/50 dark:bg-emerald-950/30'
+              : 'border-slate-200 dark:border-slate-700/80 bg-white dark:bg-slate-800/90 shadow-2xs focus-within:border-emerald-500 focus-within:ring-2 focus-within:ring-emerald-500/20'
           }`}
         >
           <textarea
@@ -334,7 +334,7 @@ export const ChatInput: React.FC<ChatInputProps> = ({
                   onClick={() => onSearchModeChange('document')}
                   className={`px-2 py-0.5 rounded-md transition-colors flex items-center gap-1 ${
                     searchMode === 'document'
-                      ? 'bg-white dark:bg-slate-800 text-blue-700 dark:text-blue-300 font-semibold shadow-2xs'
+                      ? 'bg-white dark:bg-slate-800 text-emerald-700 dark:text-emerald-300 font-semibold shadow-2xs'
                       : 'text-slate-600 dark:text-slate-300 hover:text-slate-900'
                   }`}
                   title="Answer strictly grounded in uploaded medical records"
@@ -347,7 +347,7 @@ export const ChatInput: React.FC<ChatInputProps> = ({
                   onClick={() => onSearchModeChange('knowledge')}
                   className={`px-2 py-0.5 rounded-md transition-colors flex items-center gap-1 ${
                     searchMode === 'knowledge'
-                      ? 'bg-white dark:bg-slate-800 text-blue-700 dark:text-blue-300 font-semibold shadow-2xs'
+                      ? 'bg-white dark:bg-slate-800 text-emerald-700 dark:text-emerald-300 font-semibold shadow-2xs'
                       : 'text-slate-600 dark:text-slate-300 hover:text-slate-900'
                   }`}
                   title="Broad clinical intelligence and symptom evaluation"
@@ -403,7 +403,7 @@ export const ChatInput: React.FC<ChatInputProps> = ({
                   title={t('common.submit')}
                   className={`p-1.5 rounded-xl transition-all flex items-center justify-center shadow-2xs ${
                     canSubmit
-                      ? 'bg-blue-600 text-white hover:bg-blue-700 cursor-pointer shadow-blue-500/20'
+                      ? 'bg-emerald-600 text-white hover:bg-emerald-700 cursor-pointer shadow-emerald-500/20'
                       : 'bg-slate-200 dark:bg-slate-700 text-slate-400 dark:text-slate-500 cursor-not-allowed'
                   }`}
                 >

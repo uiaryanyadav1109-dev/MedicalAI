@@ -29,7 +29,7 @@ export const ThemeToggle: React.FC<ThemeToggleProps> = ({
     return (
       <button
         onClick={toggleTheme}
-        className={`p-2 rounded-xl text-slate-600 hover:text-slate-900 hover:bg-slate-100 dark:text-slate-300 dark:hover:text-white dark:hover:bg-slate-800 transition-colors focus:outline-none focus:ring-2 focus:ring-blue-600 ${className}`}
+        className={`p-2 rounded-xl text-slate-600 hover:text-slate-900 hover:bg-slate-100 dark:text-slate-300 dark:hover:text-white dark:hover:bg-slate-800 transition-colors focus:outline-none focus:ring-2 focus:ring-emerald-600 ${className}`}
         title={`Switch to ${resolvedTheme === 'dark' ? 'light' : 'dark'} mode`}
         aria-label="Toggle theme"
       >
@@ -44,7 +44,7 @@ export const ThemeToggle: React.FC<ThemeToggleProps> = ({
 
   const options: { value: Theme; label: string; icon: React.ReactNode }[] = [
     { value: 'light', label: 'Light', icon: <Sun className="w-3.5 h-3.5 text-amber-500" /> },
-    { value: 'dark', label: 'Dark', icon: <Moon className="w-3.5 h-3.5 text-indigo-400" /> },
+    { value: 'dark', label: 'Dark', icon: <Moon className="w-3.5 h-3.5 text-violet-400" /> },
     { value: 'system', label: 'System', icon: <Laptop className="w-3.5 h-3.5 text-slate-400" /> }
   ];
 
@@ -53,11 +53,11 @@ export const ThemeToggle: React.FC<ThemeToggleProps> = ({
       <button
         type="button"
         onClick={() => setDropdownOpen(!dropdownOpen)}
-        className="p-2 rounded-xl text-slate-600 hover:text-slate-900 hover:bg-slate-100 dark:text-slate-300 dark:hover:text-white dark:hover:bg-slate-800 transition-colors focus:outline-none focus:ring-2 focus:ring-blue-600"
+        className="p-2 rounded-xl text-slate-600 hover:text-slate-900 hover:bg-slate-100 dark:text-slate-300 dark:hover:text-white dark:hover:bg-slate-800 transition-colors focus:outline-none focus:ring-2 focus:ring-emerald-600"
         title="Theme settings"
       >
         {resolvedTheme === 'dark' ? (
-          <Moon className="w-4 h-4 text-indigo-400" />
+          <Moon className="w-4 h-4 text-violet-400" />
         ) : (
           <Sun className="w-4 h-4 text-amber-500" />
         )}
@@ -74,7 +74,7 @@ export const ThemeToggle: React.FC<ThemeToggleProps> = ({
               }}
               className={`w-full flex items-center justify-between px-3 py-2 transition-colors ${
                 theme === opt.value
-                  ? 'bg-blue-50 dark:bg-blue-950/50 text-blue-700 dark:text-blue-300 font-semibold'
+                  ? 'bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 font-semibold'
                   : 'text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800'
               }`}
             >
@@ -82,7 +82,7 @@ export const ThemeToggle: React.FC<ThemeToggleProps> = ({
                 {opt.icon}
                 <span>{opt.label}</span>
               </div>
-              {theme === opt.value && <Check className="w-3 h-3 text-blue-600 dark:text-blue-400" />}
+              {theme === opt.value && <Check className="w-3 h-3 text-emerald-600 dark:text-emerald-400" />}
             </button>
           ))}
         </div>

@@ -62,18 +62,18 @@ export const ResetPasswordPage: React.FC<ResetPasswordPageProps> = ({ onNavigate
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F5F9FC] dark:bg-[#0B1320] text-[#243447] dark:text-slate-100 font-sans transition-colors">
+    <div className="min-h-screen flex flex-col bg-[#F7F6F2] dark:bg-[#101827] text-[#243447] dark:text-slate-100 font-sans transition-colors">
       <AuthHeader currentMode="reset" onNavigate={onNavigate} />
 
       <main className="flex-1 flex items-center justify-center p-6 sm:p-10">
-        <div className="w-full max-w-md bg-white dark:bg-[#111D30] p-6 sm:p-8 rounded-2xl border border-[#DCE6EF] dark:border-[#1E2E47] shadow-xl space-y-6">
+        <div className="w-full max-w-md bg-white dark:bg-[#171F30] p-6 sm:p-8 rounded-2xl border border-[#E5E4DE] dark:border-[#283548] shadow-xl space-y-6">
           {isSuccess ? (
             <div className="text-center py-4 space-y-4">
               <div className="w-12 h-12 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mx-auto shadow-inner">
                 <CheckCircle2 className="w-6 h-6" />
               </div>
               <div className="space-y-1">
-                <h1 className="text-xl sm:text-2xl font-bold text-[#102A43] dark:text-white">
+                <h1 className="text-xl sm:text-2xl font-bold text-[#172033] dark:text-white">
                   Password Updated
                 </h1>
                 <p className="text-xs sm:text-sm text-[#64748B] dark:text-slate-300 leading-relaxed">
@@ -85,7 +85,7 @@ export const ResetPasswordPage: React.FC<ResetPasswordPageProps> = ({ onNavigate
                 <button
                   type="button"
                   onClick={() => onNavigate('/signin')}
-                  className="w-full py-3 px-4 bg-[#1769AA] hover:bg-[#102A43] text-white text-xs sm:text-sm font-bold rounded-xl shadow-xs transition-colors flex items-center justify-center gap-2 cursor-pointer"
+                  className="w-full py-3 px-4 bg-[#0F9F80] hover:bg-[#172033] text-white text-xs sm:text-sm font-bold rounded-xl shadow-xs transition-colors flex items-center justify-center gap-2 cursor-pointer"
                 >
                   <span>Return to Sign In</span>
                   <ArrowRight className="w-4 h-4" />
@@ -95,7 +95,7 @@ export const ResetPasswordPage: React.FC<ResetPasswordPageProps> = ({ onNavigate
           ) : (
             <>
               <div className="space-y-1.5 text-center sm:text-left">
-                <h1 className="text-2xl font-extrabold text-[#102A43] dark:text-white tracking-tight">
+                <h1 className="text-2xl font-extrabold text-[#172033] dark:text-white tracking-tight">
                   Update your password
                 </h1>
                 <p className="text-xs sm:text-sm text-[#64748B] dark:text-slate-400">
@@ -125,10 +125,10 @@ export const ResetPasswordPage: React.FC<ResetPasswordPageProps> = ({ onNavigate
                         if (errors.password) setErrors((prev) => ({ ...prev, password: undefined }));
                       }}
                       placeholder="••••••••••••"
-                      className={`w-full pl-10 pr-10 py-3 bg-white dark:bg-[#0B1320] border rounded-xl text-xs sm:text-sm text-[#243447] dark:text-white placeholder:text-slate-400 focus:outline-none transition-all ${
+                      className={`w-full pl-10 pr-10 py-3 bg-white dark:bg-[#101827] border rounded-xl text-xs sm:text-sm text-[#243447] dark:text-white placeholder:text-slate-400 focus:outline-none transition-all ${
                         errors.password
                           ? 'border-rose-400 focus:ring-2 focus:ring-rose-500/20'
-                          : 'border-[#DCE6EF] dark:border-[#1E2E47] focus:border-[#1769AA] focus:ring-2 focus:ring-blue-600/20'
+                          : 'border-[#E5E4DE] dark:border-[#283548] focus:border-[#0F9F80] focus:ring-2 focus:ring-emerald-600/20'
                       }`}
                       aria-invalid={!!errors.password}
                     />
@@ -234,10 +234,10 @@ export const ResetPasswordPage: React.FC<ResetPasswordPageProps> = ({ onNavigate
                         if (errors.confirmPassword) setErrors((prev) => ({ ...prev, confirmPassword: undefined }));
                       }}
                       placeholder="••••••••••••"
-                      className={`w-full pl-10 pr-10 py-3 bg-white dark:bg-[#0B1320] border rounded-xl text-xs sm:text-sm text-[#243447] dark:text-white placeholder:text-slate-400 focus:outline-none transition-all ${
+                      className={`w-full pl-10 pr-10 py-3 bg-white dark:bg-[#101827] border rounded-xl text-xs sm:text-sm text-[#243447] dark:text-white placeholder:text-slate-400 focus:outline-none transition-all ${
                         errors.confirmPassword
                           ? 'border-rose-400 focus:ring-2 focus:ring-rose-500/20'
-                          : 'border-[#DCE6EF] dark:border-[#1E2E47] focus:border-[#1769AA] focus:ring-2 focus:ring-blue-600/20'
+                          : 'border-[#E5E4DE] dark:border-[#283548] focus:border-[#0F9F80] focus:ring-2 focus:ring-emerald-600/20'
                       }`}
                       aria-invalid={!!errors.confirmPassword}
                     />
@@ -261,7 +261,7 @@ export const ResetPasswordPage: React.FC<ResetPasswordPageProps> = ({ onNavigate
                 <button
                   type="submit"
                   disabled={isLoading}
-                  className="w-full py-3 px-4 bg-[#1769AA] hover:bg-[#102A43] active:bg-[#0B1320] disabled:bg-blue-400 text-white text-xs sm:text-sm font-bold rounded-xl shadow-xs transition-colors flex items-center justify-center gap-2 cursor-pointer"
+                  className="w-full py-3 px-4 bg-[#0F9F80] hover:bg-[#172033] active:bg-[#101827] disabled:bg-emerald-400 text-white text-xs sm:text-sm font-bold rounded-xl shadow-xs transition-colors flex items-center justify-center gap-2 cursor-pointer"
                 >
                   {isLoading ? (
                     <>

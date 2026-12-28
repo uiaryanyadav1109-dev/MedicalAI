@@ -50,7 +50,7 @@ export const DoctorDashboardPage: React.FC<DoctorDashboardPageProps> = ({
                 logout();
                 onNavigate('/login');
               }}
-              className="w-full py-2.5 bg-blue-600 hover:bg-blue-700 active:bg-blue-800 text-white rounded-xl text-xs font-semibold shadow-xs flex items-center justify-center gap-2 transition-colors cursor-pointer"
+              className="w-full py-2.5 bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 text-white rounded-xl text-xs font-semibold shadow-xs flex items-center justify-center gap-2 transition-colors cursor-pointer"
             >
               <Stethoscope className="w-4 h-4" />
               <span>Sign In with Clinician Credentials</span>
@@ -121,7 +121,7 @@ export const DoctorDashboardPage: React.FC<DoctorDashboardPageProps> = ({
 
 
   return (
-    <div className="min-h-screen bg-[#F4F7FC] dark:bg-[#071326] flex text-[#071326] dark:text-[#F4F7FC] font-sans selection:bg-[#24D6B0]/20 selection:text-[#071326] dark:selection:text-white transition-colors">
+    <div className="min-h-screen bg-[#F7F6F2] dark:bg-[#101827] flex text-[#172033] dark:text-[#F7F6F2] font-sans selection:bg-[#19C7A0]/25 selection:text-[#172033] dark:selection:text-white transition-colors">
       {/* 1. Dedicated Clinician Sidebar */}
       <DoctorSidebar
         currentRoute={currentRoute}

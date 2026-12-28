@@ -55,7 +55,7 @@ export const ResourcesPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssess
     <div className="py-12 sm:py-16 bg-slate-50 dark:bg-slate-950 min-h-screen transition-colors">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         <div className="max-w-3xl">
-          <div className="text-xs font-mono font-semibold uppercase text-blue-700 dark:text-blue-400 tracking-wider mb-2">
+          <div className="text-xs font-mono font-semibold uppercase text-emerald-700 dark:text-emerald-400 tracking-wider mb-2">
             Educational Library
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight">
@@ -79,7 +79,7 @@ export const ResourcesPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssess
               onClick={() => setFilter(cat.id as any)}
               className={`px-3.5 py-1.5 rounded-lg text-xs font-medium transition-colors cursor-pointer ${
                 filter === cat.id
-                  ? 'bg-blue-600 text-white shadow-xs'
+                  ? 'bg-emerald-600 text-white shadow-xs'
                   : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800'
               }`}
             >
@@ -97,14 +97,14 @@ export const ResourcesPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssess
             >
               <div>
                 <div className="flex items-center justify-between text-[11px] text-slate-400 dark:text-slate-500 font-mono mb-2">
-                  <span className="uppercase text-blue-700 dark:text-blue-400 font-semibold">{art.category}</span>
+                  <span className="uppercase text-emerald-700 dark:text-emerald-400 font-semibold">{art.category}</span>
                   <span>{art.readTime}</span>
                 </div>
                 <h3 className="text-base font-bold text-slate-900 dark:text-white mb-2 leading-snug">{art.title}</h3>
                 <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">{art.summary}</p>
               </div>
 
-              <div className="mt-6 pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-medium text-blue-600 dark:text-blue-400">
+              <div className="mt-6 pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-medium text-emerald-600 dark:text-emerald-400">
                 <span>Read educational guide</span>
                 <ArrowRight className="w-4 h-4" />
               </div>

@@ -211,7 +211,7 @@ export const PatientEmergencyContactsView: React.FC<{
                 <span className="text-slate-400 dark:text-slate-500 text-[11px]">Telephone</span>
                 <a
                   href={`tel:${toDialablePhone(contact.phone)}`}
-                  className="font-mono font-semibold text-blue-600 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-300 flex items-center gap-1"
+                  className="font-mono font-semibold text-emerald-600 dark:text-emerald-400 hover:text-emerald-800 dark:hover:text-emerald-300 flex items-center gap-1"
                 >
                   <Phone className="w-3 h-3" />
                   <span>{formatIndianPhoneNumber(contact.phone)}</span>

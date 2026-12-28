@@ -51,7 +51,7 @@ export const ForDoctorsPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAsses
         {/* Two-Column Clinician Hero with Authentic Photography */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-6">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-900/40 text-medical-blue dark:text-teal-400 text-xs font-semibold uppercase tracking-wider">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-900/40 text-emerald-600 dark:text-teal-400 text-xs font-semibold uppercase tracking-wider">
               <Stethoscope className="w-3.5 h-3.5" />
               <span>Clinician Support &amp; Clinical Handoffs</span>
             </div>
@@ -65,7 +65,7 @@ export const ForDoctorsPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAsses
             <div className="flex flex-wrap gap-4 pt-2">
               <button
                 onClick={() => onNavigate('/login')}
-                className="px-6 py-3.5 bg-[#1769AA] hover:bg-[#102A43] active:bg-[#0B1320] text-white font-bold text-sm rounded-xl shadow-md shadow-blue-600/20 hover:shadow-lg transition-all flex items-center gap-2 cursor-pointer"
+                className="px-6 py-3.5 bg-[#0F9F80] hover:bg-[#172033] active:bg-[#101827] text-white font-bold text-sm rounded-xl shadow-md shadow-emerald-600/20 hover:shadow-lg transition-all flex items-center gap-2 cursor-pointer"
               >
                 <span>Access Doctor Portal</span>
                 <ArrowRight className="w-4 h-4" />
@@ -75,7 +75,7 @@ export const ForDoctorsPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAsses
                   onNavigate('/contact');
                   window.scrollTo({ top: 0, behavior: 'smooth' });
                 }}
-                className="px-6 py-3.5 bg-white dark:bg-[#0E1A2D] hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 font-semibold text-sm rounded-xl shadow-xs transition-colors cursor-pointer"
+                className="px-6 py-3.5 bg-white dark:bg-[#171F30] hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 font-semibold text-sm rounded-xl shadow-xs transition-colors cursor-pointer"
               >
                 <span>Request Practice Integration</span>
               </button>
@@ -108,7 +108,7 @@ export const ForDoctorsPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAsses
         {/* 4 Pillars for Clinicians */}
         <div className="space-y-6">
           <div className="text-center max-w-2xl mx-auto space-y-2">
-            <span className="text-xs font-mono uppercase text-medical-blue dark:text-teal-400 font-semibold tracking-wider">
+            <span className="text-xs font-mono uppercase text-emerald-600 dark:text-teal-400 font-semibold tracking-wider">
               Clinical Utility &amp; Safety
             </span>
             <h2 className="text-2xl sm:text-3xl font-heading font-bold text-slate-900 dark:text-white">
@@ -122,9 +122,9 @@ export const ForDoctorsPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAsses
               return (
                 <div
                   key={idx}
-                  className="p-6 bg-white dark:bg-[#0E1A2D] rounded-2xl border border-slate-200 dark:border-[#1E2E47] shadow-xs space-y-3 transition-colors hover:border-slate-300 dark:hover:border-slate-700"
+                  className="p-6 bg-white dark:bg-[#171F30] rounded-2xl border border-slate-200 dark:border-[#283548] shadow-xs space-y-3 transition-colors hover:border-slate-300 dark:hover:border-slate-700"
                 >
-                  <div className="w-10 h-10 rounded-xl bg-blue-50 dark:bg-blue-950/60 text-medical-blue dark:text-teal-400 flex items-center justify-center">
+                  <div className="w-10 h-10 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-teal-400 flex items-center justify-center">
                     <Icon className="w-5 h-5" />
                   </div>
                   <h3 className="text-sm font-heading font-bold text-slate-900 dark:text-white">{pillar.title}</h3>
@@ -140,7 +140,7 @@ export const ForDoctorsPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAsses
         {/* Doctor Handoff Preview Section */}
         <div className="space-y-6">
           <div>
-            <span className="text-xs font-mono uppercase text-medical-blue dark:text-teal-400 font-semibold">Standardized Clinical Artifact</span>
+            <span className="text-xs font-mono uppercase text-emerald-600 dark:text-teal-400 font-semibold">Standardized Clinical Artifact</span>
             <h2 className="text-2xl sm:text-3xl font-heading font-bold text-slate-900 dark:text-white">The 1-Page Pre-Consultation Synopsis</h2>
             <p className="text-sm text-slate-600 dark:text-slate-300 mt-1">
               Toggle between Patient Review Mode and Clinician HPI View below to examine the structured output.
@@ -152,7 +152,7 @@ export const ForDoctorsPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAsses
         {/* Vitals Telemetry Review */}
         <div className="space-y-6">
           <div>
-            <span className="text-xs font-mono uppercase text-medical-blue dark:text-teal-400 font-semibold">Telemetry Intelligence</span>
+            <span className="text-xs font-mono uppercase text-emerald-600 dark:text-teal-400 font-semibold">Telemetry Intelligence</span>
             <h2 className="text-2xl sm:text-3xl font-heading font-bold text-slate-900 dark:text-white">Ambulatory Vitals Review</h2>
             <p className="text-sm text-slate-600 dark:text-slate-300 mt-1">
               Standardized trends showing resting cardiovascular telemetry, blood pressure distribution, and oxygen saturation.
@@ -162,7 +162,7 @@ export const ForDoctorsPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAsses
         </div>
 
         {/* Institutional Contact Bar */}
-        <div className="bg-medical-blue dark:bg-[#102A43] text-white rounded-3xl p-8 sm:p-10 flex flex-col sm:flex-row items-center justify-between gap-6 shadow-xl border border-blue-400/20">
+        <div className="bg-emerald-600 dark:bg-[#172033] text-white rounded-3xl p-8 sm:p-10 flex flex-col sm:flex-row items-center justify-between gap-6 shadow-xl border border-emerald-400/20">
           <div className="space-y-1.5">
             <div className="inline-flex items-center gap-2 text-xs font-mono font-semibold text-teal-300 uppercase tracking-wider">
               <Building2 className="w-4 h-4" />

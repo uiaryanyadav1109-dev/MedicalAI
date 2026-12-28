@@ -22,7 +22,7 @@ export const SkeletonLoader: React.FC<SkeletonProps> = ({
         return (
           <div
             key={key}
-            className={`p-6 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111D30] space-y-3 ${className}`}
+            className={`p-6 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#171F30] space-y-3 ${className}`}
           >
             <div className={`w-1/3 h-4 ${base}`} />
             <div className={`w-3/4 h-6 ${base}`} />

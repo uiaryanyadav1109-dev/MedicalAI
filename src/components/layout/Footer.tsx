@@ -17,7 +17,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
   };
 
   return (
-    <footer className="bg-[#071326] text-slate-300 border-t border-[#1B2E4F] text-sm">
+    <footer className="bg-[#101827] text-slate-300 border-t border-[#283548] text-sm">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-10">
         {/* Rebalanced Navigation Grid */}
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-12 items-start">
@@ -29,7 +29,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             <p className="text-slate-300 text-xs sm:text-sm max-w-sm leading-relaxed">
               Smarter Care. Clearer Health. Understand medical reports, organize your health records, and collaborate with clinicians in one place.
             </p>
-            <div className="flex items-center gap-2 text-xs text-[#24D6B0]">
+            <div className="flex items-center gap-2 text-xs text-[#19C7A0]">
               <ShieldCheck className="w-4 h-4 shrink-0" />
               <span>Patient Consent First • Role-Based Clinician Access</span>
             </div>
@@ -147,7 +147,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             © {new Date().getFullYear()} CareNova. Smarter Care. Clearer Health.
           </div>
           <div className="flex items-center gap-2 text-slate-300 text-center md:text-right">
-            <HeartHandshake className="w-4 h-4 text-[#24D6B0] shrink-0" />
+            <HeartHandshake className="w-4 h-4 text-[#19C7A0] shrink-0" />
             <span>Informational health guidance only. Always consult a licensed physician for diagnosis and medical decisions.</span>
           </div>
         </div>

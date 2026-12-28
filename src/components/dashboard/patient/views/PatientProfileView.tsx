@@ -385,7 +385,7 @@ export const PatientProfileView: React.FC<PatientProfileViewProps> = ({ onNaviga
             />
             <button
               onClick={() => fileInputRef.current?.click()}
-              className="absolute -bottom-1 -right-1 p-1.5 bg-blue-600 hover:bg-blue-700 text-white rounded-full shadow-md transition-transform hover:scale-110 cursor-pointer"
+              className="absolute -bottom-1 -right-1 p-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-full shadow-md transition-transform hover:scale-110 cursor-pointer"
               title="Upload new photo"
             >
               <Camera className="w-3.5 h-3.5" />
@@ -400,8 +400,8 @@ export const PatientProfileView: React.FC<PatientProfileViewProps> = ({ onNaviga
           </div>
 
           <div>
-            <div className="flex items-center gap-2 text-xs font-mono font-semibold uppercase text-blue-700 dark:text-blue-400">
-              <span className="w-2 h-2 rounded-full bg-blue-500 animate-pulse" />
+            <div className="flex items-center gap-2 text-xs font-mono font-semibold uppercase text-emerald-700 dark:text-emerald-400">
+              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
               <span>MRN: {user?.mrn || user?.patientId || 'MAI-80429'} · Verified Profile</span>
             </div>
             <h1 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white tracking-tight mt-0.5">
@@ -431,7 +431,7 @@ export const PatientProfileView: React.FC<PatientProfileViewProps> = ({ onNaviga
           </button>
           <button
             onClick={() => onNavigate('/dashboard/identity-verification')}
-            className="px-3.5 py-2 bg-sky-50 dark:bg-sky-950/40 hover:bg-sky-100 dark:hover:bg-sky-900/60 text-sky-700 dark:text-sky-300 text-xs font-semibold rounded-xl border border-sky-200 dark:border-sky-900/60 transition-colors flex items-center gap-1.5 cursor-pointer"
+            className="px-3.5 py-2 bg-emerald-50 dark:bg-emerald-950/40 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 text-emerald-700 dark:text-emerald-300 text-xs font-semibold rounded-xl border border-emerald-200 dark:border-emerald-900/60 transition-colors flex items-center gap-1.5 cursor-pointer"
           >
             <ShieldCheck className="w-3.5 h-3.5" />
             <span>Identity Status</span>
@@ -475,7 +475,7 @@ export const PatientProfileView: React.FC<PatientProfileViewProps> = ({ onNaviga
               }}
               className={`px-3.5 py-2.5 rounded-xl flex items-center gap-2 whitespace-nowrap transition-colors cursor-pointer ${
                 isActive
-                  ? 'bg-blue-600 text-white font-semibold shadow-xs'
+                  ? 'bg-emerald-600 text-white font-semibold shadow-xs'
                   : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
               }`}
             >
@@ -520,7 +520,7 @@ export const PatientProfileView: React.FC<PatientProfileViewProps> = ({ onNaviga
                     type="text"
                     value={personalForm.firstName}
                     onChange={(e) => setPersonalForm({ ...personalForm, firstName: e.target.value })}
-                    className="w-full px-3 py-2 bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-xl text-xs text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    className="w-full px-3 py-2 bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-xl text-xs text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500"
                     required
                   />
                 </div>
@@ -532,7 +532,7 @@ export const PatientProfileView: React.FC<PatientProfileViewProps> = ({ onNaviga
                     type="text"
                     value={personalForm.middleName}
                     onChange={(e) => setPersonalForm({ ...personalForm, middleName: e.target.value })}
-                    className="w-full px-3 py-2 bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-xl text-xs text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    className="w-full px-3 py-2 bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-xl text-xs text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500"
                   />
                 </div>
                 <div>
@@ -543,7 +543,7 @@ export const PatientProfileView: React.FC<PatientProfileViewProps> = ({ onNaviga
                     type="text"
                     value={personalForm.lastName}
                     onChange={(e) => setPersonalForm({ ...personalForm, lastName: e.target.value })}
-                    className="w-full px-3 py-2 bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-xl text-xs text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    className="w-full px-3 py-2 bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-xl text-xs text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500"
                     required
                   />
                 </div>
@@ -558,7 +558,7 @@ export const PatientProfileView: React.FC<PatientProfileViewProps> = ({ onNaviga
                     type="date"
                     value={personalForm.dateOfBirth}
                     onChange={(e) => setPersonalForm({ ...personalForm, dateOfBirth: e.target.value })}
-                    className="w-full px-3 py-2 bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-xl text-xs text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    className="w-full px-3 py-2 bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-xl text-xs text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500"
                     required
                   />
                 </div>
@@ -569,7 +569,7 @@ export const PatientProfileView: React.FC<PatientProfileViewProps> = ({ onNaviga
                   <select
                     value={personalForm.gender}
                     onChange={(e) => setPersonalForm({ ...personalForm, gender: e.target.value })}
-                    className="w-full px-3 py-2 bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-xl text-xs text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    className="w-full px-3 py-2 bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-xl text-xs text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500"
                   >
                     <option value="Male">Male</option>
                     <option value="Female">Female</option>
@@ -584,7 +584,7 @@ export const PatientProfileView: React.FC<PatientProfileViewProps> = ({ onNaviga
                   <select
                     value={personalForm.preferredLanguage}
                     onChange={(e) => setPersonalForm({ ...personalForm, preferredLanguage: e.target.value })}
-                    className="w-full px-3 py-2 bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-xl text-xs text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    className="w-full px-3 py-2 bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-xl text-xs text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500"
                   >
                     <option value="English">English</option>
                     <option value="Hindi">हिन्दी (Hindi)</option>
@@ -606,7 +606,7 @@ export const PatientProfileView: React.FC<PatientProfileViewProps> = ({ onNaviga
                     type="email"
                     value={personalForm.email}
                     onChange={(e) => setPersonalForm({ ...personalForm, email: e.target.value })}
-                    className="w-full px-3 py-2 bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-xl text-xs text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    className="w-full px-3 py-2 bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-xl text-xs text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500"
                     required
                   />
                 </div>
@@ -618,7 +618,7 @@ export const PatientProfileView: React.FC<PatientProfileViewProps> = ({ onNaviga
                     type="tel"
                     value={personalForm.phone}
                     onChange={(e) => setPersonalForm({ ...personalForm, phone: e.target.value })}
-                    className="w-full px-3 py-2 bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-xl text-xs text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    className="w-full px-3 py-2 bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-xl text-xs text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500"
                     required
                   />
                 </div>
@@ -731,7 +731,7 @@ export const PatientProfileView: React.FC<PatientProfileViewProps> = ({ onNaviga
                 </button>
                 <button
                   type="submit"
-                  className="px-5 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-semibold flex items-center gap-1.5 cursor-pointer shadow-xs"
+                  className="px-5 py-2 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-semibold flex items-center gap-1.5 cursor-pointer shadow-xs"
                 >
                   <Save className="w-3.5 h-3.5" />
                   <span>Save Changes</span>
@@ -895,7 +895,7 @@ export const PatientProfileView: React.FC<PatientProfileViewProps> = ({ onNaviga
                 </button>
                 <button
                   type="submit"
-                  className="px-5 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-semibold flex items-center gap-1.5 cursor-pointer shadow-xs"
+                  className="px-5 py-2 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-semibold flex items-center gap-1.5 cursor-pointer shadow-xs"
                 >
                   <Save className="w-3.5 h-3.5" />
                   <span>Save Changes</span>
@@ -926,7 +926,7 @@ export const PatientProfileView: React.FC<PatientProfileViewProps> = ({ onNaviga
                   </span>
                   <div className="flex flex-wrap gap-1.5">
                     {medicalForm.medicalConditions.map((cond, i) => (
-                      <span key={i} className="px-2.5 py-1 rounded-lg bg-blue-50 dark:bg-blue-950/50 text-blue-700 dark:text-blue-300 border border-blue-200 dark:border-blue-900 text-xs font-medium">
+                      <span key={i} className="px-2.5 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-900 text-xs font-medium">
                         {cond}
                       </span>
                     ))}
@@ -979,7 +979,7 @@ export const PatientProfileView: React.FC<PatientProfileViewProps> = ({ onNaviga
                 setEditingAllergy(null);
                 setNewAllergyModalOpen(true);
               }}
-              className="px-3.5 py-1.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold rounded-xl flex items-center gap-1.5 transition-colors cursor-pointer"
+              className="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold rounded-xl flex items-center gap-1.5 transition-colors cursor-pointer"
             >
               <Plus className="w-3.5 h-3.5" />
               <span>Add Allergy</span>
@@ -1024,7 +1024,7 @@ export const PatientProfileView: React.FC<PatientProfileViewProps> = ({ onNaviga
                       setEditingAllergy(alg);
                       setNewAllergyModalOpen(true);
                     }}
-                    className="p-1.5 text-slate-600 hover:text-blue-600 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 cursor-pointer"
+                    className="p-1.5 text-slate-600 hover:text-emerald-600 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 cursor-pointer"
                     title="Edit allergy"
                   >
                     <Edit3 className="w-3.5 h-3.5" />
@@ -1064,7 +1064,7 @@ export const PatientProfileView: React.FC<PatientProfileViewProps> = ({ onNaviga
                 setEditingMed(null);
                 setNewMedModalOpen(true);
               }}
-              className="px-3.5 py-1.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold rounded-xl flex items-center gap-1.5 transition-colors cursor-pointer"
+              className="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold rounded-xl flex items-center gap-1.5 transition-colors cursor-pointer"
             >
               <Plus className="w-3.5 h-3.5" />
               <span>Add Medication</span>
@@ -1079,12 +1079,12 @@ export const PatientProfileView: React.FC<PatientProfileViewProps> = ({ onNaviga
               >
                 <div className="flex items-start justify-between">
                   <div className="flex items-center gap-2">
-                    <div className="w-7 h-7 rounded-lg bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 flex items-center justify-center">
+                    <div className="w-7 h-7 rounded-lg bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
                       <Pill className="w-4 h-4" />
                     </div>
                     <div>
                       <span className="font-bold text-sm text-slate-900 dark:text-white block">{med.name}</span>
-                      <span className="text-[11px] font-mono text-blue-600 dark:text-blue-400">
+                      <span className="text-[11px] font-mono text-emerald-600 dark:text-emerald-400">
                         {med.dosage} · {med.frequency} · {med.route || 'Oral'}
                       </span>
                     </div>
@@ -1143,7 +1143,7 @@ export const PatientProfileView: React.FC<PatientProfileViewProps> = ({ onNaviga
             </div>
             <button
               onClick={() => setNewSurgModalOpen(true)}
-              className="px-3.5 py-1.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold rounded-xl flex items-center gap-1.5 transition-colors cursor-pointer"
+              className="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold rounded-xl flex items-center gap-1.5 transition-colors cursor-pointer"
             >
               <Plus className="w-3.5 h-3.5" />
               <span>Add Surgery</span>
@@ -1159,7 +1159,7 @@ export const PatientProfileView: React.FC<PatientProfileViewProps> = ({ onNaviga
                 <div className="space-y-1">
                   <div className="flex items-center gap-2">
                     <span className="font-bold text-sm text-slate-900 dark:text-white">{surg.procedure}</span>
-                    <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-blue-50 dark:bg-blue-950/50 text-blue-700 dark:text-blue-300">
+                    <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300">
                       {surg.approximateDate}
                     </span>
                   </div>
@@ -1340,7 +1340,7 @@ export const PatientProfileView: React.FC<PatientProfileViewProps> = ({ onNaviga
                 </button>
                 <button
                   type="submit"
-                  className="px-5 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-semibold flex items-center gap-1.5 cursor-pointer shadow-xs"
+                  className="px-5 py-2 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-semibold flex items-center gap-1.5 cursor-pointer shadow-xs"
                 >
                   <Save className="w-3.5 h-3.5" />
                   <span>Save Changes</span>
@@ -1545,7 +1545,7 @@ const AllergyModal: React.FC<{
             <button type="button" onClick={onClose} className="px-3.5 py-2 bg-slate-100 rounded-xl font-medium">
               Cancel
             </button>
-            <button type="submit" className="px-4 py-2 bg-blue-600 text-white rounded-xl font-semibold">
+            <button type="submit" className="px-4 py-2 bg-emerald-600 text-white rounded-xl font-semibold">
               Save Allergy
             </button>
           </div>
@@ -1685,7 +1685,7 @@ const MedicationModal: React.FC<{
             <button type="button" onClick={onClose} className="px-3.5 py-2 bg-slate-100 rounded-xl font-medium">
               Cancel
             </button>
-            <button type="submit" className="px-4 py-2 bg-blue-600 text-white rounded-xl font-semibold">
+            <button type="submit" className="px-4 py-2 bg-emerald-600 text-white rounded-xl font-semibold">
               Save Medication
             </button>
           </div>
@@ -1779,7 +1779,7 @@ const SurgeryModal: React.FC<{
             <button type="button" onClick={onClose} className="px-3.5 py-2 bg-slate-100 rounded-xl font-medium">
               Cancel
             </button>
-            <button type="submit" className="px-4 py-2 bg-blue-600 text-white rounded-xl font-semibold">
+            <button type="submit" className="px-4 py-2 bg-emerald-600 text-white rounded-xl font-semibold">
               Save Surgery
             </button>
           </div>

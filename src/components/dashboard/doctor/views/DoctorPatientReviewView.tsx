@@ -327,7 +327,7 @@ export const DoctorPatientReviewView: React.FC<DoctorPatientReviewViewProps> = (
               <span className="text-xs font-mono font-semibold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-800 px-2 py-0.5 rounded border border-slate-200 dark:border-slate-700">
                 MRN: {patient?.mrn}
               </span>
-              <span className="text-xs px-2 py-0.5 rounded bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 font-mono font-semibold">
+              <span className="text-xs px-2 py-0.5 rounded bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 font-mono font-semibold">
                 {patient?.age}y {patient?.gender} · Blood {patient?.bloodType || 'O+'}
               </span>
 
@@ -367,7 +367,7 @@ export const DoctorPatientReviewView: React.FC<DoctorPatientReviewViewProps> = (
 
         <div className="flex flex-col sm:flex-row items-start sm:items-center gap-2">
           <span className="text-xs font-mono text-slate-400">CURRENT TRIAGE TIER:</span>
-          <span className="text-xs font-bold uppercase font-mono px-3 py-1 rounded bg-blue-100 dark:bg-blue-950 text-blue-800 dark:text-blue-300 border border-blue-200 dark:border-blue-800">
+          <span className="text-xs font-bold uppercase font-mono px-3 py-1 rounded bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800">
             {overrideTriage.replace('_', ' ')}
           </span>
         </div>
@@ -379,8 +379,8 @@ export const DoctorPatientReviewView: React.FC<DoctorPatientReviewViewProps> = (
           Clinical Provenance Protocol:
         </span>
         <div className="flex flex-wrap items-center gap-3">
-          <span className="px-2 py-0.5 rounded bg-blue-100 dark:bg-blue-950/70 text-blue-800 dark:text-blue-300 font-medium text-[11px] flex items-center gap-1 border border-blue-200 dark:border-blue-800">
-            <span className="w-1.5 h-1.5 rounded-full bg-blue-600" />
+          <span className="px-2 py-0.5 rounded bg-emerald-100 dark:bg-emerald-950/70 text-emerald-800 dark:text-emerald-300 font-medium text-[11px] flex items-center gap-1 border border-emerald-200 dark:border-emerald-800">
+            <span className="w-1.5 h-1.5 rounded-full bg-emerald-600" />
             <span>Patient-Reported Data</span>
           </span>
           <span className="px-2 py-0.5 rounded bg-purple-100 dark:bg-purple-950/70 text-purple-800 dark:text-purple-300 font-medium text-[11px] flex items-center gap-1 border border-purple-200 dark:border-purple-800">
@@ -814,14 +814,14 @@ export const DoctorPatientReviewView: React.FC<DoctorPatientReviewViewProps> = (
                 {differentials.map((diff, idx) => (
                   <span
                     key={idx}
-                    className="px-2.5 py-1 rounded-lg bg-blue-50 dark:bg-blue-950/60 text-blue-800 dark:text-blue-300 border border-blue-200 dark:border-blue-800 text-xs font-medium flex items-center gap-1.5"
+                    className="px-2.5 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800 text-xs font-medium flex items-center gap-1.5"
                   >
                     <span>{diff}</span>
                     {!isAlreadySigned && (
                       <button
                         type="button"
                         onClick={() => handleRemoveDifferential(idx)}
-                        className="text-blue-500 hover:text-blue-800 ml-1"
+                        className="text-emerald-500 hover:text-emerald-800 ml-1"
                       >
                         ×
                       </button>

@@ -1,7 +1,7 @@
 import React from 'react';
 
 export interface CardProps extends React.HTMLAttributes<HTMLDivElement> {
-  variant?: 'default' | 'glass' | 'subtle' | 'elevated';
+  variant?: 'default' | 'glass' | 'subtle' | 'elevated' | 'gradient';
   hoverEffect?: boolean;
 }
 
@@ -14,17 +14,19 @@ export const Card: React.FC<CardProps> = ({
 }) => {
   const variantStyles = {
     default:
-      'bg-white dark:bg-[#111D30] border border-[#DCE6EF] dark:border-[#1E2E47] shadow-xs',
+      'bg-white dark:bg-[#171F30] border border-[#E5E4DE] dark:border-[#283548] shadow-xs',
     glass:
       'clinical-glass shadow-sm',
     subtle:
-      'bg-[#F5F9FC] dark:bg-[#0F172A] border border-[#DCE6EF] dark:border-[#1E2E47]',
+      'bg-[#F0F0EB] dark:bg-[#202B3C] border border-[#E5E4DE] dark:border-[#283548]',
     elevated:
-      'bg-white dark:bg-[#111D30] border border-[#DCE6EF] dark:border-[#1E2E47] shadow-lg'
+      'bg-white dark:bg-[#171F30] border border-[#E5E4DE] dark:border-[#283548] shadow-lg',
+    gradient:
+      'gradient-border-card shadow-sm'
   };
 
   const hoverStyle = hoverEffect
-    ? 'hover:shadow-md hover:border-slate-300 dark:hover:border-slate-700 transition-all duration-200'
+    ? 'hover:shadow-md hover:border-[#19C7A0]/40 dark:hover:border-[#19C7A0]/40 transition-all duration-200'
     : '';
 
   return (
@@ -42,7 +44,7 @@ export const CardHeader: React.FC<React.HTMLAttributes<HTMLDivElement>> = ({
   className = '',
   ...props
 }) => (
-  <div className={`border-b border-[#DCE6EF] dark:border-[#1E2E47] pb-3 mb-4 ${className}`} {...props}>
+  <div className={`border-b border-[#E5E4DE] dark:border-[#283548] pb-3 mb-4 ${className}`} {...props}>
     {children}
   </div>
 );
@@ -52,7 +54,7 @@ export const CardTitle: React.FC<React.HTMLAttributes<HTMLHeadingElement>> = ({
   className = '',
   ...props
 }) => (
-  <h3 className={`text-base sm:text-lg font-bold text-[#102A43] dark:text-white tracking-tight ${className}`} {...props}>
+  <h3 className={`text-base sm:text-lg font-bold text-[#172033] dark:text-[#F7F6F2] tracking-tight ${className}`} {...props}>
     {children}
   </h3>
 );

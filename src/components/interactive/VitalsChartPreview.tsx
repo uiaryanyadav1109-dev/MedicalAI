@@ -11,7 +11,7 @@ export const VitalsChartPreview: React.FC = () => {
       <div className="bg-slate-50 border-b border-slate-200 px-4 py-3 flex flex-wrap items-center justify-between gap-3">
         <div>
           <div className="flex items-center gap-2">
-            <Activity className="w-4 h-4 text-blue-600" />
+            <Activity className="w-4 h-4 text-emerald-600" />
             <span className="font-semibold text-xs text-slate-800">Longitudinal Vitals Intelligence</span>
             <span className="text-slate-300">·</span>
             <span className="text-[11px] font-mono text-slate-500">Ambulatory Telemetry</span>
@@ -96,7 +96,7 @@ export const VitalsChartPreview: React.FC = () => {
                   {/* Systolic Line (top) */}
                   <polyline
                     fill="none"
-                    stroke="#38BDF8"
+                    stroke="#19C7A0"
                     strokeWidth="2.5"
                     points="30,45 140,55 250,35 360,65 470,50 580,60 670,70"
                   />
@@ -113,7 +113,7 @@ export const VitalsChartPreview: React.FC = () => {
                     [360, 65, '118'], [470, 50, '121'], [580, 60, '119'], [670, 70, '117']
                   ].map(([x, y, val], idx) => (
                     <g key={idx}>
-                      <circle cx={x} cy={y} r="4" fill="#38BDF8" />
+                      <circle cx={x} cy={y} r="4" fill="#19C7A0" />
                       <text x={x} y={Number(y) - 8} fill="#94A3B8" fontSize="10" fontFamily="monospace" textAnchor="middle">{val}</text>
                     </g>
                   ))}
@@ -183,8 +183,8 @@ export const VitalsChartPreview: React.FC = () => {
           <div className="flex items-center gap-4">
             {metric === 'bp' && (
               <>
-                <span className="flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-full bg-sky-400" /> Systolic (mmHg)</span>
-                <span className="flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-full bg-indigo-400" /> Diastolic (mmHg)</span>
+                <span className="flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-full bg-emerald-400" /> Systolic (mmHg)</span>
+                <span className="flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-full bg-violet-400" /> Diastolic (mmHg)</span>
               </>
             )}
             {metric === 'hr' && (

@@ -48,7 +48,7 @@ export const PatientTimelineView: React.FC<{ onNavigate: (route: RoutePath) => v
   const getCategoryIcon = (category: string) => {
     switch (category) {
       case 'consultation':
-        return <Activity className="w-4 h-4 text-blue-600 dark:text-blue-400" />;
+        return <Activity className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />;
       case 'vitals':
         return <HeartPulse className="w-4 h-4 text-rose-500" />;
       case 'lab':
@@ -58,7 +58,7 @@ export const PatientTimelineView: React.FC<{ onNavigate: (route: RoutePath) => v
       case 'appointment':
         return <CalendarCheck className="w-4 h-4 text-amber-600 dark:text-amber-400" />;
       case 'handoff':
-        return <Stethoscope className="w-4 h-4 text-indigo-600 dark:text-indigo-400" />;
+        return <Stethoscope className="w-4 h-4 text-violet-600 dark:text-violet-400" />;
       case 'profile':
         return <UserCheck className="w-4 h-4 text-teal-600 dark:text-teal-400" />;
       default:
@@ -69,7 +69,7 @@ export const PatientTimelineView: React.FC<{ onNavigate: (route: RoutePath) => v
   const getCategoryBadgeClass = (category: string) => {
     switch (category) {
       case 'consultation':
-        return 'bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 border-blue-200 dark:border-blue-900';
+        return 'bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-900';
       case 'vitals':
         return 'bg-rose-50 dark:bg-rose-950/60 text-rose-700 dark:text-rose-300 border-rose-200 dark:border-rose-900';
       case 'lab':
@@ -79,7 +79,7 @@ export const PatientTimelineView: React.FC<{ onNavigate: (route: RoutePath) => v
       case 'appointment':
         return 'bg-amber-50 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300 border-amber-200 dark:border-amber-900';
       case 'handoff':
-        return 'bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border-indigo-200 dark:border-indigo-900';
+        return 'bg-violet-50 dark:bg-violet-950/60 text-violet-700 dark:text-violet-300 border-violet-200 dark:border-violet-900';
       case 'profile':
         return 'bg-teal-50 dark:bg-teal-950/60 text-teal-700 dark:text-teal-300 border-teal-200 dark:border-teal-900';
       default:
@@ -100,8 +100,8 @@ export const PatientTimelineView: React.FC<{ onNavigate: (route: RoutePath) => v
       {/* 1. Header Banner */}
       <div className="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-xs flex flex-col md:flex-row items-start md:items-center justify-between gap-6 transition-colors">
         <div>
-          <div className="flex items-center gap-2 text-xs font-mono font-semibold uppercase text-blue-700 dark:text-blue-400">
-            <span className="w-2 h-2 rounded-full bg-blue-500 animate-pulse" />
+          <div className="flex items-center gap-2 text-xs font-mono font-semibold uppercase text-emerald-700 dark:text-emerald-400">
+            <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
             <span>Longitudinal Record · Health Journey</span>
           </div>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight mt-1">
@@ -116,14 +116,14 @@ export const PatientTimelineView: React.FC<{ onNavigate: (route: RoutePath) => v
           onClick={handleExport}
           className="px-4 py-2.5 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 text-xs sm:text-sm font-semibold rounded-xl transition-colors flex items-center gap-2 shrink-0 cursor-pointer"
         >
-          <Download className="w-4 h-4 text-blue-600 dark:text-blue-400" />
+          <Download className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
           <span>Export Audit Trail</span>
         </button>
       </div>
 
       {exportNotice && (
-        <div className="p-3.5 bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-900 rounded-2xl text-xs text-blue-900 dark:text-blue-200 flex items-center gap-2">
-          <CheckCircle2 className="w-4 h-4 text-blue-600 shrink-0" />
+        <div className="p-3.5 bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-900 rounded-2xl text-xs text-emerald-900 dark:text-emerald-200 flex items-center gap-2">
+          <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
           <span>{exportNotice}</span>
         </div>
       )}
@@ -145,7 +145,7 @@ export const PatientTimelineView: React.FC<{ onNavigate: (route: RoutePath) => v
             onClick={() => setSelectedCategory(cat.id)}
             className={`px-3.5 py-2 rounded-xl text-xs transition-colors cursor-pointer flex items-center gap-1.5 ${
               selectedCategory === cat.id
-                ? 'bg-blue-600 text-white font-bold shadow-xs'
+                ? 'bg-emerald-600 text-white font-bold shadow-xs'
                 : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800'
             }`}
           >
@@ -153,7 +153,7 @@ export const PatientTimelineView: React.FC<{ onNavigate: (route: RoutePath) => v
             <span
               className={`text-[10px] px-1.5 py-0.2 rounded-full font-mono ${
                 selectedCategory === cat.id
-                  ? 'bg-blue-800 text-blue-100'
+                  ? 'bg-emerald-800 text-emerald-100'
                   : 'bg-slate-100 dark:bg-slate-800 text-slate-500'
               }`}
             >
@@ -171,8 +171,8 @@ export const PatientTimelineView: React.FC<{ onNavigate: (route: RoutePath) => v
             return (
               <div key={`${item.id}-${idx}`} className="relative z-10 pl-11 flex flex-col group">
                 {/* Timeline Axis Bullet Node */}
-                <div className="absolute left-3 top-5 w-5 h-5 rounded-full bg-white dark:bg-slate-900 border-2 border-blue-600 dark:border-blue-500 flex items-center justify-center -translate-x-1/2 shadow-xs">
-                  <span className="w-2 h-2 rounded-full bg-blue-600 dark:bg-blue-500" />
+                <div className="absolute left-3 top-5 w-5 h-5 rounded-full bg-white dark:bg-slate-900 border-2 border-emerald-600 dark:border-emerald-500 flex items-center justify-center -translate-x-1/2 shadow-xs">
+                  <span className="w-2 h-2 rounded-full bg-emerald-600 dark:bg-emerald-500" />
                 </div>
 
                 {/* Timeline Card */}
@@ -187,7 +187,7 @@ export const PatientTimelineView: React.FC<{ onNavigate: (route: RoutePath) => v
                       {item.source && (
                         <>
                           <span aria-hidden="true">·</span>
-                          <span className="text-blue-600 dark:text-blue-400 font-medium">Source: {item.source}</span>
+                          <span className="text-emerald-600 dark:text-emerald-400 font-medium">Source: {item.source}</span>
                         </>
                       )}
                     </div>
@@ -243,7 +243,7 @@ export const PatientTimelineView: React.FC<{ onNavigate: (route: RoutePath) => v
                   {isExpanded && item.details && (
                     <div className="pt-3 mt-2 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-700 dark:text-slate-300 bg-slate-50 dark:bg-slate-800/50 p-4 rounded-xl leading-relaxed space-y-2">
                       <div className="flex items-center gap-1.5 font-bold text-slate-900 dark:text-white text-xs uppercase font-mono tracking-wider">
-                        <ShieldCheck className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" />
+                        <ShieldCheck className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
                         <span>Clinical Details & Verified Audit Notes:</span>
                       </div>
                       <p className="whitespace-pre-line text-slate-700 dark:text-slate-300">
@@ -267,7 +267,7 @@ export const PatientTimelineView: React.FC<{ onNavigate: (route: RoutePath) => v
           </p>
           <button
             onClick={() => setSelectedCategory('all')}
-            className="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold rounded-xl transition-colors cursor-pointer"
+            className="px-4 py-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold rounded-xl transition-colors cursor-pointer"
           >
             Show All Events
           </button>

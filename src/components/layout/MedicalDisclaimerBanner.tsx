@@ -16,10 +16,10 @@ export const MedicalDisclaimerBanner: React.FC<MedicalDisclaimerBannerProps> = (
       <div className="fixed bottom-4 right-4 z-40">
         <button
           onClick={() => setMinimized(false)}
-          className="flex items-center gap-2 px-3 py-1.5 bg-slate-900 text-white text-xs rounded-lg shadow-lg hover:bg-slate-800 transition-colors border border-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-500"
+          className="flex items-center gap-2 px-3 py-1.5 bg-slate-900 text-white text-xs rounded-lg shadow-lg hover:bg-slate-800 transition-colors border border-slate-700 focus:outline-none focus:ring-2 focus:ring-emerald-500"
           aria-label={t('disclaimerBanner.badge')}
         >
-          <ShieldCheck className="w-3.5 h-3.5 text-blue-400" />
+          <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
           <span>{t('disclaimerBanner.badge')}</span>
         </button>
       </div>

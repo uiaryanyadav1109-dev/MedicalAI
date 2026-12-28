@@ -207,7 +207,7 @@ function AppContent() {
     if (isPatientDashboard) {
       if (isAuthLoading) {
         return (
-          <div className="min-h-screen flex items-center justify-center bg-[#F4F7FC] dark:bg-[#071326] text-[#071326] dark:text-[#F4F7FC]">
+          <div className="min-h-screen flex items-center justify-center bg-[#F7F6F2] dark:bg-[#101827] text-[#101827] dark:text-[#F7F6F2]">
             <div className="text-sm font-semibold animate-pulse">Restoring CareNova session...</div>
           </div>
         );
@@ -233,7 +233,7 @@ function AppContent() {
     if (isDoctorDashboard) {
       if (isAuthLoading) {
         return (
-          <div className="min-h-screen flex items-center justify-center bg-[#F4F7FC] dark:bg-[#071326] text-[#071326] dark:text-[#F4F7FC]">
+          <div className="min-h-screen flex items-center justify-center bg-[#F7F6F2] dark:bg-[#101827] text-[#101827] dark:text-[#F7F6F2]">
             <div className="text-sm font-semibold animate-pulse">Restoring CareNova clinician session...</div>
           </div>
         );
@@ -268,7 +268,7 @@ function AppContent() {
                     logout();
                     navigateTo('/login');
                   }}
-                  className="w-full py-2.5 bg-blue-600 hover:bg-blue-700 active:bg-blue-800 text-white rounded-xl text-xs font-semibold shadow-xs flex items-center justify-center gap-2 transition-colors cursor-pointer"
+                  className="w-full py-2.5 bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 text-white rounded-xl text-xs font-semibold shadow-xs flex items-center justify-center gap-2 transition-colors cursor-pointer"
                 >
                   <Stethoscope className="w-4 h-4" />
                   <span>Sign In with Clinician Credentials</span>
@@ -328,7 +328,7 @@ function AppContent() {
       };
 
       return (
-        <div className="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 font-sans selection:bg-blue-100 selection:text-blue-900 transition-colors">
+        <div className="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 font-sans selection:bg-emerald-100 selection:text-emerald-900 transition-colors">
           <main className="flex-1 flex flex-col">{renderAuthPage()}</main>
           <AssessmentDemoModal
             isOpen={isAssessmentModalOpen}
@@ -451,7 +451,7 @@ function AppContent() {
     };
 
     return (
-      <div className="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 font-sans selection:bg-blue-100 selection:text-blue-900 transition-colors">
+      <div className="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 font-sans selection:bg-emerald-100 selection:text-emerald-900 transition-colors">
         {/* Clinical Disclaimer Top Strip */}
         <MedicalDisclaimerBanner onNavigate={navigateTo} />
 

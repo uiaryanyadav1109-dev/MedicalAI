@@ -45,27 +45,27 @@ export const VerifyEmailPage: React.FC<VerifyEmailPageProps> = ({
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F5F9FC] dark:bg-[#0B1320] text-[#243447] dark:text-slate-100 font-sans transition-colors">
+    <div className="min-h-screen flex flex-col bg-[#F7F6F2] dark:bg-[#101827] text-[#243447] dark:text-slate-100 font-sans transition-colors">
       <AuthHeader currentMode="verify" onNavigate={onNavigate} />
 
       <main className="flex-1 flex items-center justify-center p-6 sm:p-10">
-        <div className="w-full max-w-md bg-white dark:bg-[#111D30] p-6 sm:p-8 rounded-2xl border border-[#DCE6EF] dark:border-[#1E2E47] shadow-xl space-y-6 text-center">
-          <div className="w-14 h-14 rounded-2xl bg-blue-50 dark:bg-blue-950/60 text-[#1769AA] dark:text-[#38BDF8] flex items-center justify-center mx-auto shadow-inner">
+        <div className="w-full max-w-md bg-white dark:bg-[#171F30] p-6 sm:p-8 rounded-2xl border border-[#E5E4DE] dark:border-[#283548] shadow-xl space-y-6 text-center">
+          <div className="w-14 h-14 rounded-2xl bg-emerald-50 dark:bg-emerald-950/60 text-[#0F9F80] dark:text-[#19C7A0] flex items-center justify-center mx-auto shadow-inner">
             <MailCheck className="w-7 h-7" />
           </div>
 
           <div className="space-y-1.5">
-            <h1 className="text-2xl font-extrabold text-[#102A43] dark:text-white tracking-tight">
+            <h1 className="text-2xl font-extrabold text-[#172033] dark:text-white tracking-tight">
               Verify your email
             </h1>
             <p className="text-xs sm:text-sm text-[#64748B] dark:text-slate-300 leading-relaxed text-pretty">
               Check your inbox for a verification link sent to{' '}
-              <span className="font-semibold font-mono text-[#102A43] dark:text-white">{email}</span>.
+              <span className="font-semibold font-mono text-[#172033] dark:text-white">{email}</span>.
             </p>
           </div>
 
-          <div className="p-3.5 bg-slate-50 dark:bg-[#0B1320] rounded-xl border border-[#DCE6EF] dark:border-[#1E2E47] text-xs text-[#64748B] dark:text-slate-400 text-left space-y-1">
-            <span className="font-bold text-[#102A43] dark:text-slate-200 block">Next Steps:</span>
+          <div className="p-3.5 bg-slate-50 dark:bg-[#101827] rounded-xl border border-[#E5E4DE] dark:border-[#283548] text-xs text-[#64748B] dark:text-slate-400 text-left space-y-1">
+            <span className="font-bold text-[#172033] dark:text-slate-200 block">Next Steps:</span>
             <p className="leading-relaxed">
               1. Open the verification link in your inbox to confirm your account.<br />
               2. If you don't see the email within 2 minutes, check your spam or promotional folders.
@@ -95,7 +95,7 @@ export const VerifyEmailPage: React.FC<VerifyEmailPageProps> = ({
             <button
               type="button"
               onClick={() => onNavigate('/signin')}
-              className="w-full py-2.5 px-4 bg-[#1769AA] hover:bg-[#102A43] text-white text-xs font-bold rounded-xl shadow-xs transition-colors flex items-center justify-center gap-1.5 cursor-pointer"
+              className="w-full py-2.5 px-4 bg-[#0F9F80] hover:bg-[#172033] text-white text-xs font-bold rounded-xl shadow-xs transition-colors flex items-center justify-center gap-1.5 cursor-pointer"
             >
               <ArrowLeft className="w-3.5 h-3.5" />
               <span>Back to sign in</span>

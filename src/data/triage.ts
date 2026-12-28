@@ -31,7 +31,7 @@ export const TRIAGE_LEVELS: TriageLevelInfo[] = [
     id: 'prompt_evaluation',
     name: 'Prompt Evaluation',
     timeframe: 'Within 24–48 hours',
-    badgeColor: 'border-blue-200 bg-blue-50 text-blue-800',
+    badgeColor: 'border-emerald-200 bg-emerald-50 text-emerald-800',
     description: 'Persistent, noticeable symptoms that warrant timely professional diagnosis and physical exam.',
     actionGuidance: 'Schedule an expedited consultation with your primary physician or community care practitioner.',
     exampleScenarios: [
