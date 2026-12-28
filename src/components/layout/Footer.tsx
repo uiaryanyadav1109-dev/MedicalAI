@@ -89,7 +89,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                 </li>
                 <li>
                   <button onClick={() => handleNav('/how-it-works')} className="text-slate-300 hover:text-white transition-colors cursor-pointer">
-                    How CareNova Works
+                    How MedicalAI Works
                   </button>
                 </li>
                 <li>
@@ -144,7 +144,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
         {/* Bottom Clinical Reassurance Bar */}
         <div className="mt-10 pt-5 border-t border-slate-700/60 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-400">
           <div>
-            © {new Date().getFullYear()} CareNova. Smarter Care. Clearer Health.
+            © {new Date().getFullYear()} MedicalAI. Smarter Care. Clearer Health.
           </div>
           <div className="flex items-center gap-2 text-slate-300 text-center md:text-right">
             <HeartHandshake className="w-4 h-4 text-[#19C7A0] shrink-0" />

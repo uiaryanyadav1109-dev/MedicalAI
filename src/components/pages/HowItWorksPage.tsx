@@ -33,7 +33,7 @@ export const HowItWorksPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAsses
               <span>Care Preparation Methodology</span>
             </div>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-slate-900 dark:text-white tracking-tight leading-tight">
-              How CareNova Works
+              How MedicalAI Works
             </h1>
             <p className="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
               A transparent walkthrough of the entire care-preparation journey: from everyday symptom description to clinician collaboration.

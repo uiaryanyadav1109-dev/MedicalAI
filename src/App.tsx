@@ -208,7 +208,7 @@ function AppContent() {
       if (isAuthLoading) {
         return (
           <div className="min-h-screen flex items-center justify-center bg-[#F7F6F2] dark:bg-[#101827] text-[#101827] dark:text-[#F7F6F2]">
-            <div className="text-sm font-semibold animate-pulse">Restoring CareNova session...</div>
+            <div className="text-sm font-semibold animate-pulse">Restoring MedicalAI session...</div>
           </div>
         );
       }
@@ -234,7 +234,7 @@ function AppContent() {
       if (isAuthLoading) {
         return (
           <div className="min-h-screen flex items-center justify-center bg-[#F7F6F2] dark:bg-[#101827] text-[#101827] dark:text-[#F7F6F2]">
-            <div className="text-sm font-semibold animate-pulse">Restoring CareNova clinician session...</div>
+            <div className="text-sm font-semibold animate-pulse">Restoring MedicalAI clinician session...</div>
           </div>
         );
       }
@@ -480,7 +480,7 @@ function AppContent() {
   return (
     <>
       <EmergencySosCountdownModal />
-      <ErrorBoundary fallbackTitle="CareNova Application Guard">
+      <ErrorBoundary fallbackTitle="MedicalAI Application Guard">
         {renderContent()}
       </ErrorBoundary>
     </>

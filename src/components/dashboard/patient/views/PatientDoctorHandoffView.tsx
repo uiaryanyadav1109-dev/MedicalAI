@@ -288,7 +288,7 @@ export const PatientDoctorHandoffView: React.FC<PatientDoctorHandoffViewProps> =
 
   // Copy plain text summary
   const handleCopySummary = (h: DoctorHandoffRecord) => {
-    const text = `CareNova — CLINICAL HANDOFF BRIEF
+    const text = `MedicalAI — CLINICAL HANDOFF BRIEF
 Patient: ${h.patientName} (MRN: ${h.mrn}) | DOB: ${h.dateOfBirth} | Blood: ${h.bloodGroup}
 Recipient: ${h.recipientName} (${h.recipientSpecialty}, ${h.recipientFacility})
 Generated: ${h.date} | Valid Until: ${h.expiresAt ? new Date(h.expiresAt).toLocaleDateString() : 'N/A'}
@@ -830,7 +830,7 @@ This pre-encounter summary is synthesized with AI assistance from verified patie
                   Explicit Patient Authorization & Safety Confirmation
                 </h4>
                 <p className="text-xs text-emerald-800 dark:text-emerald-300 leading-relaxed">
-                  Medical information is strictly private. CareNova will <strong>NEVER</strong> automatically transmit your medical data without your explicit approval. By approving, you authorize the generation of an unguessable secure access token for {recipientName}. You may revoke access at any time with a single click.
+                  Medical information is strictly private. MedicalAI will <strong>NEVER</strong> automatically transmit your medical data without your explicit approval. By approving, you authorize the generation of an unguessable secure access token for {recipientName}. You may revoke access at any time with a single click.
                 </p>
                 <label className="pt-2 flex items-start gap-3 cursor-pointer select-none">
                   <input
@@ -1103,7 +1103,7 @@ This pre-encounter summary is synthesized with AI assistance from verified patie
               <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between pb-5 border-b-2 border-slate-900 gap-3">
                 <div>
                   <div className="text-[10px] font-mono uppercase tracking-widest text-slate-500 font-bold">
-                    CareNova · CLINICAL INTELLIGENCE PLATFORM
+                    MedicalAI · CLINICAL INTELLIGENCE PLATFORM
                   </div>
                   <h1 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
                     Pre-Encounter Clinical Handoff Brief

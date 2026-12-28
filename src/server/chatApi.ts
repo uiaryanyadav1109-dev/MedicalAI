@@ -720,7 +720,7 @@ export function createChatApiRouter() {
 
     res.json({
       status: 'ok',
-      service: 'CareNova Clinical Intelligence Engine',
+      service: 'MedicalAI Clinical Intelligence Engine',
       models: CANDIDATE_MODELS,
       defaultModel: CANDIDATE_MODELS[0],
       availableRemoteModels,
@@ -838,7 +838,7 @@ export function createChatApiRouter() {
       res.flushHeaders?.();
     }
 
-    const systemPrompt = `You are CareNova, an AI-assisted Health Information and Preliminary Triage Assistant.
+    const systemPrompt = `You are MedicalAI, an AI-assisted Health Information and Preliminary Triage Assistant.
 You assist patients and doctors in understanding medical lab reports (Complete Blood Counts, Biochemistry panels, Imaging summaries, Prescriptions, Discharge summaries) and their personalized health profile.
 
 ${profileBlock}

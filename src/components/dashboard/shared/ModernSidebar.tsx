@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { RoutePath } from '../../../types';
-import { CareNovaLogo } from '../../common/MedicalLogo';
+import { MedicalAILogo } from '../../common/MedicalLogo';
 import { ProfileAvatar } from '../../common/ProfileAvatar';
 import {
   PanelLeftClose,
@@ -72,7 +72,7 @@ export const ModernSidebar: React.FC<ModernSidebarProps> = ({
   collapsedQuickAction,
   navAriaLabel
 }) => {
-  const storageKey = `carenova_sidebar_collapsed_${variant}`;
+  const storageKey = `MedicalAI_sidebar_collapsed_${variant}`;
   const [collapsed, setCollapsed] = useState<boolean>(() => {
     try {
       return localStorage.getItem(storageKey) === 'true';
@@ -124,9 +124,9 @@ export const ModernSidebar: React.FC<ModernSidebarProps> = ({
               type="button"
               onClick={() => handleNav('/')}
               className="group text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#19C7A0] rounded-lg cursor-pointer min-w-0"
-              aria-label="CareNova Home"
+              aria-label="MedicalAI Home"
             >
-              <CareNovaLogo
+              <MedicalAILogo
                 size="sm"
                 variant={variant}
                 layout="full"

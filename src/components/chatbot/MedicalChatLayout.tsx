@@ -455,7 +455,7 @@ export const MedicalChatLayout: React.FC<MedicalChatLayoutProps> = ({ onBack }) 
     // Optimistically update UI immediately
     isGeneratingRef.current = true;
     setIsGenerating(true);
-    setCurrentStatusText('CareNova is analyzing clinical context...');
+    setCurrentStatusText('MedicalAI is analyzing clinical context...');
     setMessages((prev) => {
       const withoutUser = prev.filter((m) => m.id !== userMessage.id);
       return [...withoutUser, userMessage, assistantPlaceholder];
@@ -540,7 +540,7 @@ export const MedicalChatLayout: React.FC<MedicalChatLayoutProps> = ({ onBack }) 
           content: '',
           isStreaming: false,
           status: 'error',
-          error: err?.message || 'Unable to connect to CareNova service. Please try again.'
+          error: err?.message || 'Unable to connect to MedicalAI service. Please try again.'
         };
         chatStore.saveMessage(errorMsg);
       }
@@ -679,7 +679,7 @@ export const MedicalChatLayout: React.FC<MedicalChatLayoutProps> = ({ onBack }) 
               </div>
 
               <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white tracking-tight">
-                CareNova Assistant
+                MedicalAI Assistant
               </h2>
               <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-2 max-w-md leading-relaxed">
                 Ask questions about your health information, uploaded medical documents, medications, reports, or general clinical parameters.
@@ -763,7 +763,7 @@ export const MedicalChatLayout: React.FC<MedicalChatLayoutProps> = ({ onBack }) 
                       <Sparkles className="w-4 h-4 text-white" />
                     </div>
                     <div className="flex items-center gap-2 text-xs font-medium text-slate-600 dark:text-slate-300">
-                      <span>{currentStatusText || 'CareNova is analyzing clinical information...'}</span>
+                      <span>{currentStatusText || 'MedicalAI is analyzing clinical information...'}</span>
                       <span className="flex gap-1 items-center ml-1">
                         <span className="w-1.5 h-1.5 rounded-full bg-emerald-600 animate-bounce [animation-delay:-0.3s]" />
                         <span className="w-1.5 h-1.5 rounded-full bg-emerald-600 animate-bounce [animation-delay:-0.15s]" />

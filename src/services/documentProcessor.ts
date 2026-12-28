@@ -1,5 +1,5 @@
 /**
- * CareNova Document Processing & Clinical Intelligence Pipeline
+ * MedicalAI Document Processing & Clinical Intelligence Pipeline
  *
  * Responsibilities:
  * - Real Multi-format file validation (PDF, JPG, PNG, WEBP, DOCX, TXT, CSV)

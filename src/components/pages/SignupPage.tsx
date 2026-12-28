@@ -511,7 +511,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
     } else if (step === 10) {
       if (!agreeTerms) errors.agreeTerms = 'You must accept the Terms of Service to continue.';
       if (!agreePrivacy) errors.agreePrivacy = 'You must acknowledge the Privacy Policy.';
-      if (!agreeAiDisclaimer) errors.agreeAiDisclaimer = 'You must acknowledge the CareNova clinical disclaimer.';
+      if (!agreeAiDisclaimer) errors.agreeAiDisclaimer = 'You must acknowledge the MedicalAI clinical disclaimer.';
       if (!agreeDataProcessing) errors.agreeDataProcessing = 'You must acknowledge medical data processing consent.';
     }
 
@@ -862,7 +862,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
             </h1>
 
             <p className="text-slate-600 dark:text-slate-400 text-base max-w-md mx-auto leading-relaxed mb-6">
-              Welcome to CareNova, <span className="font-semibold text-slate-900 dark:text-slate-200">{preferredName || firstName}</span>. Your clinical profile and patient portal are ready.
+              Welcome to MedicalAI, <span className="font-semibold text-slate-900 dark:text-slate-200">{preferredName || firstName}</span>. Your clinical profile and patient portal are ready.
             </p>
 
             {/* Patient ID Code Display Card */}
@@ -1078,7 +1078,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                   Create Your Account
                 </h2>
                 <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">
-                  Let's start by creating your secure CareNova Patient Portal account.
+                  Let's start by creating your secure MedicalAI Patient Portal account.
                 </p>
               </div>
 
@@ -1961,7 +1961,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                   Your Medical Information
                 </h2>
                 <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">
-                  This information helps your healthcare team and CareNova understand your health context.
+                  This information helps your healthcare team and MedicalAI understand your health context.
                 </p>
               </div>
 
@@ -2871,7 +2871,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({
                       className="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500 mt-0.5 shrink-0"
                     />
                     <div className="text-xs leading-relaxed text-slate-700 dark:text-slate-300">
-                      <span>I understand that CareNova provides <strong>informational assistance and preliminary triage guidance</strong>, and does not replace professional medical diagnosis, emergency clinical judgment, or physician treatment. <span className="text-red-500 font-bold">* Required</span></span>
+                      <span>I understand that MedicalAI provides <strong>informational assistance and preliminary triage guidance</strong>, and does not replace professional medical diagnosis, emergency clinical judgment, or physician treatment. <span className="text-red-500 font-bold">* Required</span></span>
                     </div>
                   </label>
                   {stepErrors.agreeAiDisclaimer && (

@@ -782,7 +782,7 @@ export const PatientMedicationsView: React.FC<PatientMedicationsViewProps> = ({ 
                 <span>Prescriptions Requiring Clinician Confirmation</span>
               </h3>
               <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
-                When prescription records contain ambiguous handwriting, unclear SIG directions, or missing units, CareNova avoids guessing and flags them for physician verification.
+                When prescription records contain ambiguous handwriting, unclear SIG directions, or missing units, MedicalAI avoids guessing and flags them for physician verification.
               </p>
             </div>
           </div>

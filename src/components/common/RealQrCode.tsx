@@ -102,7 +102,7 @@ export const RealQrCode: React.FC<RealQrCodeProps> = ({
           <div className="relative group">
             <img
               src={qrDataUrl}
-              alt="Machine-Readable CareNova Patient QR Code"
+              alt="Machine-Readable MedicalAI Patient QR Code"
               style={{ width: size, height: size }}
               className="rounded-xl block"
             />

@@ -28,7 +28,7 @@ export const EvidenceSection: React.FC = () => {
         <SectionHeader
           kicker="Knowledge Grounding"
           title="Built to work with trusted health information."
-          description="CareNova does not generate medical claims in a vacuum. The clinical engine is grounded in established medical taxonomies and verified clinical references."
+          description="MedicalAI does not generate medical claims in a vacuum. The clinical engine is grounded in established medical taxonomies and verified clinical references."
         />
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 mb-10">

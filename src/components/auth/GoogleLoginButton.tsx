@@ -1,5 +1,5 @@
 /**
- * CareNova — Official Google Sign-In Button Component
+ * MedicalAI — Official Google Sign-In Button Component
  *
  * Adheres strictly to Google Identity branding guidelines:
  * - White background (#FFFFFF)

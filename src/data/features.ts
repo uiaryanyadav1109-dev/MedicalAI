@@ -58,7 +58,7 @@ export const CORE_FEATURES: ProductFeature[] = [
     id: 'medication-intelligence',
     title: 'Medication Intelligence',
     tagline: 'Clear dosing schedules, interaction awareness, and refill tracking',
-    description: 'Keeps an active register of prescribed therapies, schedule frequency, and food interaction guidelines. Strictly educational—CareNova does not prescribe medication.',
+    description: 'Keeps an active register of prescribed therapies, schedule frequency, and food interaction guidelines. Strictly educational—MedicalAI does not prescribe medication.',
     iconName: 'Pill',
     category: 'records',
     previewHighlights: ['Active therapy schedules', 'Interaction awareness', 'Explicit non-prescriptive safety']

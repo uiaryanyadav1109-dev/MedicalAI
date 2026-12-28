@@ -32,7 +32,7 @@ export const EmergencySafetySection: React.FC = () => {
         <SectionHeader
           kicker="Clinical Safety Protocol"
           title="When something may be urgent, safety comes first."
-          description="CareNova employs deterministic safety guardrails. When acute red flags are identified, automated intake stops immediately in favor of urgent professional care guidance."
+          description="MedicalAI employs deterministic safety guardrails. When acute red flags are identified, automated intake stops immediately in favor of urgent professional care guidance."
         />
 
         {/* 4-Step Safety Flow */}
@@ -112,7 +112,7 @@ export const EmergencySafetySection: React.FC = () => {
           <div className="mt-6 p-4 rounded-xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-900/60 text-xs text-rose-950 dark:text-rose-200 flex items-start gap-3">
             <AlertTriangle className="w-5 h-5 text-rose-700 dark:text-rose-400 shrink-0 mt-0.5" />
             <div className="leading-relaxed">
-              <strong>Mandatory Safety Boundary:</strong> CareNova does not replace emergency medical services or a licensed healthcare professional. CareNova does not dispatch ambulances or route automatically to hospital trauma bays. If you believe you are experiencing a medical emergency, seek immediate professional help or contact your regional emergency phone service.
+              <strong>Mandatory Safety Boundary:</strong> MedicalAI does not replace emergency medical services or a licensed healthcare professional. MedicalAI does not dispatch ambulances or route automatically to hospital trauma bays. If you believe you are experiencing a medical emergency, seek immediate professional help or contact your regional emergency phone service.
             </div>
           </div>
         </div>

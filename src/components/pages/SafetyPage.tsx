@@ -34,7 +34,7 @@ export const SafetyPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssessmen
             Safety is our architectural baseline.
           </h1>
           <p className="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
-            In healthcare software, safety cannot be an afterthought. CareNova employs deterministic safety rules, non-prescriptive boundaries, and strict emergency red-flag interceptors.
+            In healthcare software, safety cannot be an afterthought. MedicalAI employs deterministic safety rules, non-prescriptive boundaries, and strict emergency red-flag interceptors.
           </p>
         </div>
 
@@ -46,7 +46,7 @@ export const SafetyPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssessmen
             </div>
             <h3 className="text-base font-heading font-bold text-slate-900 dark:text-white">Zero Diagnostic Claims</h3>
             <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-              CareNova explicitly does not provide clinical diagnoses. It prepares triage context and structured intake summaries to assist licensed physicians.
+              MedicalAI explicitly does not provide clinical diagnoses. It prepares triage context and structured intake summaries to assist licensed physicians.
             </p>
           </div>
 

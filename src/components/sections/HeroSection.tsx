@@ -34,7 +34,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigate }) => {
         <div className="space-y-6 max-w-3xl mx-auto">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#19C7A0]/12 dark:bg-[#19C7A0]/15 border border-[#19C7A0]/30 text-[#0F9F80] dark:text-[#19C7A0] text-xs font-bold tracking-wide uppercase">
             <span className="w-2 h-2 rounded-full bg-[#A78BFA]" />
-            <span>CareNova · Smarter Care. Clearer Health.</span>
+            <span>MedicalAI · Smarter Care. Clearer Health.</span>
           </div>
 
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#172033] dark:text-[#F7F6F2] tracking-tight leading-[1.12] font-heading">

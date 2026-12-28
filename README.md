@@ -1,6 +1,6 @@
 <div align="center">
 
-# CareNova
+# MedicalAI
 ### Smarter Care. Clearer Health.
 
 **An AI-assisted health platform that helps people understand medical information, organize health records, and collaborate with healthcare professionals.**
@@ -20,19 +20,19 @@
 
 ## Overview
 
-**CareNova** (proposed brand name; formerly MedicalAI) is an AI-assisted healthcare platform that brings health information, medical report explanations, patient health records, and clinician collaboration into one digital experience. The project combines a modern React + Vite web interface with Express backend APIs, Google Gemini / multi-provider AI integration, and Firebase Authentication where configured.
+**MedicalAI** is an AI-assisted healthcare platform that brings health information, medical report explanations, patient health records, and clinician collaboration into one digital experience. The project combines a modern React + Vite web interface with Express backend APIs, Google Gemini / multi-provider AI integration, and Firebase Authentication where configured.
 
 The aim is to make health information easier to navigate and help users organize relevant care information—not to replace clinicians or emergency services.
 
-> **Medical disclaimer:** CareNova is not a medical device or a substitute for professional medical advice, diagnosis, or treatment. AI-generated content may be inaccurate. Do not use it to make urgent or high-stakes medical decisions.
+> **Medical disclaimer:** MedicalAI is not a medical device or a substitute for professional medical advice, diagnosis, or treatment. AI-generated content may be inaccurate. Do not use it to make urgent or high-stakes medical decisions.
 
 ## Brand Identity & Visual System
 
-- **Brand Name:** CareNova *(proposed name — verify trademark and domain availability before commercial launch)*
+- **Brand Name:** MedicalAI
 - **Tagline:** Smarter Care. Clearer Health.
-- **Colors:** Deep Navy `#071326`, Soft White `#F4F7FC`, Mint Teal `#24D6B0`, Violet `#8065F5`
+- **Colors:** Midnight Charcoal `#101827`, Deep Charcoal `#171F30`, Warm Ivory `#F7F6F2`, Emerald Mint `#19C7A0`, Lavender `#A78BFA`, Warm Orange `#FB923C`, Soft Coral `#FB7185`
 - **Typography:** `Manrope` (headings) and `Inter` (interface)
-- **Logo & Icon Assets:** `public/logo.svg`, `public/favicon.svg`, `public/apple-touch-icon.png`, and variants in `public/brand/`
+- **Logo & Icon Assets:** `public/logo.svg`, `public/favicon.svg`, `public/apple-touch-icon.png`
 
 ## Features
 

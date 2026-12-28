@@ -210,7 +210,7 @@ export const PatientHeader: React.FC<PatientHeaderProps> = ({
 
             <div className="space-y-3 text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
               <p>
-                CareNova provides AI-assisted clinical context and preliminary triage. <strong>It cannot diagnose emergencies or dispatch first responders.</strong>
+                MedicalAI provides AI-assisted clinical context and preliminary triage. <strong>It cannot diagnose emergencies or dispatch first responders.</strong>
               </p>
               <div className="p-3.5 bg-rose-50 dark:bg-rose-950/30 border border-rose-200 dark:border-rose-900/50 rounded-xl space-y-1.5 text-rose-950 dark:text-rose-200 font-medium">
                 <span>Immediately seek emergency medical care or call local emergency services if you experience:</span>

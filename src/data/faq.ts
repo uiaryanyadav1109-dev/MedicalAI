@@ -3,19 +3,19 @@ import { FaqItem } from '../types';
 export const FAQ_DATA: FaqItem[] = [
   {
     category: 'general',
-    question: 'What is CareNova?',
+    question: 'What is MedicalAI?',
     answer:
-      'CareNova is a digital health assistant that helps you understand symptoms, organize lab reports, and prepare structured summaries for consultations.'
+      'MedicalAI is a digital health assistant that helps you understand symptoms, organize lab reports, and prepare structured summaries for consultations.'
   },
   {
     category: 'safety',
-    question: 'Is CareNova a doctor?',
+    question: 'Is MedicalAI a doctor?',
     answer:
-      'No. CareNova is an educational and organizational tool, not a licensed healthcare provider.'
+      'No. MedicalAI is an educational and organizational tool, not a licensed healthcare provider.'
   },
   {
     category: 'safety',
-    question: 'Can CareNova diagnose me?',
+    question: 'Can MedicalAI diagnose me?',
     answer:
       'No. The platform offers preliminary educational guidance only. Definitive diagnosis requires evaluation by a licensed physician.'
   },
@@ -35,7 +35,7 @@ export const FAQ_DATA: FaqItem[] = [
     category: 'features',
     question: 'Can I use voice interaction?',
     answer:
-      'Yes. CareNova supports optional voice interaction in English, Hindi, and Bengali with clear microphone privacy controls.'
+      'Yes. MedicalAI supports optional voice interaction in English, Hindi, and Bengali with clear microphone privacy controls.'
   },
   {
     category: 'features',
@@ -63,9 +63,9 @@ export const FAQ_DATA: FaqItem[] = [
   },
   {
     category: 'safety',
-    question: 'Does CareNova prescribe medication?',
+    question: 'Does MedicalAI prescribe medication?',
     answer:
-      'No. CareNova does not prescribe pharmaceuticals. It provides tracking and reminder schedules for medications prescribed by your physician.'
+      'No. MedicalAI does not prescribe pharmaceuticals. It provides tracking and reminder schedules for medications prescribed by your physician.'
   },
   {
     category: 'safety',

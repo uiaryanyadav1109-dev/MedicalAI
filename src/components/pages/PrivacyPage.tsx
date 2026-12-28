@@ -39,7 +39,7 @@ export const PrivacyPage: React.FC<SubPageProps> = ({ onNavigate, onOpenAssessme
           <div>
             <h2 className="text-base font-heading font-bold text-slate-900 dark:text-white mb-2">1. Architectural Privacy Philosophy</h2>
             <p>
-              CareNova is architected on the premise that personal health information is sensitive biological context that belongs strictly to the individual. We never sell, monetize, broker, or leverage health narratives for commercial advertising profiles.
+              MedicalAI is architected on the premise that personal health information is sensitive biological context that belongs strictly to the individual. We never sell, monetize, broker, or leverage health narratives for commercial advertising profiles.
             </p>
           </div>
 

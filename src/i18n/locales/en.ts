@@ -24,13 +24,13 @@ export const en = {
   },
   disclaimerBanner: {
     badge: 'Clinical Notice',
-    text: 'CareNova provides preliminary triage context and clinical document intelligence. Always verify critical findings with your attending physician.',
+    text: 'MedicalAI provides preliminary triage context and clinical document intelligence. Always verify critical findings with your attending physician.',
     learnMore: 'Learn more'
   },
   footer: {
     tagline: 'AI-assisted health guidance and connected healthcare tools in one place.',
     compliance: 'HIPAA & GDPR Architectural Standards Compliant · ISO 27001 Security Best Practices · AES-256 Local Encryption.',
-    emergencyNotice: 'Emergency Notice: CareNova is an ambulatory preparation and decision-support system. In acute life-threatening emergencies, dial 112 / 108 or visit the nearest emergency medical facility immediately.',
+    emergencyNotice: 'Emergency Notice: MedicalAI is an ambulatory preparation and decision-support system. In acute life-threatening emergencies, dial 112 / 108 or visit the nearest emergency medical facility immediately.',
     allRightsReserved: 'All clinical rights reserved.',
     patientPortal: 'Patient Portal',
     clinicianPortal: 'Clinician Portal',
@@ -54,7 +54,7 @@ export const en = {
     stat4Value: 'Level 1-5'
   },
   dashboard: {
-    portalTitle: 'CareNova',
+    portalTitle: 'MedicalAI',
     patientPortal: 'Patient Portal',
     overview: 'Overview',
     aiAssistant: 'AI Medical Assistant',
@@ -81,7 +81,7 @@ export const en = {
     downloadPdf: 'Export Health Records (PDF)'
   },
   doctor: {
-    portalTitle: 'CareNova CLINICIAN',
+    portalTitle: 'MedicalAI CLINICIAN',
     doctorPortal: 'Doctor Portal',
     overview: 'Clinical Overview',
     patientQueue: 'Patient Registry & Queue',
@@ -145,14 +145,14 @@ export const en = {
     clearAll: 'Clear All Consultations',
     stopGenerating: 'Stop Generating',
     processingDocs: 'Processing attached medical records...',
-    analyzingContext: 'CareNova is analyzing clinical context...',
+    analyzingContext: 'MedicalAI is analyzing clinical context...',
     uploadedReports: 'Uploaded Medical Reports',
     dragDropText: 'Drop lab reports or prescriptions here',
     cameraCapture: 'Take Photo of Report',
     selectFile: 'Browse Device',
     voiceInput: 'Voice Input',
     recordingVoice: 'Listening... speak clearly',
-    disclaimerFooter: 'CareNova provides clinical document intelligence and preliminary triage. Always verify critical findings with your attending physician.'
+    disclaimerFooter: 'MedicalAI provides clinical document intelligence and preliminary triage. Always verify critical findings with your attending physician.'
   },
   vitals: {
     bloodPressure: 'Blood Pressure',

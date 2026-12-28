@@ -236,7 +236,7 @@ export const PatientReportsView: React.FC<PatientReportsViewProps> = ({ onNaviga
   const handleDownloadReport = (report: MedicalReportRecord) => {
     const lines = [
       `=============================================================`,
-      `CareNova CLINICAL REPORT SUMMARY`,
+      `MedicalAI CLINICAL REPORT SUMMARY`,
       `=============================================================`,
       `Title:        ${report.title}`,
       `Date:         ${report.date}`,
@@ -257,7 +257,7 @@ export const PatientReportsView: React.FC<PatientReportsViewProps> = ({ onNaviga
       `SUGGESTED QUESTIONS FOR YOUR DOCTOR:`,
       ...(report.questionsForDoctor || []).map((q, idx) => `${idx + 1}. ${q}`),
       `=============================================================`,
-      `Verified Diagnostic Repository | CareNova Clinical Platform`
+      `Verified Diagnostic Repository | MedicalAI Clinical Platform`
     ];
 
     const blob = new Blob([lines.join('\n')], { type: 'text/plain;charset=utf-8' });
@@ -683,7 +683,7 @@ export const PatientReportsView: React.FC<PatientReportsViewProps> = ({ onNaviga
                     <button
                       onClick={() => handleChatAboutReport(activeReport)}
                       className="px-3 py-1.5 bg-purple-600 hover:bg-purple-700 text-white rounded-xl font-semibold flex items-center gap-1.5 transition-colors cursor-pointer"
-                      title="Open in CareNova Chatbot with document RAG context"
+                      title="Open in MedicalAI Chatbot with document RAG context"
                     >
                       <Bot className="w-3.5 h-3.5" />
                       <span>Ask AI in Chat</span>

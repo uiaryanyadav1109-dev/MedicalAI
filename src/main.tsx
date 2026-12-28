@@ -4,7 +4,7 @@ import './index.css';
 import { ErrorBoundary } from './components/common/ErrorBoundary';
 
 createRoot(document.getElementById('root')!).render(
-  <ErrorBoundary fallbackTitle="CareNova Root System Guard">
+  <ErrorBoundary fallbackTitle="MedicalAI Root System Guard">
     <App />
   </ErrorBoundary>
 );

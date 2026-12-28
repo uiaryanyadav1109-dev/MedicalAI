@@ -1,5 +1,5 @@
 /**
- * CareNova — Google Identity Account Chooser Modal
+ * MedicalAI — Google Identity Account Chooser Modal
  *
  * Implements the authentic Google OAuth 2.0 Account Picker screen.
  * Displays accounts, allows entering any Google email, and executes the
@@ -134,7 +134,7 @@ export const GoogleAccountChooserModal: React.FC<GoogleAccountChooserModalProps>
             Choose an account
           </h2>
           <p className="text-xs sm:text-sm text-slate-500 mt-1">
-            to continue to <span className="font-semibold text-slate-800">CareNova</span>
+            to continue to <span className="font-semibold text-slate-800">MedicalAI</span>
           </p>
         </div>
 
@@ -261,7 +261,7 @@ export const GoogleAccountChooserModal: React.FC<GoogleAccountChooserModalProps>
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
               <span>HIPAA & Privacy Compliant</span>
             </span>
-            <span>CareNova Identity</span>
+            <span>MedicalAI Identity</span>
           </div>
         </div>
       </div>

@@ -168,7 +168,7 @@ export const PatientSettingsView: React.FC<PatientSettingsViewProps> = ({ onNavi
     },
     {
       id: 'sess-3',
-      device: 'iPad Pro · CareNova Clinical App',
+      device: 'iPad Pro · MedicalAI Clinical App',
       type: 'tablet',
       location: 'Mumbai, India',
       time: 'Last active 3 days ago',
@@ -308,7 +308,7 @@ export const PatientSettingsView: React.FC<PatientSettingsViewProps> = ({ onNavi
   };
 
   const handleExportPassportText = () => {
-    const textSummary = `CareNova — CLINICAL PATIENT PASSPORT
+    const textSummary = `MedicalAI — CLINICAL PATIENT PASSPORT
 =============================================
 Patient Name: ${user?.name || 'Aryan Yadav'}
 Patient ID / MRN: ${user?.patientId || user?.mrn || 'MAI-80429'}
@@ -1252,7 +1252,7 @@ Exported from verified patient health portal.`;
                 Transparent Regulatory Standards Statement:
               </span>
               <p className="text-slate-600 dark:text-slate-300 leading-relaxed">
-                CareNova is architected according to HIPAA Security & Privacy Rule principles and GDPR data minimization standards. Formal external third-party compliance certification is pending independent assessment. We do not claim unverified certifications.
+                MedicalAI is architected according to HIPAA Security & Privacy Rule principles and GDPR data minimization standards. Formal external third-party compliance certification is pending independent assessment. We do not claim unverified certifications.
               </p>
             </div>
           </div>

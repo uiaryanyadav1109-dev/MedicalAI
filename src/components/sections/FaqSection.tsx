@@ -41,7 +41,7 @@ export const FaqSection: React.FC<FaqSectionProps> = ({ compact = false, onNavig
         <SectionHeader
           kicker="Common Inquiries"
           title="Frequently Asked Questions"
-          description="Clear, responsible answers regarding how CareNova works, its safety boundaries, and how it protects your health data."
+          description="Clear, responsible answers regarding how MedicalAI works, its safety boundaries, and how it protects your health data."
         />
 
         {/* Search & Filter Controls (shown on full FAQ page) */}

@@ -251,7 +251,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
               body: JSON.stringify({
                 uid: firebaseUser.uid,
                 email: firebaseUser.email,
-                name: firebaseUser.displayName || firebaseUser.email?.split('@')[0] || 'CareNova User',
+                name: firebaseUser.displayName || firebaseUser.email?.split('@')[0] || 'MedicalAI User',
                 photoUrl: firebaseUser.photoURL || undefined
               })
             });
@@ -323,7 +323,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
           email: email.trim(),
           role: 'doctor',
           specialty: 'General Practice & Clinical Intelligence',
-          hospital: 'CareNova Clinical Network',
+          hospital: 'MedicalAI Clinical Network',
           department: 'Ambulatory Care & Triage',
           npi: `${Math.floor(1000000000 + Math.random() * 9000000000)}`,
           licenseNumber: `MD-${Math.floor(100000 + Math.random() * 900000)}`,
@@ -467,7 +467,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
             email: data.email.trim(),
             role: 'doctor',
             specialty: 'General Practice & Clinical Intelligence',
-            hospital: 'CareNova Clinical Network',
+            hospital: 'MedicalAI Clinical Network',
             department: 'Ambulatory Care & Triage',
             phone: data.phone || '+1 (555) 000-0000',
             npi: `${Math.floor(1000000000 + Math.random() * 9000000000)}`,

@@ -104,7 +104,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate, onOpenAssessme
         setServerError(response.error || 'Email or password is incorrect. Please try again.');
       }
     } catch {
-      setServerError("We couldn't connect to CareNova. Check your connection and try again.");
+      setServerError("We couldn't connect to MedicalAI. Check your connection and try again.");
     } finally {
       setIsLoading(false);
     }
@@ -166,7 +166,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate, onOpenAssessme
                 Welcome back
               </h1>
               <p className="text-xs sm:text-sm text-[#64748B] dark:text-slate-400">
-                Sign in to continue to your CareNova health records.
+                Sign in to continue to your MedicalAI health records.
               </p>
             </div>
 

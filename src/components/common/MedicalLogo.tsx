@@ -54,7 +54,7 @@ const sizeConfig = {
   }
 };
 
-export const CareNovaLogo: React.FC<MedicalLogoProps> = ({
+export const MedicalAILogo: React.FC<MedicalLogoProps> = ({
   size = 'md',
   variant = 'default',
   layout = 'full',
@@ -97,7 +97,7 @@ export const CareNovaLogo: React.FC<MedicalLogoProps> = ({
         isStacked ? 'flex-col items-center text-center' : 'items-center text-left'
       } ${cfg.gap} select-none group ${className}`}
     >
-      {/* CareNova Icon Mark: Medical Cross + Subtle Heartbeat + Connected Intelligence */}
+      {/* MedicalAI Icon Mark: Medical Cross + Subtle Heartbeat + Connected Intelligence */}
       <div
         className={`relative ${cfg.iconSize} rounded-xl bg-[#101827] border border-[#19C7A0]/35 shadow-sm transition-transform duration-200 ${
           animate ? 'group-hover:scale-105' : ''
@@ -130,7 +130,7 @@ export const CareNovaLogo: React.FC<MedicalLogoProps> = ({
         <div className={`flex flex-col leading-none ${isStacked ? 'items-center' : 'text-left'}`}>
           <div className="flex items-center gap-1.5">
             <span className={`${cfg.titleText} font-extrabold tracking-tight font-heading ${titleColor}`}>
-              Care<span className="text-[#0F9F80] dark:text-[#19C7A0]">Nova</span>
+              Medical<span className="text-[#0F9F80] dark:text-[#19C7A0]">AI</span>
             </span>
 
             {variant === 'doctor' && (
@@ -160,4 +160,4 @@ export const CareNovaLogo: React.FC<MedicalLogoProps> = ({
   );
 };
 
-export const MedicalLogo = CareNovaLogo;
+export const MedicalLogo = MedicalAILogo;

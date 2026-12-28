@@ -1,5 +1,5 @@
 /**
- * CareNova Service Layer
+ * MedicalAI Service Layer
  *
  * Responsibilities:
  * - Direct connection to backend /api/chat with SSE token streaming
@@ -303,7 +303,7 @@ export class AIService {
     }
 
     if (!receivedTokens && !abortSignal?.aborted) {
-      throw new Error('The CareNova engine did not return any content for this query.');
+      throw new Error('The MedicalAI engine did not return any content for this query.');
     }
 
     yield {
@@ -845,7 +845,7 @@ If you are experiencing severe emotional distress, overwhelming hopelessness, or
     }
 
     // 12. Universal Structured Clinical Consultation Assessment
-    return `### 🩺 CareNova Clinical Intelligence Consultation
+    return `### 🩺 MedicalAI Clinical Intelligence Consultation
 
 **Inquiry Assessment:** "${query}"
 
@@ -945,7 +945,7 @@ export const aiService = {
           id: 'clinical-intelligence-engine',
           name: 'Clinical Reference Engine',
           provider: 'clinical-engine',
-          providerLabel: 'CareNova Internal',
+          providerLabel: 'MedicalAI Internal',
           description: 'Authoritative offline clinical triage and pathophysiology protocols.',
           badge: 'Always Online',
           contextWindow: 'Unlimited',

@@ -99,7 +99,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           <button
             onClick={() => handleNavClick('/')}
             className="group text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#24D6B0] rounded-lg cursor-pointer shrink-0"
-            aria-label="CareNova Home"
+            aria-label="MedicalAI Home"
           >
             <MedicalLogo size="md" layout="full" />
           </button>
@@ -173,7 +173,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                         {user?.name || (role === 'doctor' ? 'Dr. Sarah Chen, MD' : 'Patient Account')}
                       </p>
                       <p className="text-[11px] text-[#64748B] dark:text-slate-400 truncate">
-                        {user?.email || 'authenticated@CareNova.local'}
+                        {user?.email || 'authenticated@MedicalAI.local'}
                       </p>
                     </div>
 
